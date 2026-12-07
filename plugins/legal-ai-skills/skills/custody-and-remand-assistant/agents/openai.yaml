@@ -1,0 +1,4 @@
+interface:
+  display_name: "Custody and Remand Assistant"
+  short_description: "Build Indian custody timelines, review safeguards and prepare record-based remand drafts with verified legal limits."
+  default_prompt: "Use $legal-ai-skills:custody-and-remand-assistant. Review this Indian custody chronology and prepare a supported remand draft."

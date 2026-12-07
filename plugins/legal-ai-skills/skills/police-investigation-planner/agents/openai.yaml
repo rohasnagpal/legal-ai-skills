@@ -1,0 +1,4 @@
+interface:
+  display_name: "Police Investigation Planner"
+  short_description: "Plan an Indian police investigation using competing hypotheses, evidence questions and lawful, prioritised tasks."
+  default_prompt: "Use $legal-ai-skills:police-investigation-planner. Plan this Indian police investigation and test alternative explanations."

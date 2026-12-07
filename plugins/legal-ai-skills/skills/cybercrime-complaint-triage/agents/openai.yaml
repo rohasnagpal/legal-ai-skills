@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cybercrime Complaint Triage"
+  short_description: "Triage Indian cybercrime complaints, prioritise lawful preservation and build an initial transaction and digital-evidence inventory."
+  default_prompt: "Use $legal-ai-skills:cybercrime-complaint-triage. Triage this Indian cybercrime complaint and identify urgent preservation steps."

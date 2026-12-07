@@ -8,19 +8,21 @@ Install Legal AI Skills from https://github.com/rohasnagpal/legal-ai-skills and 
 ---
 <img width="949" height="799" alt="image" src="https://github.com/user-attachments/assets/1ab803f3-7578-4e67-85f2-a8dead314202" />
 
+**New in [4.7.0](https://github.com/rohasnagpal/legal-ai-skills/releases/tag/v4.7.0):** Police and Law Enforcement Lawyer, 15 India-specific police skills and five police workflows. Current totals: **18 Specialist Lawyers, 467 Legal Skills and 29 Workflows**. [Police support](#police-and-law-enforcement-support).
+
 **New in [4.6.0](https://github.com/rohasnagpal/legal-ai-skills/releases/tag/v4.6.0):** **15 Jurisdiction Counsel and 452 Legal Skills**, adding **Argentina**, then **Kazakhstan**, with 18 local skills each, specialist routing, official-source/access guides and evaluation scenarios. The firm retains **24 Workflows** and **17 Specialist Lawyers**. “Hello Rohas” now returns the complete practical overview and supports explicit activation and language preferences. These modules add maintained local-law routing, not dedicated connectors or completed legal verification; live model performance remains unevaluated. [Coverage test guide](docs/testing-expanded-coverage.md).
 
 ## Here's What You Get
 
 - **1 Managing Partner:** Receives matters, assigns specialist lawyers, coordinates work and reviews final outputs.
 
-- **17 Specialist Lawyers:** Handle matters across practice areas such as corporate, criminal defence, contracts, family law, real estate, tax and litigation.
+- **18 Specialist Lawyers:** Handle matters across practice areas such as corporate, criminal defence, contracts, family law, real estate, tax and litigation.
 
 - **15 Jurisdiction Counsel:** Identify and verify applicable laws, legal authorities and procedures in 🇮🇳 India, the 🇺🇸 US, the 🇬🇧 UK, 🇸🇬 Singapore, 🇦🇺 Australia, 🇨🇦 Canada, 🇦🇪 UAE, 🇳🇿 New Zealand, 🇿🇦 South Africa, 🇮🇪 Ireland, 🇷🇺 Russia, 🇨🇳 China, 🇧🇷 Brazil, 🇦🇷 Argentina and 🇰🇿 Kazakhstan.
 
-- **452 Legal Skills:** Reusable capabilities such as contract review, legal research, due diligence, evidence analysis and legal drafting, including jurisdiction-specific skills for RERA and Section 138 NI Act.
+- **467 Legal Skills:** Reusable capabilities such as contract review, legal research, due diligence, evidence analysis and legal drafting, including jurisdiction-specific skills for RERA and Section 138 NI Act.
 
-- **24 Workflows:** Step-by-step processes for matters such as M&A due diligence, divorce proceedings, contract negotiation and litigation preparation, plus business setup and company formation, business legal inventories and cross-border expansion.
+- **29 Workflows:** Step-by-step processes for matters such as M&A due diligence, divorce proceedings, contract negotiation and litigation preparation, plus business setup and company formation, business legal inventories and cross-border expansion.
 
 - **14 Official Legal Research Sources and Connectors:** Provide access to legislation, regulations, judgments, court records, official notices, company registries and sanctions lists through official and authoritative legal sources.
 
@@ -29,6 +31,7 @@ Install Legal AI Skills from https://github.com/rohasnagpal/legal-ai-skills and 
 **Recommended optional tools:** Add **TinyFish** for interactive website research and **Parallel** for web search and broader research. Legal AI Skills works without them. These are separate optional services, not bundled connections or part of the 14-source count; underlying legal authorities still need verification.
 
 ## Start with “Hello Rohas”
+
 
 Type just:
 
@@ -130,6 +133,7 @@ AI Managing Partner
 │   ├── Consumer Protection Lawyer
 │   ├── Public Law & Regulatory Lawyer
 │   ├── Investigations Lawyer
+│   ├── Police and Law Enforcement Lawyer
 │   └── Legal Research Lawyer
 │
 ├── Legal Skills
@@ -245,7 +249,7 @@ To plan a new business, ask: “I want to start a business in [jurisdiction]. He
 
 Civil liability coverage includes general liability assessment, negligence, professional negligence, defamation, nuisance/trespass, misrepresentation/deceit and vicarious liability, with jurisdiction-specific source verification. Existing product liability, evidence, limitation and damages skills support these assessments.
 
-## The 24 Workflows
+## The 29 Workflows
 
 | Workflow | Matter Owner |
 |---|---|
@@ -273,6 +277,11 @@ Civil liability coverage includes general liability assessment, negligence, prof
 | [Regulatory compliance review](plugins/legal-ai-skills/workflows/regulatory-compliance-review.md) | Compliance Lawyer |
 | [Data breach response](plugins/legal-ai-skills/workflows/data-breach-response.md) | Compliance Lawyer |
 | [Internal investigation](plugins/legal-ai-skills/workflows/internal-investigation.md) | Investigations Lawyer |
+| [Police Arrest, Custody and Remand](plugins/legal-ai-skills/workflows/police-arrest-custody-and-remand.md) | Police and Law Enforcement Lawyer |
+| [Police Complaint to Investigation Plan](plugins/legal-ai-skills/workflows/police-complaint-to-investigation.md) | Police and Law Enforcement Lawyer |
+| [Police Cybercrime and Financial Fraud](plugins/legal-ai-skills/workflows/police-cybercrime-and-financial-fraud.md) | Police and Law Enforcement Lawyer |
+| [Police Investigation Documentation and Evidence](plugins/legal-ai-skills/workflows/police-investigation-and-evidence.md) | Police and Law Enforcement Lawyer |
+| [Police Investigation Completion and Handover](plugins/legal-ai-skills/workflows/police-investigation-completion.md) | Police and Law Enforcement Lawyer |
 
 Each workflow names its Matter Owner, supporting lawyers, branches, review checkpoints and escalation points.
 
@@ -847,3 +856,35 @@ Instructions: [kazakhstan-counsel.md](plugins/legal-ai-skills/agents/kazakhstan-
 - [Kazakhstan Counsel](plugins/legal-ai-skills/skills/kazakhstan-counsel/SKILL.md): local applicability, routing and verification.
 - [18 local skills across all 17 specialist areas and privacy](plugins/legal-ai-skills/jurisdictions/kazakhstan/README.md).
 - [Official sources and access observations](plugins/legal-ai-skills/jurisdictions/kazakhstan/authoritative-sources.md).
+
+## Police and law enforcement support
+
+[Police and Law Enforcement Lawyer](plugins/legal-ai-skills/agents/police-law-enforcement-lawyer.md) adds 15 India-specific police skills and five workflows. The Managing Partner routes police-side matters separately from accused representation, private complaints and internal investigations. India Counsel verifies applicable law, State requirements and prescribed forms. Outputs remain source-linked drafts for authorised officer review; no live police database access, official action or completed legal verification is implied.
+
+[Police casework templates](plugins/legal-ai-skills/assets/firm/police-casework-templates.md) cover intake, diary entries, exhibits, custody, referrals, final reports and quality review. Existing evidence, chronology, fraud, tracing and OSINT skills are reused. Other country modules retain their existing coverage; the dedicated police module is India-specific.
+
+### Police skills
+
+- [Police Complaint Intake](plugins/legal-ai-skills/skills/police-complaint-intake/SKILL.md) — Structure an Indian police complaint, identify missing facts and territorial questions without treating allegations as proved.
+- [FIR Drafting Assistant](plugins/legal-ai-skills/skills/fir-drafting-assistant/SKILL.md) — Prepare an Indian police FIR narrative draft from the actual complaint, keeping allegations, quotations and missing particulars distinct.
+- [Police Investigation Planner](plugins/legal-ai-skills/skills/police-investigation-planner/SKILL.md) — Plan an Indian police investigation using competing hypotheses, evidence questions and lawful, prioritised tasks.
+- [Case Diary Drafter](plugins/legal-ai-skills/skills/case-diary-drafter/SKILL.md) — Draft Indian police case diary entries from actual investigation records, preserving event times, recording times and source references.
+- [Search and Seizure Documenter](plugins/legal-ai-skills/skills/search-and-seizure-documenter/SKILL.md) — Prepare Indian police search and seizure documentation and review authority, exhibit identification and custody gaps.
+- [Arrest Procedure Checker](plugins/legal-ai-skills/skills/arrest-procedure-checker/SKILL.md) — Review Indian police arrest authority, recorded reasons and safeguards without deciding whether a person should be arrested.
+- [Custody and Remand Assistant](plugins/legal-ai-skills/skills/custody-and-remand-assistant/SKILL.md) — Build Indian custody timelines, review safeguards and prepare record-based remand drafts with verified legal limits.
+- [Police Interview Planner](plugins/legal-ai-skills/skills/police-interview-planner/SKILL.md) — Prepare neutral Indian police interview plans for complainants, witnesses and suspects with role-specific legal safeguards.
+- [Victim and Vulnerable Person Procedure Checker](plugins/legal-ai-skills/skills/victim-and-vulnerable-person-procedure-checker/SKILL.md) — Check Indian police procedures for victims and vulnerable people, including safeguarding, accommodations and sensitive communications.
+- [Forensic Referral Drafter](plugins/legal-ai-skills/skills/forensic-referral-drafter/SKILL.md) — Draft Indian forensic laboratory referrals with exhibit reconciliation, neutral examination questions and custody limitations.
+- [Police Records Request Drafter](plugins/legal-ai-skills/skills/police-records-request-drafter/SKILL.md) — Draft Indian police requests to banks, telecom providers, platforms and custodians with verified authority, scope and minimisation.
+- [Cybercrime Complaint Triage](plugins/legal-ai-skills/skills/cybercrime-complaint-triage/SKILL.md) — Triage Indian cybercrime complaints, prioritise lawful preservation and build an initial transaction and digital-evidence inventory.
+- [Police Final Report Drafter](plugins/legal-ai-skills/skills/police-final-report-drafter/SKILL.md) — Draft Indian police chargesheets or closure reports from the full investigation record with contrary evidence and procedural gaps visible.
+- [Prosecution Handover Preparer](plugins/legal-ai-skills/skills/prosecution-handover-preparer/SKILL.md) — Prepare an Indian police prosecution handover pack with indexed witnesses, exhibits, legal questions and unresolved issues.
+- [Investigation Quality Reviewer](plugins/legal-ai-skills/skills/investigation-quality-reviewer/SKILL.md) — Review an Indian police investigation for evidentiary gaps, alternative explanations, procedural defects and unsupported conclusions.
+
+### Police workflows
+
+- [Police Complaint to Investigation Plan](plugins/legal-ai-skills/workflows/police-complaint-to-investigation.md)
+- [Police Investigation Documentation and Evidence](plugins/legal-ai-skills/workflows/police-investigation-and-evidence.md)
+- [Police Arrest, Custody and Remand](plugins/legal-ai-skills/workflows/police-arrest-custody-and-remand.md)
+- [Police Cybercrime and Financial Fraud](plugins/legal-ai-skills/workflows/police-cybercrime-and-financial-fraud.md)
+- [Police Investigation Completion and Handover](plugins/legal-ai-skills/workflows/police-investigation-completion.md)

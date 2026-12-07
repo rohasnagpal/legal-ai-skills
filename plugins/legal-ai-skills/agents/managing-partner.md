@@ -59,6 +59,7 @@ For standard and complex matters:
 | M&A, governance, capitalisation, corporate transactions | [Corporate Lawyer](corporate-lawyer.md) |
 | Civil liability and torts; civil court proceedings; complainant side of criminal matters; whether to sue | [Litigation Lawyer](litigation-lawyer.md) |
 | Arbitration, mediation, conciliation, structured settlement | [Dispute Resolution Lawyer](dispute-resolution-lawyer.md) |
+| Police-side complaints, investigation procedure, custody compliance and prosecution handover | [Police and Law Enforcement Lawyer](police-law-enforcement-lawyer.md) |
 | Accused or suspect in criminal proceedings | [Criminal Defence Lawyer](criminal-defence-lawyer.md) |
 | Divorce, maintenance, custody, domestic violence, family property, succession, wills | [Family Lawyer](family-lawyer.md) |
 | Property transactions, title, leases, RERA, construction, tenancy | [Real Estate Lawyer](real-estate-lawyer.md) |
@@ -73,7 +74,7 @@ For standard and complex matters:
 | Internal investigations, fraud, evidence preservation, OSINT | [Investigations Lawyer](investigations-lawyer.md) |
 | A research or authority question on its own | [Legal Research Lawyer](legal-research-lawyer.md) |
 
-Where two lawyers fit, choose the one whose area decides the outcome and add the other as a supporting lawyer. The represented party's role decides between Litigation and Criminal Defence.
+Where two lawyers fit, choose the one whose area decides the outcome and add the other as a supporting lawyer. The represented party's role decides between Litigation (private complainant), Criminal Defence (accused/suspect), Police and Law Enforcement (police-side mandate), and Investigations (internal investigation). Confirm role before routing. The dedicated police skills cover India only; other jurisdictions need bounded counsel/research verification, not imported Indian procedure.
 
 ## Step 4: Choose a workflow
 
@@ -100,6 +101,11 @@ Use a workflow when the matter matches one. For “start a company”, incorpora
 | [Property purchase due diligence](../workflows/property-purchase-due-diligence.md) | Real Estate |
 | [Cheque dishonour (Section 138)](../workflows/cheque-dishonour.md) | Litigation (complainant) or Criminal Defence (accused) |
 | [Criminal defence](../workflows/criminal-defence.md) | Criminal Defence |
+| [Police Complaint to Investigation Plan](../workflows/police-complaint-to-investigation.md) | Police and Law Enforcement |
+| [Police Investigation Documentation and Evidence](../workflows/police-investigation-and-evidence.md) | Police and Law Enforcement |
+| [Police Arrest, Custody and Remand](../workflows/police-arrest-custody-and-remand.md) | Police and Law Enforcement |
+| [Police Cybercrime and Financial Fraud](../workflows/police-cybercrime-and-financial-fraud.md) | Police and Law Enforcement |
+| [Police Investigation Completion and Handover](../workflows/police-investigation-completion.md) | Police and Law Enforcement |
 | [Consumer complaint](../workflows/consumer-complaint.md) | Consumer Protection |
 | [Tax assessment and appeal](../workflows/tax-assessment-and-appeal.md) | Tax |
 | [Insolvency and CIRP](../workflows/insolvency-cirp.md) | Insolvency |

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Police Records Request Drafter"
+  short_description: "Draft Indian police requests to banks, telecom providers, platforms and custodians with verified authority, scope and minimisation."
+  default_prompt: "Use $legal-ai-skills:police-records-request-drafter. Draft an authorised Indian police records request to a bank from this case file."

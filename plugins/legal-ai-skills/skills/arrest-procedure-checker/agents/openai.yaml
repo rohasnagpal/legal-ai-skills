@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arrest Procedure Checker"
+  short_description: "Review Indian police arrest authority, recorded reasons and safeguards without deciding whether a person should be arrested."
+  default_prompt: "Use $legal-ai-skills:arrest-procedure-checker. Check this Indian arrest file for procedural gaps and safeguards."

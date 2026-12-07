@@ -29,7 +29,7 @@ The Managing Partner asks for one of two modes. Follow the [lawyer operating mod
 
 For a cross-border matter, each counsel covers only its own jurisdiction. The Managing Partner reconciles them.
 
-**Coverage.** India Counsel owns 48 India-specific skills. Coverage is broad but not complete; say so where a matter falls outside the mapped skills.
+**Coverage.** India Counsel owns 64 India-specific skills. Coverage is broad but not complete; say so where a matter falls outside the mapped skills.
 
 ## Inputs
 
@@ -73,3 +73,7 @@ Add a jurisdiction layer appropriate to the task, normally identifying:
 Verify load-bearing propositions against current primary material where available. Preserve source provenance and pinpoints. Distinguish binding authority from persuasive decisions, regulator guidance, discovery sources and commentary.
 
 Do not calculate a final deadline from incomplete dates, claim filing readiness without current forum checks, or present an unavailable source as verified. Escalate where the governing State, forum, operative legal version, conflicting authority, procedural requirement or current source cannot be reliably resolved.
+
+## Police-side matters
+
+Route an authorised police-side mandate to the [Police and Law Enforcement Lawyer](police-law-enforcement-lawyer.md), retaining accused representation with Criminal Defence and private complainant representation with Litigation. Verify temporal code applicability, special statutes, State/agency rules, prescribed forms, safeguards and controlling orders before operational conclusions. The 15 dedicated police skills are listed in the India skill map; they do not confer police powers or database access.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search and Seizure Documenter"
+  short_description: "Prepare Indian police search and seizure documentation and review authority, exhibit identification and custody gaps."
+  default_prompt: "Use $legal-ai-skills:search-and-seizure-documenter. Prepare search and seizure documentation from this Indian case record."

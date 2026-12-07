@@ -1,7 +1,7 @@
 version: 1
 jurisdiction: india
 agent: india-counsel
-skill_count: 49
+skill_count: 64
 skills:
   corporate:
     - listing-obligations-checker
@@ -62,3 +62,19 @@ skills:
     - input-tax-credit-dispute-analyst
   government_schemes:
     - india-government-schemes-assessor
+  police_and_law_enforcement:
+    - police-complaint-intake
+    - fir-drafting-assistant
+    - police-investigation-planner
+    - case-diary-drafter
+    - search-and-seizure-documenter
+    - arrest-procedure-checker
+    - custody-and-remand-assistant
+    - police-interview-planner
+    - victim-and-vulnerable-person-procedure-checker
+    - forensic-referral-drafter
+    - police-records-request-drafter
+    - cybercrime-complaint-triage
+    - police-final-report-drafter
+    - prosecution-handover-preparer
+    - investigation-quality-reviewer

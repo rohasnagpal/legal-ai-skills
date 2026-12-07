@@ -1,0 +1,4 @@
+interface:
+  display_name: "Victim and Vulnerable Person Procedure Checker"
+  short_description: "Check Indian police procedures for victims and vulnerable people, including safeguarding, accommodations and sensitive communications."
+  default_prompt: "Use $legal-ai-skills:victim-and-vulnerable-person-procedure-checker. Review safeguards for a vulnerable victim in this Indian police case."

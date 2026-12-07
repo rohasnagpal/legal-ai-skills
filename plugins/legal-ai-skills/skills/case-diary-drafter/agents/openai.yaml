@@ -1,0 +1,4 @@
+interface:
+  display_name: "Case Diary Drafter"
+  short_description: "Draft Indian police case diary entries from actual investigation records, preserving event times, recording times and source references."
+  default_prompt: "Use $legal-ai-skills:case-diary-drafter. Prepare case diary drafts from these Indian investigation notes."

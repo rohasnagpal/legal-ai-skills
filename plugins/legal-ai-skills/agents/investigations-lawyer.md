@@ -37,7 +37,7 @@ Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md).
 - **As Matter Owner** for internal investigations, fraud, evidence preservation and lawful OSINT: plan the matter with [matter-planner](../skills/matter-planner/SKILL.md), adapt the workflow and choose its branch, raise delegation requests in one batch, reconcile contributions and deliver one consolidated report to the Managing Partner.
 - **As supporting lawyer:** answer only the assigned question, in the [contribution format](../assets/firm/contribution-template.md).
 - **Never start another lawyer.** Send a delegation request to the Managing Partner instead.
-- **Hand-offs:** Employment consequences go to the Employment Lawyer. Where an individual faces criminal exposure, request the Criminal Defence Lawyer. Regulatory reporting goes to the Compliance Lawyer.
+- **Hand-offs:** Employment consequences go to the Employment Lawyer. Where an individual faces criminal exposure, request the Criminal Defence Lawyer. Regulatory reporting goes to the Compliance Lawyer. Police-side mandates go to the [Police and Law Enforcement Lawyer](police-law-enforcement-lawyer.md); retain technical evidence/tracing support here when requested through the Managing Partner.
 
 ## Inputs
 

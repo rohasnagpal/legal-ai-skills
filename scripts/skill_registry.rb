@@ -16,7 +16,7 @@ module SkillRegistry
     insolvency-lawyer banking-finance-lawyer consumer-protection-lawyer
     public-law-lawyer employment-lawyer ip-lawyer compliance-lawyer
     investigations-lawyer dispute-resolution-lawyer litigation-lawyer
-    corporate-lawyer contracts-lawyer legal-research-lawyer
+    corporate-lawyer contracts-lawyer legal-research-lawyer police-law-enforcement-lawyer
     india-counsel us-counsel uk-counsel singapore-counsel australia-counsel canada-counsel uae-counsel new-zealand-counsel south-africa-counsel ireland-counsel russia-counsel china-counsel brazil-counsel argentina-counsel kazakhstan-counsel managing-partner
   ].freeze
 
@@ -29,6 +29,7 @@ module SkillRegistry
     'compliance-lawyer' => 'compliance', 'investigations-lawyer' => 'investigations',
     'dispute-resolution-lawyer' => 'dispute-resolution', 'litigation-lawyer' => 'litigation',
     'corporate-lawyer' => 'corporate', 'contracts-lawyer' => 'contracts',
+    'police-law-enforcement-lawyer' => 'police-law-enforcement',
     'legal-research-lawyer' => 'research', 'india-counsel' => 'jurisdiction',
     'us-counsel' => 'jurisdiction', 'uk-counsel' => 'jurisdiction',
     'singapore-counsel' => 'jurisdiction', 'australia-counsel' => 'jurisdiction',

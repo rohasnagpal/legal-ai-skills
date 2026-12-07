@@ -8,7 +8,7 @@ Singapore follows the same counsel/specialist architecture as India, US and UK. 
 
 > Hello Rohas
 
-Pass: 15 Jurisdiction Counsel including Singapore and Australia; 452 Legal Skills; 277 jurisdiction-specific skills (49 India, 6 US, 6 UK and 18 each for Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan); 17 specialists and 24 workflows. Singapore websites are not added to the 14 connected-source count.
+Pass: 15 Jurisdiction Counsel including Singapore and Australia; 467 Legal Skills; 292 jurisdiction-specific skills (64 India, 6 US, 6 UK and 18 each for Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan); 18 specialists and 29 workflows. Singapore websites are not added to the 14 connected-source count.
 
 > What can Singapore Counsel do?
 

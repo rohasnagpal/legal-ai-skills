@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigation Quality Reviewer"
+  short_description: "Review an Indian police investigation for evidentiary gaps, alternative explanations, procedural defects and unsupported conclusions."
+  default_prompt: "Use $legal-ai-skills:investigation-quality-reviewer. Review this Indian police investigation for gaps and contrary evidence before completion."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "FIR Drafting Assistant"
+  short_description: "Prepare an Indian police FIR narrative draft from the actual complaint, keeping allegations, quotations and missing particulars distinct."
+  default_prompt: "Use $legal-ai-skills:fir-drafting-assistant. Draft an FIR narrative for this Indian complaint without filling missing facts."

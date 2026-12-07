@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forensic Referral Drafter"
+  short_description: "Draft Indian forensic laboratory referrals with exhibit reconciliation, neutral examination questions and custody limitations."
+  default_prompt: "Use $legal-ai-skills:forensic-referral-drafter. Draft a forensic laboratory referral for these Indian case exhibits."

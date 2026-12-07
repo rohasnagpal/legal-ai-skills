@@ -1,5 +1,10 @@
 # Changelog
 
+## 4.7.0 — 2026-12-07
+
+- Add Police and Law Enforcement Lawyer, 15 India-specific police skills, five workflows, working templates and evaluation scenarios. Reuse evidence/investigation capabilities and retain role-based routing, legal verification and authorised officer review.
+- Current catalogue: 18 Specialist Lawyers, 467 Legal Skills, 29 Workflows and 15 Jurisdiction Counsel.
+
 ## 4.6.0 — 2026-11-24
 
 ### Added

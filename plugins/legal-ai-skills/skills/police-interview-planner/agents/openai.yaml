@@ -1,0 +1,4 @@
+interface:
+  display_name: "Police Interview Planner"
+  short_description: "Prepare neutral Indian police interview plans for complainants, witnesses and suspects with role-specific legal safeguards."
+  default_prompt: "Use $legal-ai-skills:police-interview-planner. Prepare a neutral interview plan for this witness in an Indian police investigation."

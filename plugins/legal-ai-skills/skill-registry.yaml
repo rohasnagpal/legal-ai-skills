@@ -3,11 +3,11 @@
 version: 1
 generated_by: scripts/build-skill-registry.rb
 counts:
-  legal_skills: 452
-  specialist_lawyers: 17
+  legal_skills: 467
+  specialist_lawyers: 18
   jurisdiction_counsel: 15
-  workflows: 24
-  jurisdiction_specific_skills: 277
+  workflows: 29
+  jurisdiction_specific_skills: 292
 skills:
 - skill_id: activity-decision-logger
   name: Activity and Decision Logger
@@ -337,6 +337,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Argentina: Identify national, provincial/CABA and municipal taxes, responsible entities, nexus and relevant period; verify ARCA and local revenue instruments, treaty and withholding questions without inventing rates.'
+- skill_id: arrest-procedure-checker
+  name: Arrest Procedure Checker
+  category: review
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review Indian police arrest authority, recorded reasons and safeguards without deciding whether a person should be arrested.
 - skill_id: arrest-rights-advisor
   name: Arrest Rights Advisor
   category: advice-and-planning
@@ -1083,6 +1094,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Works through dilution and ownership on a cap table using only the share counts, valuations, and round terms actually supplied — showing the arithmetic for every calculation and flagging option-pool timing, conversion order, or preference terms that were not specified rather than assuming a standard treatment.
+- skill_id: case-diary-drafter
+  name: Case Diary Drafter
+  category: drafting
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Draft Indian police case diary entries from actual investigation records, preserving event times, recording times and source references.
 - skill_id: case-law-analyst
   name: Case Law Analyst
   category: analysis
@@ -1119,7 +1141,8 @@ skills:
   practice_area: investigations
   jurisdiction: neutral
   owner: investigations-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Build and audit defensible chain-of-custody records for physical and digital evidence.
@@ -1379,7 +1402,8 @@ skills:
   practice_area: litigation
   jurisdiction: neutral
   owner: litigation-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Build source-linked litigation chronologies from pleadings, correspondence, records, evidence, filings, and testimony.
@@ -1731,6 +1755,28 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Plan ethical, issue-led cross-examination grounded in testimony, documents, contradictions, perception, memory, bias, and admissible impeachment material.
+- skill_id: custody-and-remand-assistant
+  name: Custody and Remand Assistant
+  category: other
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Build Indian custody timelines, review safeguards and prepare record-based remand drafts with verified legal limits.
+- skill_id: cybercrime-complaint-triage
+  name: Cybercrime Complaint Triage
+  category: other
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Triage Indian cybercrime complaints, prioritise lawful preservation and build an initial transaction and digital-evidence inventory.
 - skill_id: damages-quantifier
   name: Damages Quantifier
   category: analysis
@@ -1829,7 +1875,8 @@ skills:
   practice_area: investigations
   jurisdiction: neutral
   owner: investigations-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Review digital evidence for provenance, integrity, acquisition quality, authenticity, metadata, timeline, attribution, and admissibility gaps.
@@ -1997,6 +2044,7 @@ skills:
   owner: investigations-lawyer
   shared_with:
   - litigation-lawyer
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Organise physical, documentary, digital, demonstrative, witness, and expert evidence against disputed facts and legal elements.
@@ -2052,6 +2100,28 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assesses whether a business activity needs a financial-services licence, registration or authorisation — lending, deposit-taking, payments and wallets, money transfer, investment advice, brokerage, fund management, insurance distribution, crypto-asset services, or fintech partnerships — identifies the regulator, exemptions and partnership models, and lists the conditions of authorisation.
+- skill_id: fir-drafting-assistant
+  name: FIR Drafting Assistant
+  category: other
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Prepare an Indian police FIR narrative draft from the actual complaint, keeping allegations, quotations and missing particulars distinct.
+- skill_id: forensic-referral-drafter
+  name: Forensic Referral Drafter
+  category: drafting
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Draft Indian forensic laboratory referrals with exhibit reconciliation, neutral examination questions and custody limitations.
 - skill_id: forum-jurisdiction-analyst
   name: Forum & Jurisdiction Analyst
   category: analysis
@@ -2079,7 +2149,8 @@ skills:
   practice_area: investigations
   jurisdiction: neutral
   owner: investigations-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Identify, test, and prioritise fraud hypotheses and control failures in transactional records.
@@ -2228,13 +2299,25 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Draft evidence-backed applications for interim injunctions, stays, preservation, disclosure, security, attachment, receivership, interim payment, or other temporary relief.
+- skill_id: investigation-quality-reviewer
+  name: Investigation Quality Reviewer
+  category: review
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review an Indian police investigation for evidentiary gaps, alternative explanations, procedural defects and unsupported conclusions.
 - skill_id: investigation-report-drafter
   name: Investigation Report Drafter
   category: drafting
   practice_area: investigations
   jurisdiction: neutral
   owner: investigations-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Drafts neutral, evidence-led investigation reports — internal, regulatory, workplace, fraud, compliance, or other — that separate allegation, evidence, credibility, finding, limitations, and recommendation, written for a reviewer who was not present.
@@ -3291,7 +3374,8 @@ skills:
   practice_area: criminal
   jurisdiction: neutral
   owner: criminal-defence-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Breaks a criminal offence into its legal ingredients — conduct, circumstances, consequence and mental element — and tests each against the evidence for the prosecution and the defence, identifying which ingredients are unsupported, which defences or exceptions arise, and what lesser offences remain.
@@ -3312,7 +3396,8 @@ skills:
   practice_area: investigations
   jurisdiction: neutral
   owner: investigations-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Plan and document lawful, ethical, reproducible open-source intelligence collection.
@@ -3369,6 +3454,61 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Analyse claims, defences, replies, counterclaims, amendments, and particulars for causes of action, admissions, denials, inconsistencies, missing facts, affirmative defences, burdens, and issues for determination.
+- skill_id: police-complaint-intake
+  name: Police Complaint Intake
+  category: other
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Structure an Indian police complaint, identify missing facts and territorial questions without treating allegations as proved.
+- skill_id: police-final-report-drafter
+  name: Police Final Report Drafter
+  category: drafting
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Draft Indian police chargesheets or closure reports from the full investigation record with contrary evidence and procedural gaps visible.
+- skill_id: police-interview-planner
+  name: Police Interview Planner
+  category: advice-and-planning
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Prepare neutral Indian police interview plans for complainants, witnesses and suspects with role-specific legal safeguards.
+- skill_id: police-investigation-planner
+  name: Police Investigation Planner
+  category: advice-and-planning
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Plan an Indian police investigation using competing hypotheses, evidence questions and lawful, prioritised tasks.
+- skill_id: police-records-request-drafter
+  name: Police Records Request Drafter
+  category: drafting
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Draft Indian police requests to banks, telecom providers, platforms and custodians with verified authority, scope and minimisation.
 - skill_id: policy-note-drafter
   name: Policy Note Drafter
   category: drafting
@@ -3471,6 +3611,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assess civil claims against professional advisers and practitioners, including engagement scope, standard, causation and expert evidence.
+- skill_id: prosecution-handover-preparer
+  name: Prosecution Handover Preparer
+  category: drafting
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Prepare an Indian police prosecution handover pack with indexed witnesses, exhibits, legal questions and unresolved issues.
 - skill_id: quashing-petition-drafter
   name: Quashing Petition Drafter
   category: drafting
@@ -3877,6 +4028,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assesses and plans Indian secured-creditor enforcement under the SARFAESI Act and Security Interest Enforcement Rules.
+- skill_id: search-and-seizure-documenter
+  name: Search and Seizure Documenter
+  category: drafting
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Prepare Indian police search and seizure documentation and review authority, exhibit identification and custody gaps.
 - skill_id: secretarial-compliance-checker
   name: Secretarial Compliance Checker (India)
   category: review
@@ -4569,7 +4731,8 @@ skills:
   practice_area: investigations
   jurisdiction: neutral
   owner: investigations-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Reconstruct flows of funds across bank accounts, ledgers, entities, instruments, currencies, and blockchains.
@@ -4951,6 +5114,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assess responsibility for another person’s wrong, distinguishing attributed liability from direct organisational fault.
+- skill_id: victim-and-vulnerable-person-procedure-checker
+  name: Victim and Vulnerable Person Procedure Checker
+  category: review
+  practice_area: police-law-enforcement
+  jurisdiction: india
+  owner: police-law-enforcement-lawyer
+  shared_with:
+  - india-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Check Indian police procedures for victims and vulnerable people, including safeguarding, accommodations and sensitive communications.
 - skill_id: whistleblower-report-analyst
   name: Whistleblower Report Analyst
   category: analysis
@@ -4978,7 +5152,8 @@ skills:
   practice_area: litigation
   jurisdiction: neutral
   owner: litigation-lawyer
-  shared_with: []
+  shared_with:
+  - police-law-enforcement-lawyer
   counts_as_legal_skill: true
   review_required: true
   summary: Draft first-person witness statements, affidavits, declarations, or proofs of evidence from a witness's own account.

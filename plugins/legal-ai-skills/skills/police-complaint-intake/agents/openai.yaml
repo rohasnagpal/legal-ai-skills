@@ -1,0 +1,4 @@
+interface:
+  display_name: "Police Complaint Intake"
+  short_description: "Structure an Indian police complaint, identify missing facts and territorial questions without treating allegations as proved."
+  default_prompt: "Use $legal-ai-skills:police-complaint-intake. I am a police officer in India. Structure this complaint and identify missing facts and jurisdiction questions."

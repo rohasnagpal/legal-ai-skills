@@ -1,0 +1,4 @@
+interface:
+  display_name: "Police Final Report Drafter"
+  short_description: "Draft Indian police chargesheets or closure reports from the full investigation record with contrary evidence and procedural gaps visible."
+  default_prompt: "Use $legal-ai-skills:police-final-report-drafter. Prepare a draft Indian police final report from this investigation record."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prosecution Handover Preparer"
+  short_description: "Prepare an Indian police prosecution handover pack with indexed witnesses, exhibits, legal questions and unresolved issues."
+  default_prompt: "Use $legal-ai-skills:prosecution-handover-preparer. Prepare the prosecution handover pack for this Indian police case."

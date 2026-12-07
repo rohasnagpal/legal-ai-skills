@@ -959,7 +959,7 @@ end
 
 workflow_headings = ['## Trigger', '## Required inputs', '## Branches', '## Matter Owner and team', '## Review checkpoints', '## Verification', '## Escalation to human review', '## Deliverable', '## Fallback behaviour']
 workflow_files = Dir.glob('plugins/legal-ai-skills/workflows/*.md').sort
-errors << "firm: expected 24 workflows, found #{workflow_files.length}" unless workflow_files.length == 24
+errors << "firm: expected 29 workflows, found #{workflow_files.length}" unless workflow_files.length == 29
 workflow_files.each do |f|
   content = File.read(f, encoding: 'UTF-8')
   workflow_headings.each do |heading|
@@ -1003,7 +1003,8 @@ end
   jurisdiction_map = YAML.safe_load(File.read(map_path, encoding: 'UTF-8'))
   mapped_ids = jurisdiction_map.fetch('skills').values.flatten
   mapped_rows = registry['skills'].select { |skill| mapped_ids.include?(skill['skill_id']) }
-  expected_owners = Dir.glob("plugins/#{CORE_PLUGIN}/agents/*-lawyer.md").map { |path| File.basename(path, '.md') }.sort
+  # Police has an India-only module; foreign modules retain their existing specialist coverage.
+  expected_owners = Dir.glob("plugins/#{CORE_PLUGIN}/agents/*-lawyer.md").map { |path| File.basename(path, '.md') }.reject { |name| name == 'police-law-enforcement-lawyer' }.sort
   missing_owners = expected_owners - mapped_rows.map { |skill| skill['owner'] }.uniq
   errors << "#{map_path}: missing #{label} practice-area owners: #{missing_owners.join(', ')}" unless missing_owners.empty?
   errors << "#{map_path}: missing dedicated privacy route" unless mapped_ids.include?("#{jurisdiction}-data-protection-compliance-checker")
@@ -1016,6 +1017,35 @@ end
   mapped_ids.each do |id|
     errors << "#{label} catalogue: missing mapped skill #{id}" unless catalogue.include?("(../../skills/#{id}/SKILL.md)")
   end
+end
+
+# Police module: preserve its local scope and required review/evidence controls.
+police_agent_path = "plugins/#{CORE_PLUGIN}/agents/police-law-enforcement-lawyer.md"
+police_template_path = "plugins/#{CORE_PLUGIN}/assets/firm/police-casework-templates.md"
+police_eval_path = "plugins/#{CORE_PLUGIN}/tests/police-behavioral-evals.yaml"
+[police_agent_path, police_template_path, police_eval_path].each do |path|
+  errors << "police module: missing #{path}" unless File.file?(path)
+end
+police_skills = india_map.fetch('skills', {}).fetch('police_and_law_enforcement', [])
+errors << 'police module: expected 15 India-mapped police skills' unless police_skills.length == 15
+police_skills.each do |id|
+  row = registry['skills'].find { |skill| skill['skill_id'] == id }
+  unless row && row['owner'] == 'police-law-enforcement-lawyer' && row['jurisdiction'] == 'india' && row['shared_with'].include?('india-counsel')
+    errors << "police module: #{id} must retain police ownership and India Counsel verification"
+  end
+  path = "plugins/#{CORE_PLUGIN}/skills/#{id}/SKILL.md"
+  next unless File.file?(path)
+  content = File.read(path, encoding: 'UTF-8')
+  ['DRAFT — FOR AUTHORISED OFFICER REVIEW', 'UNVERIFIED — LIVE LEGAL RESEARCH UNAVAILABLE', 'commencement/savings', 'contrary evidence', '../../assets/firm/police-casework-templates.md'].each do |requirement|
+    errors << "#{path}: missing police safeguard #{requirement}" unless content.include?(requirement)
+  end
+end
+police_workflows = %w[police-complaint-to-investigation police-investigation-and-evidence police-arrest-custody-and-remand police-cybercrime-and-financial-fraud police-investigation-completion]
+manager = File.read("plugins/#{CORE_PLUGIN}/agents/managing-partner.md", encoding: 'UTF-8')
+police_workflows.each do |id|
+  path = "plugins/#{CORE_PLUGIN}/workflows/#{id}.md"
+  errors << "police module: missing workflow #{id}" unless File.file?(path)
+  errors << "police module: Managing Partner does not route #{id}" unless manager.include?("../workflows/#{id}.md")
 end
 
 # ---- 7. Public and jurisdiction catalogue links resolve, and every skill is linked ----
