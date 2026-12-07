@@ -1,0 +1,4 @@
+interface:
+  display_name: "UK Transaction Approvals Screener"
+  short_description: "UK: Transaction Approvals Screener"
+  default_prompt: "Use $legal-ai-skills:uk-transaction-approvals-checker. A US buyer proposes acquiring a UK subsidiary in stages with interim veto rights. Screen competition, investment, corporate and sector approvals; sector classification and turnover are not yet established."

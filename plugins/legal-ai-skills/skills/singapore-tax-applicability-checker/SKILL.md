@@ -1,6 +1,6 @@
 ---
 name: singapore-tax-applicability-checker
-description: "Singapore singapore income tax, GST, withholding, stamp duties, treaties, assessments and appeals. Use when asked: \"A foreign company receives payments from Singapore. Assess Singapore withholding and treaty applicability from the supplied facts.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore income tax, GST, withholding, stamp duties, treaties, assessments and appeals. Use when asked: \"A foreign company receives payments from Singapore. Assess Singapore withholding and treaty applicability from the supplied facts.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Tax Applicability Checker

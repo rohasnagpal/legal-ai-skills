@@ -1,0 +1,4 @@
+interface:
+  display_name: "UK Business-Transfer Employment Reviewer"
+  short_description: "UK: Business-Transfer Employment Reviewer"
+  default_prompt: "Use $legal-ai-skills:uk-business-transfer-employment-reviewer. We are buying shares in a UK services company and later plan to move a support function to another group entity. Review each step separately; employee assignment and consultation records are incomplete."

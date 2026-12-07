@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 
+import { REGISTRY_TOOLS, registryConnector } from "./regional-registry-connectors.mjs";
 import readline from "node:readline";
 import { pathToFileURL } from "node:url";
 
-const VERSION = "4.7.0";
+const VERSION = "4.8.0";
 const REQUEST_TIMEOUT_MS = 30_000;
 const SEC_BASE = "https://data.sec.gov";
 const SEC_WWW = "https://www.sec.gov";
@@ -19,6 +20,7 @@ const SOURCE_NOTES = {
 };
 
 const TOOLS = [
+  ...REGISTRY_TOOLS,
   {
     name: "search_legal_entities",
     description: "Search free official company-data sources. Auto mode uses SEC EDGAR for US filers, Companies House for UK companies when configured, and GLEIF for entities with an LEI.",
@@ -453,6 +455,7 @@ async function searchEntities(args) {
 }
 
 export async function callTool(name, args = {}) {
+  if (REGISTRY_TOOLS.some(tool => tool.name === name)) return registryConnector(name, args);
   if (name === "search_legal_entities") return searchEntities(args);
   if (name === "get_legal_entity_record") {
     if (args.source === "sec") return secRecord(args.identifier);

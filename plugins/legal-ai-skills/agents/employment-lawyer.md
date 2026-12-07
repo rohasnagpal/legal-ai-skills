@@ -102,3 +102,9 @@ Request [Argentina Counsel](argentina-counsel.md) through the Managing Partner. 
 ## Kazakhstan local-law support
 
 Request [Kazakhstan Counsel](kazakhstan-counsel.md) through the Managing Partner. Use [kazakhstan-employment-law-applicability-checker](../skills/kazakhstan-employment-law-applicability-checker/SKILL.md) within its jurisdiction gate; retain specialist ownership and verify primary text.
+
+## Transaction support additions
+
+Request local-law intake and verification through the Managing Partner. New task-specific routes:
+
+- [UK Business-Transfer Employment Reviewer](../skills/uk-business-transfer-employment-reviewer/SKILL.md) — Review employment implications of a proposed UK business transfer, service change, acquisition or integration. Use to assess structure-specific transfer, consultation, liability and workforce actions.

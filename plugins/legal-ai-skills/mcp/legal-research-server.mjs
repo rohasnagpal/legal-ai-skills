@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 
+import { RESEARCH_TOOLS, researchConnector } from "./regional-research-connectors.mjs";
 import readline from "node:readline";
 import { pathToFileURL } from "node:url";
 
-const VERSION = "4.7.0";
+const VERSION = "4.8.0";
 const REQUEST_TIMEOUT_MS = 30_000;
 const MAX_TEXT_CHARS = 20_000;
 const FEDERAL_REGISTER_BASE = "https://www.federalregister.gov/api/v1";
@@ -15,6 +16,7 @@ const GAZETTE_BASE = "https://www.thegazette.co.uk";
 const GAZETTE_MIN_INTERVAL_MS = 2_000;
 
 const TOOLS = [
+  ...RESEARCH_TOOLS,
   {
     name: "search_us_federal_register",
     description: "Search the official, keyless Federal Register API for rules, proposed rules, notices and presidential documents.",
@@ -113,7 +115,7 @@ const TOOLS = [
   },
   {
     name: "get_uk_case_law_judgment",
-    description: "Retrieve a bounded text extract and official links for one Find Case Law judgment slug such as ewca/civ/2024/123. This is not later-treatment verification.",
+    description: "Retrieve a bounded text extract and official links for one Find Case Law judgment path such as ewca/civ/2024/123 or a current d-UUID identifier. This is not later-treatment verification.",
     inputSchema: {
       type: "object",
       properties: {
@@ -267,6 +269,7 @@ function metadata(source, url, warning) {
 export function parseAtomFeed(xml, limit = 10) {
   const entries = xml.match(/<entry>([\s\S]*?)<\/entry>/gi) || [];
   return entries.slice(0, limit).map(entry => ({
+    ...(firstTag(entry, "tna:contenthash") ? { content_hash: firstTag(entry, "tna:contenthash") } : {}),
     title: textFromXml(firstTag(entry, "title")),
     published: firstTag(entry, "published") || undefined,
     updated: firstTag(entry, "updated") || undefined,
@@ -433,7 +436,7 @@ async function searchUkCaseLaw(args) {
 }
 
 async function getUkCaseLaw(args) {
-  const path = normalizeOfficialPath(args.judgment_path, /^(?:uksc|ukpc|ewca\/(?:civ|crim)|ewhc\/[a-z0-9-]+|ewcc|ewfc|ewcop(?:\/t\d)?|eat|ukut\/[a-z0-9-]+|ukftt\/[a-z0-9-]+)\/\d{4}\/\d+$/i, "judgment_path");
+  const path = normalizeOfficialPath(args.judgment_path, /^(?:(?:uksc|ukpc|ewca\/(?:civ|crim)|ewhc\/[a-z0-9-]+|ewcc|ewfc|ewcop(?:\/t\d)?|eat|ukut\/[a-z0-9-]+|ukftt\/[a-z0-9-]+)\/\d{4}\/\d+|d-[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12})$/i, "judgment_path");
   const maxChars = clamp(args.max_chars, 12_000, MAX_TEXT_CHARS);
   const url = `${UK_CASE_LAW_BASE}/${path}/data.xml`;
   const { body } = await fetchResponse(url, { headers: { Accept: "application/akn+xml, application/xml" } });
@@ -441,6 +444,9 @@ async function getUkCaseLaw(args) {
   return {
     ...metadata("The National Archives Find Case Law", url, "This is not later-treatment or appeal-history verification. Coverage is incomplete; use reasonable request volumes and observe the Open Justice Licence."),
     judgment_path: path,
+    content_hash: firstTag(body, "uk:hash") || undefined,
+    source_version: body.match(/<FRBRdate\b[^>]*date=["']([^"']+)["'][^>]*name=["']transform["']/i)?.[1] || undefined,
+    paragraph_locators: [...body.matchAll(/<p\b[^>]*eId=["']([^"']+)["'][^>]*>/gi)].slice(0, 100).map(match => match[1]),
     public_url: `${UK_CASE_LAW_BASE}/${path}`,
     text_extract: text.slice(0, maxChars),
     truncated: text.length > maxChars,
@@ -650,6 +656,7 @@ async function getGazetteNotice(args) {
 }
 
 export async function callTool(name, args = {}) {
+  if (RESEARCH_TOOLS.some(tool => tool.name === name)) return researchConnector(name, args);
   if (name === "search_us_federal_register") return searchFederalRegister(args);
   if (name === "get_us_federal_register_document") return getFederalRegisterDocument(args);
   if (name === "search_us_rulemaking") return searchRulemaking(args);

@@ -1,6 +1,6 @@
 ---
 name: singapore-authority-validator
-description: "Singapore singapore legislation, judgments, hierarchy, temporal validity and citation verification. Use when asked: \"Verify the supplied Singapore authorities and whether they support the draft propositions.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore legislation, judgments, hierarchy, temporal validity and citation verification. Use when asked: \"Verify the supplied Singapore authorities and whether they support the draft propositions.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Authority Validator

@@ -29,7 +29,7 @@ The Managing Partner asks for one of two modes. Follow the [lawyer operating mod
 
 For a cross-border matter, each counsel covers only its own jurisdiction. The Managing Partner reconciles them.
 
-**Coverage.** US Counsel is an MVP module with 6 US-specific skills. Neutral skills carry most US work. Say so in every intake assessment, and flag State-law areas without maintained coverage.
+**Coverage.** US Counsel is a scoped module with 10 US-specific skills. Neutral skills carry most US work. Say so in every intake assessment, and flag State-law areas without maintained coverage.
 
 ## Inputs
 
@@ -73,3 +73,12 @@ Add a jurisdiction layer appropriate to the task, normally identifying:
 Verify load-bearing propositions against current primary material where available. Preserve source provenance, tool/query details and pinpoints. Distinguish binding authority from persuasive authority, unpublished or nonprecedential decisions, agency guidance, docket material, discovery sources and commentary. A CourtListener result is not proof of later treatment; Regulations.gov docket material is not the final rule; and connector availability is not proof that a search was run.
 
 Do not infer that an authority remains good law merely because no negative treatment was found. Do not calculate a final deadline from incomplete dates, claim filing readiness without current court-specific checks, or present unavailable material as verified.
+
+## Transaction support routing
+
+Use the following task-specific skills with the owning specialist; dispatch requests only through the Managing Partner. General applicability checks remain the first route where the actual task or governing law is unclear.
+
+- [US Private-Company Governance Reviewer](../skills/us-private-company-governance-reviewer/SKILL.md) — specialist: Corporate Lawyer.
+- [US Transaction Approvals Screener](../skills/us-transaction-approvals-checker/SKILL.md) — specialist: Compliance Lawyer.
+- [US Commercial Contract Reviewer](../skills/us-commercial-contract-reviewer/SKILL.md) — specialist: Contracts Lawyer.
+- [US IP Ownership Diligence Checker](../skills/us-ip-ownership-diligence-checker/SKILL.md) — specialist: Ip Lawyer.

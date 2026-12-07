@@ -105,3 +105,10 @@ Request [Argentina Counsel](argentina-counsel.md) through the Managing Partner. 
 ## Kazakhstan local-law support
 
 Request [Kazakhstan Counsel](kazakhstan-counsel.md) through the Managing Partner. Use [kazakhstan-contract-law-reviewer](../skills/kazakhstan-contract-law-reviewer/SKILL.md) within its jurisdiction gate; retain specialist ownership and verify primary text.
+
+## Transaction support additions
+
+Request local-law intake and verification through the Managing Partner. New task-specific routes:
+
+- [US Commercial Contract Reviewer](../skills/us-commercial-contract-reviewer/SKILL.md) — Review a US commercial agreement from the represented party’s perspective using the identified governing State, transaction type and mandatory-law context. Use for risk analysis, redlines and deal consents.
+- [UK Commercial Contract Reviewer](../skills/uk-commercial-contract-reviewer/SKILL.md) — Review a UK commercial agreement with the correct England-and-Wales, Scottish, Northern Irish or applicable UK-wide legal layer. Use for party-specific risks, redlines and transaction consents.

@@ -1,7 +1,7 @@
 version: 1
 jurisdiction: uk
 agent: uk-counsel
-skill_count: 6
+skill_count: 10
 skills:
   corporate:
     - uk-companies-act-compliance-checker
@@ -14,3 +14,8 @@ skills:
     - uk-data-protection-compliance-checker
   insolvency:
     - uk-insolvency-applicability-checker
+  transaction_support:
+    - uk-transaction-approvals-checker
+    - uk-business-transfer-employment-reviewer
+    - uk-commercial-contract-reviewer
+    - uk-ip-ownership-diligence-checker

@@ -1,0 +1,4 @@
+interface:
+  display_name: "US IP Ownership Diligence Checker"
+  short_description: "US: IP Ownership Diligence Checker"
+  default_prompt: "Use $legal-ai-skills:us-ip-ownership-diligence-checker. A US target says it owns founder code written before incorporation and patents developed by contractors. Only repository access, invoices and a TSDR status result are supplied. Review the ownership evidence."

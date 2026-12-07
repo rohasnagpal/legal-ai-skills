@@ -3,11 +3,11 @@
 version: 1
 generated_by: scripts/build-skill-registry.rb
 counts:
-  legal_skills: 467
+  legal_skills: 479
   specialist_lawyers: 18
   jurisdiction_counsel: 15
-  workflows: 29
-  jurisdiction_specific_skills: 292
+  workflows: 32
+  jurisdiction_specific_skills: 304
 skills:
 - skill_id: activity-decision-logger
   name: Activity and Decision Logger
@@ -4162,7 +4162,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore-seated arbitration, mediation, court support and award enforcement.
+  summary: Singapore-seated arbitration, mediation, court support and award enforcement.
 - skill_id: singapore-authority-validator
   name: Singapore Authority Validator
   category: review
@@ -4173,7 +4173,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore legislation, judgments, hierarchy, temporal validity and citation verification.
+  summary: Singapore legislation, judgments, hierarchy, temporal validity and citation verification.
 - skill_id: singapore-banking-finance-regulatory-checker
   name: Singapore Banking and Finance Regulatory Checker
   category: review
@@ -4184,7 +4184,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore financing, security, guarantees, regulated activities and financial-services obligations.
+  summary: Singapore financing, security, guarantees, regulated activities and financial-services obligations.
 - skill_id: singapore-civil-procedure-checker
   name: Singapore Civil Procedure Checker
   category: review
@@ -4195,7 +4195,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore civil jurisdiction, pre-action steps, claims, service, case management and enforcement.
+  summary: Singapore civil jurisdiction, pre-action steps, claims, service, case management and enforcement.
 - skill_id: singapore-companies-compliance-checker
   name: Singapore Companies Compliance Checker
   category: review
@@ -4217,7 +4217,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore consumer transactions, unfair practices, defective goods and dispute routes.
+  summary: Singapore consumer transactions, unfair practices, defective goods and dispute routes.
 - skill_id: singapore-contract-law-reviewer
   name: Singapore Contract Law Reviewer
   category: review
@@ -4228,7 +4228,18 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore-governed commercial contracts, remedies and negotiation positions.
+  summary: Singapore-governed commercial contracts, remedies and negotiation positions.
+- skill_id: singapore-corporate-registry-diligence-reviewer
+  name: Singapore Corporate Registry Diligence Reviewer
+  category: review
+  practice_area: corporate
+  jurisdiction: singapore
+  owner: corporate-lawyer
+  shared_with:
+  - singapore-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Reconcile Singapore ACRA records with supplied corporate, ownership and transaction documents for diligence.
 - skill_id: singapore-counsel
   name: Singapore Counsel
   category: firm-operations
@@ -4249,7 +4260,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore investigations, arrest, bail, charges, trial, sentencing and appeals.
+  summary: Singapore investigations, arrest, bail, charges, trial, sentencing and appeals.
 - skill_id: singapore-data-protection-compliance-checker
   name: Singapore Data Protection Compliance Checker
   category: review
@@ -4260,7 +4271,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore PDPA scope, processing, transfers, incidents and compliance evidence.
+  summary: Singapore PDPA scope, processing, transfers, incidents and compliance evidence.
 - skill_id: singapore-employment-law-applicability-checker
   name: Singapore Employment Law Applicability Checker
   category: review
@@ -4271,7 +4282,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore employment coverage, contracts, dismissal, wages, work passes and workplace claims.
+  summary: Singapore employment coverage, contracts, dismissal, wages, work passes and workplace claims.
 - skill_id: singapore-family-law-applicability-checker
   name: Singapore Family Law Applicability Checker
   category: review
@@ -4282,7 +4293,18 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore marriage, divorce, children, maintenance, protection, adoption, succession and probate.
+  summary: Singapore marriage, divorce, children, maintenance, protection, adoption, succession and probate.
+- skill_id: singapore-financial-services-licensing-assessor
+  name: Singapore Financial-Services Licensing Assessor
+  category: analysis
+  practice_area: banking-finance
+  jurisdiction: singapore
+  owner: banking-finance-lawyer
+  shared_with:
+  - singapore-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Assess Singapore financial-services permissions for identified activities, entities and customer flows, including transaction-related licensing implications.
 - skill_id: singapore-insolvency-applicability-checker
   name: Singapore Insolvency Applicability Checker
   category: review
@@ -4293,7 +4315,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore corporate restructuring, winding up, personal bankruptcy and cross-border insolvency.
+  summary: Singapore corporate restructuring, winding up, personal bankruptcy and cross-border insolvency.
 - skill_id: singapore-investigation-evidence-checker
   name: Singapore Investigation and Evidence Checker
   category: review
@@ -4304,7 +4326,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore investigations, corruption, digital evidence, preservation, privilege and admissibility.
+  summary: Singapore investigations, corruption, digital evidence, preservation, privilege and admissibility.
 - skill_id: singapore-ip-protection-checker
   name: Singapore IP Protection Checker
   category: review
@@ -4315,7 +4337,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore IP ownership, registration, licensing, infringement, opposition and remedies.
+  summary: Singapore IP ownership, registration, licensing, infringement, opposition and remedies.
 - skill_id: singapore-property-law-reviewer
   name: Singapore Property Law Reviewer
   category: review
@@ -4326,7 +4348,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore title, conveyancing, tenancies, development, strata and property disputes.
+  summary: Singapore title, conveyancing, tenancies, development, strata and property disputes.
 - skill_id: singapore-public-law-remedies-checker
   name: Singapore Public Law Remedies Checker
   category: review
@@ -4337,7 +4359,7 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore administrative decisions, constitutional issues, statutory appeals and public procurement.
+  summary: Singapore administrative decisions, constitutional issues, statutory appeals and public procurement.
 - skill_id: singapore-regulatory-compliance-checker
   name: Singapore Regulatory Compliance Checker
   category: review
@@ -4348,7 +4370,18 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore business regulation, licensing, competition, AML/CFT and sector obligations.
+  summary: Singapore business regulation, licensing, competition, AML/CFT and sector obligations.
+- skill_id: singapore-restructuring-and-amalgamation-planner
+  name: Singapore Restructuring and Amalgamation Planner
+  category: advice-and-planning
+  practice_area: corporate
+  jurisdiction: singapore
+  owner: corporate-lawyer
+  shared_with:
+  - singapore-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Compare Singapore restructuring and amalgamation routes for an identified group and transaction, including eligibility, evidence and execution dependencies.
 - skill_id: singapore-tax-applicability-checker
   name: Singapore Tax Applicability Checker
   category: review
@@ -4359,7 +4392,18 @@ skills:
   - singapore-counsel
   counts_as_legal_skill: true
   review_required: true
-  summary: Singapore singapore income tax, GST, withholding, stamp duties, treaties, assessments and appeals.
+  summary: Singapore income tax, GST, withholding, stamp duties, treaties, assessments and appeals.
+- skill_id: singapore-transaction-approvals-checker
+  name: Singapore Transaction Approvals Screener
+  category: review
+  practice_area: compliance
+  jurisdiction: singapore
+  owner: compliance-lawyer
+  shared_with:
+  - singapore-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Screen Singapore transaction steps for competition, corporate, sector, investment-screening and contractual approvals or notifications.
 - skill_id: south-africa-arbitration-procedure-checker
   name: South African Arbitration Procedure Checker
   category: review
@@ -4974,6 +5018,28 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'UAE: Verify federal corporate tax, VAT and excise scope, residence, free-zone treatment and FTA dispute channels; do not equate free-zone status with exemption.'
+- skill_id: uk-business-transfer-employment-reviewer
+  name: UK Business-Transfer Employment Reviewer
+  category: review
+  practice_area: employment
+  jurisdiction: uk
+  owner: employment-lawyer
+  shared_with:
+  - uk-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review employment implications of a proposed UK business transfer, service change, acquisition or integration.
+- skill_id: uk-commercial-contract-reviewer
+  name: UK Commercial Contract Reviewer
+  category: review
+  practice_area: contracts
+  jurisdiction: uk
+  owner: contracts-lawyer
+  shared_with:
+  - uk-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review a UK commercial agreement with the correct England-and-Wales, Scottish, Northern Irish or applicable UK-wide legal layer.
 - skill_id: uk-companies-act-compliance-checker
   name: UK Companies Act Compliance Checker
   category: review
@@ -5028,6 +5094,39 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Maps potentially applicable UK corporate insolvency and restructuring routes for an identified entity and objective.
+- skill_id: uk-ip-ownership-diligence-checker
+  name: UK IP Ownership Diligence Checker
+  category: review
+  practice_area: ip
+  jurisdiction: uk
+  owner: ip-lawyer
+  shared_with:
+  - uk-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review the chain of ownership, licensing and transfer of UK-related IP in diligence, reconciling creator agreements with available official records.
+- skill_id: uk-transaction-approvals-checker
+  name: UK Transaction Approvals Screener
+  category: review
+  practice_area: compliance
+  jurisdiction: uk
+  owner: compliance-lawyer
+  shared_with:
+  - uk-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Screen a transaction for potentially applicable UK competition, investment-screening, corporate and sector approvals, separating territorial and contractual questions.
+- skill_id: us-commercial-contract-reviewer
+  name: US Commercial Contract Reviewer
+  category: review
+  practice_area: contracts
+  jurisdiction: us
+  owner: contracts-lawyer
+  shared_with:
+  - us-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review a US commercial agreement from the represented party’s perspective using the identified governing State, transaction type and mandatory-law context.
 - skill_id: us-counsel
   name: US Counsel
   category: firm-operations
@@ -5071,6 +5170,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Separates federal, State, territorial, tribal and local issues in a US matter, identifies the relevant sovereign and forum, and flags choice-of-law, pre-emption, Erie and concurrent-jurisdiction questions.
+- skill_id: us-ip-ownership-diligence-checker
+  name: US IP Ownership Diligence Checker
+  category: review
+  practice_area: ip
+  jurisdiction: us
+  owner: ip-lawyer
+  shared_with:
+  - us-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Check the ownership and transfer chain of US-related IP in transaction diligence.
 - skill_id: us-privacy-law-applicability-checker
   name: US Privacy-Law Applicability Checker
   category: review
@@ -5082,6 +5192,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Maps potentially applicable US federal, State and sectoral privacy and data-security laws to an identified entity, data set and processing activity.
+- skill_id: us-private-company-governance-reviewer
+  name: US Private-Company Governance Reviewer
+  category: review
+  practice_area: corporate
+  jurisdiction: us
+  owner: corporate-lawyer
+  shared_with:
+  - us-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review governance, ownership evidence and transaction authority for a US private company under its identified State and entity law.
 - skill_id: us-sec-reporting-checker
   name: US SEC Reporting Checker
   category: review
@@ -5104,6 +5225,17 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Builds an official-source-first research plan for a specified US State, issue, court and material date.
+- skill_id: us-transaction-approvals-checker
+  name: US Transaction Approvals Screener
+  category: review
+  practice_area: compliance
+  jurisdiction: us
+  owner: compliance-lawyer
+  shared_with:
+  - us-counsel
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Screen a proposed transaction for potentially applicable US merger-control, investment-screening, securities and sector approvals.
 - skill_id: vicarious-liability-analyst
   name: Vicarious Liability Analyst
   category: analysis

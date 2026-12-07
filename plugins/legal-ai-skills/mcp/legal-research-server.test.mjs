@@ -1,3 +1,4 @@
+import { RESEARCH_TOOLS } from "./regional-research-connectors.mjs";
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { test } from "node:test";
@@ -79,7 +80,7 @@ test("Gazette search and notice pages yield notice ID, type, date, code and text
   });
 });
 
-test("MCP handshake lists only bounded read-only legal-research tools", async () => {
+test("MCP handshake lists bounded research tools and the explicitly annotated optional paid action", async () => {
   const child = spawn(process.execPath, [new URL("./legal-research-server.mjs", import.meta.url).pathname], { stdio: ["pipe", "pipe", "pipe"] });
   const output = [];
   child.stdout.setEncoding("utf8");
@@ -94,6 +95,7 @@ test("MCP handshake lists only bounded read-only legal-research tools", async ()
   const messages = output.join("").trim().split("\n").map(line => JSON.parse(line));
   assert.equal(messages[0].result.serverInfo.name, "legal-ai-skills-legal-research");
   assert.deepEqual(messages[1].result.tools.map(tool => tool.name), [
+    ...RESEARCH_TOOLS.map(tool => tool.name),
     "search_us_federal_register",
     "get_us_federal_register_document",
     "search_us_rulemaking",

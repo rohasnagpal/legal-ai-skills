@@ -60,3 +60,12 @@ These services are not substitutes for an official opinion, enacted text, rule o
 Federal: `enacted text or official code / official regulation / official court or agency → CourtListener → Cornell LII or Justia → secondary commentary`
 
 State: `official State legislature / judiciary / regulator → CourtListener → Cornell LII or Justia → secondary commentary`
+
+## Transaction-specific starting points
+
+Additional starting points checked on 7 December 2026; this verifies source identity/discovery, not a transaction's legal result. Retrieve the operative provision, current rule and dated threshold/exception when applying a test.
+
+- [FTC current premerger thresholds](https://www.ftc.gov/enforcement/premerger-notification-program/current-thresholds) and [15 USC 18a](https://uscode.house.gov/us/usc/t15/s18a/) for premerger-notification research; do not freeze a dollar amount in a skill.
+- [Official CFIUS filing guidance](https://cfius.gov/filings/filing-guidance/) for investment-screening procedure, with controlling Treasury regulations from eCFR and relevant law.
+- For private-company governance and contracts use the identified State's official code, session laws and controlling courts; no default Delaware or nationwide contract framework.
+- [USPTO](https://www.uspto.gov/) and [US Copyright Office](https://www.copyright.gov/) for official IP records and legal materials; status retrieval is distinct from chain-of-title, validity or infringement analysis.

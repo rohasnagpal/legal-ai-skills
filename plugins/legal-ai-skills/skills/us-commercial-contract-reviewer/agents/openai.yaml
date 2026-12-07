@@ -1,0 +1,4 @@
+interface:
+  display_name: "US Commercial Contract Reviewer"
+  short_description: "US: Commercial Contract Reviewer"
+  default_prompt: "Use $legal-ai-skills:us-commercial-contract-reviewer. We are the customer under this New York-law software/services agreement. Review the liability cap, indemnities and assignment clause for a proposed acquisition; one schedule and a later amendment are missing."

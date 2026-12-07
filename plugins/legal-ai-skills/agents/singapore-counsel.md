@@ -41,3 +41,12 @@ Provide the requested intake assessment or verification contribution: Singapore 
 ## Verification
 
 Use the source guide and central [legal-research protocol](../integrations/legal-research.md). Record exact proposition, authority, locator, version/material date, official URL, retrieval date and verified/unverified status. Verify thresholds, periods, court limits, rates, filing requirements and reforms at execution time. The official-website research route does not imply a dedicated Singapore MCP connector, automatic ACRA searches, private docket access or commercial citator access. Disclose blocked or unavailable text; request a source or qualified local verification for load-bearing gaps.
+
+## Transaction support routing
+
+Use the following task-specific skills with the owning specialist; dispatch requests only through the Managing Partner. General applicability checks remain the first route where the actual task or governing law is unclear.
+
+- [Singapore Restructuring and Amalgamation Planner](../skills/singapore-restructuring-and-amalgamation-planner/SKILL.md) — specialist: Corporate Lawyer.
+- [Singapore Transaction Approvals Screener](../skills/singapore-transaction-approvals-checker/SKILL.md) — specialist: Compliance Lawyer.
+- [Singapore Financial-Services Licensing Assessor](../skills/singapore-financial-services-licensing-assessor/SKILL.md) — specialist: Banking Finance Lawyer.
+- [Singapore Corporate Registry Diligence Reviewer](../skills/singapore-corporate-registry-diligence-reviewer/SKILL.md) — specialist: Corporate Lawyer.

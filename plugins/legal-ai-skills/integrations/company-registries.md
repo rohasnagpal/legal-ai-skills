@@ -35,3 +35,7 @@ If the bundled source does not cover the relevant jurisdiction, a required API k
 > Corporate registry verification is currently unavailable. I can continue from the supplied documents and mark the specific registry checks as outstanding.
 
 Do not claim a clean registry search, good standing or absence of charges without the required source and search scope.
+
+## Singapore and UK regulatory additions
+
+The same MCP server now exposes ACRA selected-dataset searches, account-contract-based ACRA Marketplace lookups, IRAS GST registration and FCA Financial Services Register search/detail. See [regional connector setup](regional-connectors.md) for credentials, exact scope, paid lookup approvals, snapshot dates and outstanding account verification. ACRA open data is not full subscribed registry coverage; GST status is not tax clearance; FCA permissions require substantive review.

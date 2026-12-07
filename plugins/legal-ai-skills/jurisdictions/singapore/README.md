@@ -39,4 +39,13 @@ Examples: Singapore arrest/bail; civil or Syariah family issues; a property purc
 - [Skill ownership map](skill-map.yaml)
 - [Testing guide](../../../../docs/testing-singapore.md)
 
-No dedicated Singapore connector, paid registry entitlement or local professional authority is implied. Use the official sources and report specific unverified points. Source availability and citation accuracy must be checked in each matter.
+Bounded Singapore source adapters and optional ACRA/IRAS registry adapters are bundled; see [connector setup](../../integrations/regional-connectors.md). Their presence does not establish authenticated access, paid registry entitlement or local professional authority. Use actual results and report specific unverified points. Source availability and citation accuracy must be checked in each matter.
+
+## Transaction support
+
+These four task-specific skills supplement existing applicability checks and neutral transaction skills; they do not establish comprehensive local-law coverage or connected account access.
+
+- [Singapore Restructuring and Amalgamation Planner](../../skills/singapore-restructuring-and-amalgamation-planner/SKILL.md) — Compare Singapore restructuring and amalgamation routes for an identified group and transaction, including eligibility, evidence and execution dependencies. Use for structure planning, not an assumption of one global merger mechanism.
+- [Singapore Transaction Approvals Screener](../../skills/singapore-transaction-approvals-checker/SKILL.md) — Screen Singapore transaction steps for competition, corporate, sector, investment-screening and contractual approvals or notifications. Use to establish actual applicability and completion dependencies.
+- [Singapore Financial-Services Licensing Assessor](../../skills/singapore-financial-services-licensing-assessor/SKILL.md) — Assess Singapore financial-services permissions for identified activities, entities and customer flows, including transaction-related licensing implications. Use for a focused licensing perimeter analysis beyond a broad regulatory checklist.
+- [Singapore Corporate Registry Diligence Reviewer](../../skills/singapore-corporate-registry-diligence-reviewer/SKILL.md) — Reconcile Singapore ACRA records with supplied corporate, ownership and transaction documents for diligence. Use to assess dates, identifiers, discrepancies and missing entitled records, not merely retrieve an entity profile.

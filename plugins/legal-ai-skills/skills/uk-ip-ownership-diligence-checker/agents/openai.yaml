@@ -1,0 +1,4 @@
+interface:
+  display_name: "UK IP Ownership Diligence Checker"
+  short_description: "UK: IP Ownership Diligence Checker"
+  default_prompt: "Use $legal-ai-skills:uk-ip-ownership-diligence-checker. A UK software business relies on a contractor invoice and a trade-mark registration as proof that it owns its code and branding. Review title and acquisition-related transfer questions for the buyer."

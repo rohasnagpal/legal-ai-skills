@@ -4,7 +4,19 @@
       "command": "node",
       "args": [
         "${CLAUDE_PLUGIN_ROOT}/mcp/company-registry-server.mjs"
-      ]
+      ],
+      "env": {
+        "ACRA_CONTRACT_FILE": "${ACRA_CONTRACT_FILE:-}",
+        "ACRA_API_KEY": "${ACRA_API_KEY:-}",
+        "ACRA_API_TOKEN": "${ACRA_API_TOKEN:-}",
+        "ACRA_CLIENT_ID": "${ACRA_CLIENT_ID:-}",
+        "ACRA_CLIENT_SECRET": "${ACRA_CLIENT_SECRET:-}",
+        "IRAS_CLIENT_ID": "${IRAS_CLIENT_ID:-}",
+        "IRAS_CLIENT_SECRET": "${IRAS_CLIENT_SECRET:-}",
+        "IRAS_PRODUCTION_ENABLED": "${IRAS_PRODUCTION_ENABLED:-}",
+        "FCA_AUTH_EMAIL": "${FCA_AUTH_EMAIL:-}",
+        "FCA_AUTH_KEY": "${FCA_AUTH_KEY:-}"
+      }
     },
     "document-production": {
       "command": "node",
@@ -18,7 +30,22 @@
         "${CLAUDE_PLUGIN_ROOT}/mcp/legal-research-server.mjs"
       ],
       "env": {
-        "REGULATIONS_GOV_API_KEY": "${REGULATIONS_GOV_API_KEY:-}"
+        "REGULATIONS_GOV_API_KEY": "${REGULATIONS_GOV_API_KEY:-}",
+        "CONGRESS_API_KEY": "${CONGRESS_API_KEY:-}",
+        "PACER_QA_TOKEN": "${PACER_QA_TOKEN:-}",
+        "PACER_TOKEN": "${PACER_TOKEN:-}",
+        "PACER_PRODUCTION_ENABLED": "${PACER_PRODUCTION_ENABLED:-}",
+        "COURTLISTENER_API_TOKEN": "${COURTLISTENER_API_TOKEN:-}",
+        "RECAP_PAID_FETCH_ENABLED": "${RECAP_PAID_FETCH_ENABLED:-}",
+        "PACER_USERNAME": "${PACER_USERNAME:-}",
+        "PACER_PASSWORD": "${PACER_PASSWORD:-}",
+        "USPTO_API_KEY": "${USPTO_API_KEY:-}",
+        "USPTO_TSDR_API_KEY": "${USPTO_TSDR_API_KEY:-}",
+        "FCA_HANDBOOK_CONTRACT_FILE": "${FCA_HANDBOOK_CONTRACT_FILE:-}",
+        "FCA_HANDBOOK_API_KEY": "${FCA_HANDBOOK_API_KEY:-}",
+        "FCA_HANDBOOK_API_TOKEN": "${FCA_HANDBOOK_API_TOKEN:-}",
+        "FCA_HANDBOOK_CLIENT_ID": "${FCA_HANDBOOK_CLIENT_ID:-}",
+        "FCA_HANDBOOK_CLIENT_SECRET": "${FCA_HANDBOOK_CLIENT_SECRET:-}"
       }
     },
     "legal-calculators": {
@@ -45,6 +72,21 @@
       "url": "https://api.govinfo.gov/mcp",
       "headers": {
         "x-api-key": "${GOVINFO_API_KEY:-DEMO_KEY}"
+      }
+    },
+    "data-room": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/mcp/data-room-server.mjs"
+      ],
+      "env": {
+        "LEGAL_AI_DATA_ROOM_ROOT": "${LEGAL_AI_DATA_ROOM_ROOT:-}",
+        "LEGAL_AI_DATA_ROOM_PRINCIPAL": "${LEGAL_AI_DATA_ROOM_PRINCIPAL:-}",
+        "LEGAL_AI_DATA_ROOM_ADMIN": "${LEGAL_AI_DATA_ROOM_ADMIN:-}",
+        "LEGAL_AI_DATA_ROOM_IMPORT_ROOTS": "${LEGAL_AI_DATA_ROOM_IMPORT_ROOTS:-}",
+        "LEGAL_AI_DATA_ROOM_PYTHON": "${LEGAL_AI_DATA_ROOM_PYTHON:-}",
+        "LEGAL_AI_PDFTOTEXT_PATH": "${LEGAL_AI_PDFTOTEXT_PATH:-}",
+        "VCLO_OCRMYPDF_PATH": "${VCLO_OCRMYPDF_PATH:-}"
       }
     }
   }

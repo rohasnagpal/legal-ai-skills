@@ -1,0 +1,4 @@
+interface:
+  display_name: "Singapore Financial-Services Licensing Assessor"
+  short_description: "Singapore: Financial-Services Licensing Assessor"
+  default_prompt: "Use $legal-ai-skills:singapore-financial-services-licensing-assessor. A Singapore platform describes itself as software-only, but its group will handle customer funds and offers services through an affiliate with a licence. Assess each activity and legal entity rather than accept the label."

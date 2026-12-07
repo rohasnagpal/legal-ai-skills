@@ -37,7 +37,7 @@ Source guides record landing-page retrieval and blocking observations from imple
 - China: mainland-only scope; Hong Kong, Macao and Taiwan require separate routing; Chinese text and local implementation.
 - Brazil: federal/state/municipal competence, specialist courts, Portuguese text and tax-period transitions.
 
-After this expansion expect 15 Jurisdiction Counsel, 467 Legal Skills and 292 jurisdiction-specific skills. The routing cases are evaluation fixtures; repository validation does not establish live model performance.
+After this expansion expect 15 Jurisdiction Counsel, 479 Legal Skills and 304 jurisdiction-specific skills. The routing cases are evaluation fixtures; repository validation does not establish live model performance.
 
 ## Argentina and Kazakhstan additions
 

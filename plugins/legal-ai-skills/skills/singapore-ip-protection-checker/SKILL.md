@@ -1,6 +1,6 @@
 ---
 name: singapore-ip-protection-checker
-description: "Singapore singapore IP ownership, registration, licensing, infringement, opposition and remedies. Use when asked: \"Review ownership and Singapore trade mark enforcement for the supplied brand and licence.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore IP ownership, registration, licensing, infringement, opposition and remedies. Use when asked: \"Review ownership and Singapore trade mark enforcement for the supplied brand and licence.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore IP Protection Checker

@@ -21,7 +21,7 @@ Load only the guide relevant to the matter:
 - **[India](../jurisdictions/india/authoritative-sources.md)** — invoke `legal-ai-skills:india-counsel`
 - **[United States](../jurisdictions/us/authoritative-sources.md)** — invoke `legal-ai-skills:us-counsel`
 - **[United Kingdom](../jurisdictions/uk/authoritative-sources.md)** — invoke `legal-ai-skills:uk-counsel`
-- **[Singapore](../jurisdictions/singapore/authoritative-sources.md)** — invoke `legal-ai-skills:singapore-counsel`; covers every specialist practice area through official websites and authorised supplied records, not a dedicated bundled connector
+- **[Singapore](../jurisdictions/singapore/authoritative-sources.md)** — invoke `legal-ai-skills:singapore-counsel`; covers every specialist practice area through official websites and authorised supplied records, bounded source adapters plus authorised supplied records; see [regional connector setup](regional-connectors.md)
 - **[Australia](../jurisdictions/australia/authoritative-sources.md)** — invoke `legal-ai-skills:australia-counsel` for Commonwealth and state or territory applicability and official-source verification across all specialist practice areas.
 
 These are maintained starting points, not guarantees of completeness or availability. For another jurisdiction, identify the official legislature, gazette, courts and regulators; disclose that Legal AI Skills has no maintained registry for it; and limit conclusions if primary law cannot be verified.
@@ -32,12 +32,12 @@ Use the connector that matches the jurisdiction and source; do not treat mere co
 
 - **United States:** CourtListener's hosted MCP for case-law, docket, judge, oral-argument and citation discovery; GovInfo's hosted MCP for official federal publications; and bundled read-only tools for the eCFR (point-in-time federal regulations), Federal Register and Regulations.gov material.
 - **United Kingdom:** bundled read-only tools for legislation.gov.uk, The National Archives Find Case Law, and The Gazette (insolvency, company and probate notices).
-- **Singapore:** maintained official-source routing across all practice areas through SSO, SG Courts Judgments, the Government Gazette and the responsible regulators. There is no dedicated Singapore MCP connector; source access and private registry entitlements must be checked.
+- **Singapore:** bundled bounded SSO and public-judgment retrieval adapters, plus ACRA and IRAS registry adapters. SSO enforces its automated-extraction window; account services require actual credentials/entitlements. Gazette and regulator coverage still uses official-source routing where no adapter exists. See [regional connector setup](regional-connectors.md).
 - **India:** maintained official-source routing through India Code, eGazette, Supreme Court, High Court, tribunal, regulator and eCourts sources where accessible. Legal AI Skills does not claim a bundled unrestricted eCourts API.
 
 CourtListener requires a free account and authorisation. GovInfo and Regulations.gov use free API keys for normal use. The eCFR, Federal Register, legislation.gov.uk, The Gazette and bounded Find Case Law research do not require a key. The Gazette rate-limits automated requests; the connector spaces its requests and reports a rate limit rather than retrying aggressively. If a connector is unavailable or unauthorised, use an available official source or mark the proposition unverified.
 
-The bundled Legal AI Skills adapter is read-only. CourtListener's hosted MCP also publishes account-alert tools; Legal AI Skills must not invoke those tools as part of legal research or without a separate explicit user request and host approval. Legal AI Skills does not submit Regulations.gov comments, bulk-download collections, file documents or otherwise modify an external account. Find Case Law requests must remain fair and reasonable; bulk computational analysis requires separate permission from The National Archives.
+The standard bundled Legal AI Skills research tools are read-only. The separately annotated `request_us_recap_pdf` is an optional paid/public-archive action, disabled by default; it requires explicit user approval, document-publicity confirmation and environment opt-in under the [regional connector protocol](regional-connectors.md). CourtListener's hosted MCP also publishes account-alert tools; Legal AI Skills must not invoke those tools as part of legal research or without a separate explicit user request and host approval. Legal AI Skills does not submit Regulations.gov comments, bulk-download collections, file documents or otherwise modify an external account. Find Case Law requests must remain fair and reasonable; bulk computational analysis requires separate permission from The National Archives.
 
 ## Source hierarchy
 
@@ -102,23 +102,23 @@ Delete an authority that cannot be verified rather than replacing it with a gues
 
 ## Canada
 
-Use [Canada Counsel](../agents/canada-counsel.md) and the [official-source guide](../jurisdictions/canada/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, not a dedicated bundled connector.
+Use [Canada Counsel](../agents/canada-counsel.md) and the [official-source guide](../jurisdictions/canada/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, bounded source adapters plus authorised supplied records; see [regional connector setup](regional-connectors.md).
 
 ## UAE
 
-Use [UAE Counsel](../agents/uae-counsel.md) and the [official-source guide](../jurisdictions/uae/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, not a dedicated bundled connector.
+Use [UAE Counsel](../agents/uae-counsel.md) and the [official-source guide](../jurisdictions/uae/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, bounded source adapters plus authorised supplied records; see [regional connector setup](regional-connectors.md).
 
 ## New Zealand
 
-Use [New Zealand Counsel](../agents/new-zealand-counsel.md) and the [official-source guide](../jurisdictions/new-zealand/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, not a dedicated bundled connector.
+Use [New Zealand Counsel](../agents/new-zealand-counsel.md) and the [official-source guide](../jurisdictions/new-zealand/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, bounded source adapters plus authorised supplied records; see [regional connector setup](regional-connectors.md).
 
 ## South Africa
 
-Use [South Africa Counsel](../agents/south-africa-counsel.md) and the [official-source guide](../jurisdictions/south-africa/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, not a dedicated bundled connector.
+Use [South Africa Counsel](../agents/south-africa-counsel.md) and the [official-source guide](../jurisdictions/south-africa/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, bounded source adapters plus authorised supplied records; see [regional connector setup](regional-connectors.md).
 
 ## Ireland
 
-Use [Ireland Counsel](../agents/ireland-counsel.md) and the [official-source guide](../jurisdictions/ireland/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, not a dedicated bundled connector.
+Use [Ireland Counsel](../agents/ireland-counsel.md) and the [official-source guide](../jurisdictions/ireland/authoritative-sources.md) across all specialist areas. This is a maintained jurisdiction module; it uses authorised website research and supplied records, bounded source adapters plus authorised supplied records; see [regional connector setup](regional-connectors.md).
 
 ## Argentina
 
@@ -127,3 +127,7 @@ Use [Argentina Counsel](../agents/argentina-counsel.md) and the [official-source
 ## Kazakhstan
 
 Use [Kazakhstan Counsel](../agents/kazakhstan-counsel.md) and the [official-source guide](../jurisdictions/kazakhstan/authoritative-sources.md) across specialist areas. This module uses authorised website research and supplied records, not a dedicated connector; source and translation limits are recorded explicitly.
+
+## Additional US, UK and Singapore adapters
+
+Congress.gov, PACER, RECAP record/status retrieval, USPTO ODP/TSDR and FCA Handbook support extend this server. Account setup, paid-action boundaries, source contracts and live-verification limits are documented in [regional connectors](regional-connectors.md). The company-registry server adds ACRA, IRAS GST and FCA Register tools. These optional sources are not automatically added to the connected-source count.

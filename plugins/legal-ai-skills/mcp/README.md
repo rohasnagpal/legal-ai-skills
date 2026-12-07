@@ -46,7 +46,7 @@ Legal AI Skills includes two hosted official MCP connections and one bundled rea
 - **GovInfo MCP:** official US federal publications. Set `GOVINFO_API_KEY` to a free api.data.gov key for normal use; the shared `DEMO_KEY` is heavily rate-limited and suitable only for limited initial testing.
 - **Bundled legal-research adapter:** eCFR, Federal Register, Regulations.gov, legislation.gov.uk, The National Archives Find Case Law and The Gazette. Set `REGULATIONS_GOV_API_KEY` for Regulations.gov; the other included sources do not require a key.
 
-The bundled adapter is dependency-free and read-only. It exposes bounded search and retrieval operations, includes source URLs and retrieval timestamps, and never submits regulatory comments, performs filing actions or bulk-downloads a collection. CourtListener's hosted server also publishes account-alert tools; Codex disables those tools and a bundled Claude Code hook blocks them, keeping Legal AI Skills read-only on both hosts. Find Case Law use must remain fair and reasonable; bulk computational analysis requires separate permission from The National Archives.
+The standard bundled research tools are dependency-free and read-only; the separately gated paid RECAP action is an explicit exception. It exposes bounded search and retrieval operations, includes source URLs and retrieval timestamps, and never submits regulatory comments, performs filing actions or bulk-downloads a collection. The separately annotated optional `request_us_recap_pdf` is a paid action that adds a public document to RECAP; it is disabled by default and requires express charge/public-archive approval. CourtListener's hosted server also publishes account-alert tools; Codex disables those tools and a bundled Claude Code hook blocks them, blocking those account-alert writes on both hosts. Find Case Law use must remain fair and reasonable; bulk computational analysis requires separate permission from The National Archives.
 
 Run its tests with:
 
@@ -74,3 +74,11 @@ Run its tests, which use fixtures and no network access, with:
 node --test mcp/sanctions-screening-server.test.mjs
 ```
 
+
+## US, UK and Singapore additions
+
+The existing registry and research servers import `regional-registry-connectors.mjs`, `regional-research-connectors.mjs` and shared `connector-utils.mjs`. No additional MCP process or lawyer agent is required. Setup, provider access contracts, exact tool coverage and paid/public-archive restrictions are in [regional connectors](../integrations/regional-connectors.md). Run `get_regional_connector_status` to inspect local configuration without network calls. Optional tools being listed does not mean their accounts are authenticated.
+
+## Local data-room service
+
+`data-room-server.mjs` exposes local ingestion, immutable versions, lexical cited retrieval, coverage, room/document ACLs, preservation holds, audit and deletion/recovery. It calls the bundled Python standard-library worker; native PDF extraction and OCR use optional installed engines. No default case store or external upload is created. [Setup, supported formats, trust boundary and deletion scope](../integrations/data-room.md). The service is registered for both hosts and is separate from document production.

@@ -29,7 +29,7 @@ The Managing Partner asks for one of two modes. Follow the [lawyer operating mod
 
 For a cross-border matter, each counsel covers only its own jurisdiction. The Managing Partner reconciles them.
 
-**Coverage.** UK Counsel is an MVP module with 6 UK-specific skills. Neutral skills carry most UK work. Say so in every intake assessment, and flag Scottish and Northern Irish matters where coverage is thinner.
+**Coverage.** UK Counsel is a scoped module with 10 UK-specific skills. Neutral skills carry most UK work. Say so in every intake assessment, and flag Scottish and Northern Irish matters where coverage is thinner.
 
 ## Inputs
 
@@ -74,3 +74,12 @@ Add a jurisdiction layer appropriate to the task, normally identifying:
 Verify load-bearing propositions against current primary material where available. Preserve source provenance, tool/query details and pinpoints. Distinguish binding authority from persuasive decisions in another UK jurisdiction, regulator guidance, explanatory material, discovery sources and commentary. Find Case Law is not a citator or complete judgment record, and a legislation extract does not replace checking extent, commencement, amendments and outstanding effects.
 
 Do not treat a press summary or headnote as the judgment, assume revised legislation has no outstanding effects, calculate a final deadline from incomplete dates, claim filing readiness without current forum checks, or present unavailable material as verified.
+
+## Transaction support routing
+
+Use the following task-specific skills with the owning specialist; dispatch requests only through the Managing Partner. General applicability checks remain the first route where the actual task or governing law is unclear.
+
+- [UK Transaction Approvals Screener](../skills/uk-transaction-approvals-checker/SKILL.md) — specialist: Compliance Lawyer.
+- [UK Business-Transfer Employment Reviewer](../skills/uk-business-transfer-employment-reviewer/SKILL.md) — specialist: Employment Lawyer.
+- [UK Commercial Contract Reviewer](../skills/uk-commercial-contract-reviewer/SKILL.md) — specialist: Contracts Lawyer.
+- [UK IP Ownership Diligence Checker](../skills/uk-ip-ownership-diligence-checker/SKILL.md) — specialist: Ip Lawyer.

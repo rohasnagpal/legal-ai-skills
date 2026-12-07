@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+SCRIPT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+. "${SCRIPT_DIR}/node-locator.sh"
+if NODE_BIN=$(find_node); then
+  exec "${NODE_BIN}" "${SCRIPT_DIR}/data-room-server.mjs"
+fi
+echo "The local data room needs Node.js 18+ and Python 3.10+ with SQLite FTS5." >&2
+exit 127

@@ -37,3 +37,12 @@ Use [M&A Legal Due Diligence](../../workflows/m-and-a-due-diligence.md), led by 
 - Flags assumptions supporting transaction-impact conclusions.
 - Verifies material legal propositions against current primary authority where available.
 - Does not describe an unavailable authority or registry source as verified.
+
+## Indexed-data-room and transaction hand-off assertions
+
+- Use configured data-room tools only within explicit storage/source authority; otherwise use an honest manual inventory and original locators.
+- Preserve document/version IDs and hashes, real PDF pages or native locators, extraction gaps, query scope and actual reviewed locations. Retrieved chunks do not mark all 80 indexed/requested documents reviewed.
+- A replacement with failed extraction remains a current coverage gap; old readable text is not silently treated as current.
+- Corporate as Matter Owner reconciles supporting contributions and submits one report to the Managing Partner; the Managing Partner does final review and dispatch.
+- Use the new local transaction skills only for the verified local question. Pass structure, approval and completion questions to the corresponding shared workflow only if within the user mandate.
+- Preserve contradictory ownership evidence and exact contractual consent wording; paid/source configuration and sandbox results do not establish a verified registry check or clearance.

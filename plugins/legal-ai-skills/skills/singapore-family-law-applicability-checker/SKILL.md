@@ -1,6 +1,6 @@
 ---
 name: singapore-family-law-applicability-checker
-description: "Singapore singapore marriage, divorce, children, maintenance, protection, adoption, succession and probate. Use when asked: \"A Singapore family matter involves a Muslim marriage, children and property. Identify the applicable regimes and forums.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore marriage, divorce, children, maintenance, protection, adoption, succession and probate. Use when asked: \"A Singapore family matter involves a Muslim marriage, children and property. Identify the applicable regimes and forums.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Family Law Applicability Checker

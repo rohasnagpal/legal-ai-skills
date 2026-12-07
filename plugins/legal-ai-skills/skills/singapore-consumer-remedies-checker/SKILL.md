@@ -1,6 +1,6 @@
 ---
 name: singapore-consumer-remedies-checker
-description: "Singapore singapore consumer transactions, unfair practices, defective goods and dispute routes. Use when asked: \"A Singapore consumer received defective goods. Assess remedies and available claim routes.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore consumer transactions, unfair practices, defective goods and dispute routes. Use when asked: \"A Singapore consumer received defective goods. Assess remedies and available claim routes.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Consumer Remedies Checker

@@ -1,7 +1,7 @@
 version: 1
 jurisdiction: us
 agent: us-counsel
-skill_count: 6
+skill_count: 10
 skills:
   jurisdiction_and_research:
     - us-federal-state-issue-mapper
@@ -14,3 +14,8 @@ skills:
     - us-employment-law-applicability-checker
   privacy:
     - us-privacy-law-applicability-checker
+  transaction_support:
+    - us-private-company-governance-reviewer
+    - us-transaction-approvals-checker
+    - us-commercial-contract-reviewer
+    - us-ip-ownership-diligence-checker

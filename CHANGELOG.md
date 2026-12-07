@@ -1,5 +1,27 @@
 # Changelog
 
+## 4.8.0 — 2026-12-07
+
+### Added
+
+- Twelve focused transaction skills: four each for the US, UK and Singapore, with jurisdiction gates, existing-specialist ownership, counsel verification and behavioural scenarios.
+- Three shared workflows: cross-border merger and restructuring, transaction approvals and consents, and completion/post-completion integration. M&A diligence now tracks authorised data-room ingestion, immutable source versions, actual reading coverage and phase hand-offs.
+- A local data-room MCP service with bounded document/PDF/OCR ingestion, preserved originals, immutable versions, cited SQLite FTS5 retrieval, room/document ACLs, coverage inventories, audit, preservation holds and deletion/recovery. Includes a runnable synthetic merger demo and setup/acceptance documentation.
+- Optional US/UK/Singapore adapters for Congress.gov, PACER/RECAP, USPTO ODP/TSDR, FCA Register/Handbook, ACRA and IRAS GST; bounded Singapore legal-source retrieval and Find Case Law UUID/hash/locator support. Includes credential/configuration status, account-contract gates and disabled-by-default paid/public-archive controls.
+- Correct duplicate Singapore wording in skill descriptions.
+
+### Catalogue and validation
+
+- 18 Specialist Lawyers, 15 Jurisdiction Counsel, 479 Legal Skills and 32 Workflows. Mapped local coverage: 10 US, 10 UK and 22 Singapore skills.
+- New skills include 26 behavioural evaluation fixtures and three end-to-end workflow scenarios; these are not claims of completed live model evaluations.
+- Local software checks cover 68 Node tests, six delegation scorer tests (14 assertions), skill/repository validation, synthetic data-room retrieval and archive contents/integrity.
+
+### Access and operational limits
+
+- Account-dependent adapters require credentials, entitlements and, where applicable, verified subscribed API contracts. Tool presence does not mean authenticated access or completed legal verification.
+- The data room uses local lexical retrieval, not external embeddings. It requires Python/SQLite FTS5, explicit host storage/identity/import scope and available PDF/OCR engines. Access controls operate at the trusted local process boundary; deletion does not erase external sources, backups or copies already delivered to a host.
+- No paid request, public RECAP upload, filing or website deployment is part of this release.
+
 ## 4.7.0 — 2026-12-07
 
 - Add Police and Law Enforcement Lawyer, 15 India-specific police skills, five workflows, working templates and evaluation scenarios. Reuse evidence/investigation capabilities and retain role-based routing, legal verification and authorised officer review.

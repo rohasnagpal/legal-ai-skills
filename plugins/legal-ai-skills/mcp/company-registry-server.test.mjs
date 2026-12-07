@@ -1,3 +1,4 @@
+import { REGISTRY_TOOLS } from "./regional-registry-connectors.mjs";
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
 import { test } from "node:test";
@@ -58,7 +59,7 @@ test("SEC search treats numeric input as an exact CIK and deduplicates issuers",
 });
 
 test("SEC user agent identifies the project, supplies contact details and permits an override", () => {
-  assert.match(secUserAgent(""), /^Legal-AI-Skills-by-Rohas\/4\.7\.0/);
+  assert.match(secUserAgent(""), /^Legal-AI-Skills-by-Rohas\/4\.8\.0/);
   assert.match(secUserAgent(""), /\S+@\S+/);
   assert.equal(secUserAgent("Example Legal legal@example.test"), "Example Legal legal@example.test");
 });
@@ -91,6 +92,7 @@ test("MCP stdio handshake lists the registry tools", async () => {
   const messages = output.join("").trim().split("\n").map(line => JSON.parse(line));
   assert.equal(messages[0].result.serverInfo.name, "legal-ai-skills-company-registries");
   assert.deepEqual(messages[1].result.tools.map(tool => tool.name), [
+    ...REGISTRY_TOOLS.map(tool => tool.name),
     "search_legal_entities",
     "get_legal_entity_record",
     "list_company_filings",

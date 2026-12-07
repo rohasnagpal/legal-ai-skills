@@ -1,0 +1,4 @@
+interface:
+  display_name: "US Private-Company Governance Reviewer"
+  short_description: "US: Private-Company Governance Reviewer"
+  default_prompt: "Use $legal-ai-skills:us-private-company-governance-reviewer. Review this Delaware private company for the buyer. The charter, stock ledger and cap table disagree about preferred shares; the proposed sale has no supplied board or class consents."

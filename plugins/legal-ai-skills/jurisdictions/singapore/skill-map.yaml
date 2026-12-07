@@ -1,7 +1,7 @@
 version: 1
 jurisdiction: singapore
 agent: singapore-counsel
-skill_count: 18
+skill_count: 22
 skills:
   corporate:
     - singapore-companies-compliance-checker
@@ -39,3 +39,8 @@ skills:
     - singapore-investigation-evidence-checker
   research:
     - singapore-authority-validator
+  transaction_support:
+    - singapore-restructuring-and-amalgamation-planner
+    - singapore-transaction-approvals-checker
+    - singapore-financial-services-licensing-assessor
+    - singapore-corporate-registry-diligence-reviewer

@@ -1,6 +1,6 @@
 ---
 name: singapore-banking-finance-regulatory-checker
-description: "Singapore singapore financing, security, guarantees, regulated activities and financial-services obligations. Use when asked: \"A Singapore fintech will hold customer funds and provide payment services. Map licences and controls before launch.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore financing, security, guarantees, regulated activities and financial-services obligations. Use when asked: \"A Singapore fintech will hold customer funds and provide payment services. Map licences and controls before launch.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Banking and Finance Regulatory Checker

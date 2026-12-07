@@ -1,0 +1,4 @@
+interface:
+  display_name: "UK Commercial Contract Reviewer"
+  short_description: "UK: Commercial Contract Reviewer"
+  default_prompt: "Use $legal-ai-skills:uk-commercial-contract-reviewer. Act for the supplier under a Scots-law commercial contract. Review the liability and transfer clauses for a proposed asset transfer. Do not assume English contract law applies."

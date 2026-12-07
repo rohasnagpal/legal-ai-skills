@@ -98,3 +98,10 @@ Request [Argentina Counsel](argentina-counsel.md) through the Managing Partner. 
 ## Kazakhstan local-law support
 
 Request [Kazakhstan Counsel](kazakhstan-counsel.md) through the Managing Partner. Use [kazakhstan-ip-protection-checker](../skills/kazakhstan-ip-protection-checker/SKILL.md) within its jurisdiction gate; retain specialist ownership and verify primary text.
+
+## Transaction support additions
+
+Request local-law intake and verification through the Managing Partner. New task-specific routes:
+
+- [US IP Ownership Diligence Checker](../skills/us-ip-ownership-diligence-checker/SKILL.md) — Check the ownership and transfer chain of US-related IP in transaction diligence. Use for employee/founder/contractor assignments, licences and registry inconsistencies; not a freedom-to-operate opinion.
+- [UK IP Ownership Diligence Checker](../skills/uk-ip-ownership-diligence-checker/SKILL.md) — Review the chain of ownership, licensing and transfer of UK-related IP in diligence, reconciling creator agreements with available official records. Use for title gaps and transaction protections.

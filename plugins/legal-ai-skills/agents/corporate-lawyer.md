@@ -108,3 +108,17 @@ Request [Argentina Counsel](argentina-counsel.md) through the Managing Partner. 
 ## Kazakhstan local-law support
 
 Request [Kazakhstan Counsel](kazakhstan-counsel.md) through the Managing Partner. Use [kazakhstan-companies-compliance-checker](../skills/kazakhstan-companies-compliance-checker/SKILL.md) within its jurisdiction gate; retain specialist ownership and verify primary text.
+
+## Transaction support additions
+
+Request local-law intake and verification through the Managing Partner. New task-specific routes:
+
+- [US Private-Company Governance Reviewer](../skills/us-private-company-governance-reviewer/SKILL.md) — Review governance, ownership evidence and transaction authority for a US private company under its identified State and entity law. Use for private-company diligence; SEC reporting is a separate task.
+- [Singapore Restructuring and Amalgamation Planner](../skills/singapore-restructuring-and-amalgamation-planner/SKILL.md) — Compare Singapore restructuring and amalgamation routes for an identified group and transaction, including eligibility, evidence and execution dependencies. Use for structure planning, not an assumption of one global merger mechanism.
+- [Singapore Corporate Registry Diligence Reviewer](../skills/singapore-corporate-registry-diligence-reviewer/SKILL.md) — Reconcile Singapore ACRA records with supplied corporate, ownership and transaction documents for diligence. Use to assess dates, identifiers, discrepancies and missing entitled records, not merely retrieve an entity profile.
+
+## Shared transaction workflows
+
+- [Cross-Border Merger and Restructuring](../workflows/cross-border-merger-and-restructuring.md) — Corporate ownership with bounded supporting-lawyer requests through the Managing Partner.
+- [Transaction Approvals and Consents](../workflows/transaction-approvals-and-consents.md) — Corporate ownership with bounded supporting-lawyer requests through the Managing Partner.
+- [Completion and Post-Completion Integration](../workflows/completion-and-post-completion-integration.md) — Corporate ownership with bounded supporting-lawyer requests through the Managing Partner.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Singapore Restructuring and Amalgamation Planner"
+  short_description: "Singapore: Restructuring and Amalgamation Planner"
+  default_prompt: "Use $legal-ai-skills:singapore-restructuring-and-amalgamation-planner. An Indian company proposes combining with a Singapore group with UK and US subsidiaries. Compare possible structures without assuming all four countries can use a single Singapore amalgamation process."

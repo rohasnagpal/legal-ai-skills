@@ -140,3 +140,11 @@ Request [Argentina Counsel](argentina-counsel.md) through the Managing Partner. 
 ## Kazakhstan local-law support
 
 Request [Kazakhstan Counsel](kazakhstan-counsel.md) through the Managing Partner. Use [kazakhstan-regulatory-compliance-checker](../skills/kazakhstan-regulatory-compliance-checker/SKILL.md) within its jurisdiction gate; retain specialist ownership and verify primary text.
+
+## Transaction support additions
+
+Request local-law intake and verification through the Managing Partner. New task-specific routes:
+
+- [US Transaction Approvals Screener](../skills/us-transaction-approvals-checker/SKILL.md) — Screen a proposed transaction for potentially applicable US merger-control, investment-screening, securities and sector approvals. Use to establish triggers and missing facts before a filing or completion decision.
+- [UK Transaction Approvals Screener](../skills/uk-transaction-approvals-checker/SKILL.md) — Screen a transaction for potentially applicable UK competition, investment-screening, corporate and sector approvals, separating territorial and contractual questions. Use before signing/completion decisions.
+- [Singapore Transaction Approvals Screener](../skills/singapore-transaction-approvals-checker/SKILL.md) — Screen Singapore transaction steps for competition, corporate, sector, investment-screening and contractual approvals or notifications. Use to establish actual applicability and completion dependencies.

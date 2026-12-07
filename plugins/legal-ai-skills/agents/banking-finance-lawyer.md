@@ -108,3 +108,9 @@ Request [Argentina Counsel](argentina-counsel.md) through the Managing Partner. 
 ## Kazakhstan local-law support
 
 Request [Kazakhstan Counsel](kazakhstan-counsel.md) through the Managing Partner. Use [kazakhstan-banking-finance-regulatory-checker](../skills/kazakhstan-banking-finance-regulatory-checker/SKILL.md) within its jurisdiction gate; retain specialist ownership and verify primary text.
+
+## Transaction support additions
+
+Request local-law intake and verification through the Managing Partner. New task-specific routes:
+
+- [Singapore Financial-Services Licensing Assessor](../skills/singapore-financial-services-licensing-assessor/SKILL.md) — Assess Singapore financial-services permissions for identified activities, entities and customer flows, including transaction-related licensing implications. Use for a focused licensing perimeter analysis beyond a broad regulatory checklist.

@@ -39,3 +39,7 @@ If no document source is connected:
 > I need the relevant documents to continue. Upload them here or provide them through an available connected document source. I can proceed on the files supplied and mark the remainder as unavailable.
 
 Never describe Google Drive, SharePoint, OneDrive or another service as connected unless an executable tool confirms it.
+
+## Bundled local data room
+
+For explicitly authorised persistent local ingestion, use the [data-room MCP service](data-room.md). It preserves originals, immutable versions and source locators; indexes supported text locally; enforces host-principal room/document access; reports extraction/retrieval gaps; and supports holds, deletion and recovery. Run `get_data_room_status` first. Scope import roots through trusted host configuration, never a caller-supplied identity. Indexing is not substantive review and lexical retrieval is not exhaustive coverage. Cloud sources still require their own executable connector and authorisation; the data room does not automatically synchronise Google Drive or SharePoint.

@@ -27,7 +27,7 @@ for plugin_json in plugins/*/.codex-plugin/plugin.json; do
         package_entries+=("$optional_entry")
       fi
     done
-    zip -q -r "$zip_path" "${package_entries[@]}"
+    zip -q -r "$zip_path" "${package_entries[@]}" -x '*/__pycache__/*' '*.pyc' '*.sqlite3' '*.sqlite3-*'
   )
   echo "built ${zip_path#"$repo_root/"}"
   count=$((count + 1))

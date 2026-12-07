@@ -959,7 +959,7 @@ end
 
 workflow_headings = ['## Trigger', '## Required inputs', '## Branches', '## Matter Owner and team', '## Review checkpoints', '## Verification', '## Escalation to human review', '## Deliverable', '## Fallback behaviour']
 workflow_files = Dir.glob('plugins/legal-ai-skills/workflows/*.md').sort
-errors << "firm: expected 29 workflows, found #{workflow_files.length}" unless workflow_files.length == 29
+errors << "firm: expected 32 workflows, found #{workflow_files.length}" unless workflow_files.length == 32
 workflow_files.each do |f|
   content = File.read(f, encoding: 'UTF-8')
   workflow_headings.each do |heading|
@@ -1046,6 +1046,48 @@ police_workflows.each do |id|
   path = "plugins/#{CORE_PLUGIN}/workflows/#{id}.md"
   errors << "police module: missing workflow #{id}" unless File.file?(path)
   errors << "police module: Managing Partner does not route #{id}" unless manager.include?("../workflows/#{id}.md")
+end
+
+# The local data-room runtime, protocol and lifecycle tests must ship together.
+%w[mcp/data-room-server.mjs mcp/data-room-worker.py mcp/data_room_extraction.py mcp/launch-data-room mcp/data-room-server.test.mjs integrations/data-room.md].each do |relative|
+  path = "plugins/#{CORE_PLUGIN}/#{relative}"
+  errors << "data room: missing #{path}" unless File.file?(path)
+end
+errors << 'data room: missing deployment test guide' unless File.file?('docs/testing-data-room.md')
+errors << 'data room: missing runnable synthetic demo' unless File.file?('scripts/demo-data-room.mjs')
+
+# Focused transaction modules retain specialist ownership and their local counsel layer.
+transaction_skill_owners = {
+  'us-private-company-governance-reviewer' => ['us', 'corporate-lawyer'],
+  'us-transaction-approvals-checker' => ['us', 'compliance-lawyer'],
+  'us-commercial-contract-reviewer' => ['us', 'contracts-lawyer'],
+  'us-ip-ownership-diligence-checker' => ['us', 'ip-lawyer'],
+  'uk-transaction-approvals-checker' => ['uk', 'compliance-lawyer'],
+  'uk-business-transfer-employment-reviewer' => ['uk', 'employment-lawyer'],
+  'uk-commercial-contract-reviewer' => ['uk', 'contracts-lawyer'],
+  'uk-ip-ownership-diligence-checker' => ['uk', 'ip-lawyer'],
+  'singapore-restructuring-and-amalgamation-planner' => ['singapore', 'corporate-lawyer'],
+  'singapore-transaction-approvals-checker' => ['singapore', 'compliance-lawyer'],
+  'singapore-financial-services-licensing-assessor' => ['singapore', 'banking-finance-lawyer'],
+  'singapore-corporate-registry-diligence-reviewer' => ['singapore', 'corporate-lawyer'],
+}
+transaction_skill_owners.each do |id, (jurisdiction, owner)|
+  row = registry['skills'].find { |skill| skill['skill_id'] == id }
+  unless row && row['owner'] == owner && row['jurisdiction'] == jurisdiction && row['shared_with'].include?("#{jurisdiction}-counsel")
+    errors << "transaction support: #{id} must retain #{owner} ownership and #{jurisdiction} counsel verification"
+  end
+end
+%w[transaction-review-protocol.md transaction-execution-register-template.md].each do |name|
+  errors << "transaction support: missing #{name}" unless File.file?("plugins/#{CORE_PLUGIN}/assets/firm/#{name}")
+end
+%w[cross-border-merger-and-restructuring transaction-approvals-and-consents completion-and-post-completion-integration].each do |name|
+  path = "plugins/#{CORE_PLUGIN}/workflows/#{name}.md"
+  errors << "transaction support: missing workflow #{name}" unless File.file?(path)
+  manager = File.read("plugins/#{CORE_PLUGIN}/agents/managing-partner.md", encoding: 'UTF-8')
+  errors << "transaction support: missing Managing Partner workflow route #{name}" unless manager.include?("../workflows/#{name}.md")
+end
+%w[plugins/legal-ai-skills/tests/transaction-support-behavioral-evals.yaml docs/testing-transaction-support.md].each do |path|
+  errors << "transaction support: missing #{path}" unless File.file?(path)
 end
 
 # ---- 7. Public and jurisdiction catalogue links resolve, and every skill is linked ----

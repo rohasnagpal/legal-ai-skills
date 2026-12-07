@@ -44,3 +44,12 @@ Use the responsible official regulator or public body's site, for example the FC
 ## Preferred sequence
 
 `legislation.gov.uk / National Archives Find Case Law / official court, tribunal or regulator → BAILII for discovery and older material → secondary commentary`
+
+## Transaction-specific starting points
+
+Additional starting points checked on 7 December 2026; confirm underlying legislation, effective dates, territorial scope and the actual facts at use time. These links are not clearance or a representation that every linked rule has been verified for a matter.
+
+- [CMA jurisdiction/procedure guidance](https://www.gov.uk/government/publications/mergers-guidance-on-the-cmas-jurisdiction-and-procedure) and [merger assessment guidance](https://www.gov.uk/government/publications/merger-assessment-guidelines), distinguished from controlling legislation.
+- [National-security acquisition guidance](https://www.gov.uk/guidance/national-security-and-investment-act-guidance-on-acquisitions), with the applicable legislation and rules checked separately.
+- [Business transfers and takeovers](https://www.gov.uk/transfers-takeovers), with the operative employment regulations and relevant territorial regime/authority verified before any applicability or timing conclusion.
+- [IPO ownership-change information](https://www.gov.uk/using-somebody-elses-intellectual-property/trade-marks) for source discovery; reconcile the actual right, transfer instrument, formalities, jurisdiction and recordal evidence rather than infer title from a status record.

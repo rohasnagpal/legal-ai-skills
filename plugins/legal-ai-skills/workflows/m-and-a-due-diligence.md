@@ -32,6 +32,7 @@ Core skills are [m-and-a-diligence-checker](../skills/m-and-a-diligence-checker/
 ## Helpful capability categories
 
 - [document sources](../integrations/document-sources.md) for the data room;
+- [local data-room ingestion and retrieval](../integrations/data-room.md), when the user authorises persistent storage: inventory, immutable versions, cited chunks, access scope and extraction gaps;
 - [company registries](../integrations/company-registries.md) for official entity and filing checks;
 - [email and calendar](../integrations/email-and-calendar.md) for authorised instructions and deadlines;
 - [GitHub](../integrations/github.md) for software ownership and licence diligence;
@@ -41,19 +42,23 @@ Core skills are [m-and-a-diligence-checker](../skills/m-and-a-diligence-checker/
 
 1. Confirm perspective, jurisdiction, target, transaction type, scope and materiality criteria. If none are supplied, use no invented threshold: report significance qualitatively and ask the user to set one where needed.
 2. Locate the documents. If none are accessible, request upload or an available connected source and stop document-dependent conclusions.
-3. Build a document inventory with source, version, date, status, missing schedules and review owner.
+3. Build the document inventory against the expected request list, including source, document/version ID, fingerprint, date, signed/draft status, missing schedules, extraction status and review owner. When persistent local storage is expressly authorised and configured, use `get_data_room_status`, scoped ingestion and the coverage/inventory tools; otherwise maintain the same evidence fields manually from accessible files. Do not claim an unconfigured service ran.
+   - Use targeted, permission-scoped `search_data_room` queries and exact chunk reads; retain the real PDF page or native paragraph/row/slide locator. Record what was actually retrieved and reviewed, separately from what was indexed. Search silence, deferred files and failed/OCR extraction are gaps, not proof of absence.
+   - Set a review baseline and use current manifests/versions. If a document changes, identify affected findings and re-review them; do not silently answer from a superseded readable version. Give each supporting lawyer only its authorised evidence scope; sharing a host principal does not establish agent isolation.
 4. Corporate workstream: structure, capitalization, governance, filings, approvals, related parties and closing authority.
 5. Contracts workstream: material agreements, change of control, assignment, termination, exclusivity, indemnity, liability and consent requirements. Run the CUAD contract sweep in m-and-a-diligence-checker across the agreed material-contracts scope and produce the material-contracts matrix and consents schedule.
 6. Employment workstream: key personnel, terms, disputes, benefits, restrictive covenants and compliance.
 7. IP workstream: ownership, assignments, licences, registrations, repositories and open-source issues where relevant.
 8. Litigation and compliance workstreams: disputes, investigations, orders, licences, regulatory exposure and data/privacy issues.
 9. Legal Research workstream: verify only material legal propositions requiring external authority.
+10. Select the task-specific US/UK/Singapore transaction skills from the jurisdiction maps for governance, contracts, IP, employment, approval screens or registry reconciliation where the issue is actually in scope. Existing general applicability skills remain the route when the task or local nexus is unclear.
+11. Feed proposed structure questions into [Cross-Border Merger and Restructuring](cross-border-merger-and-restructuring.md), approval/consent findings into [Transaction Approvals and Consents](transaction-approvals-and-consents.md), and accepted conditions/actions into [Completion and Post-Completion Integration](completion-and-post-completion-integration.md). These are hand-offs for the requested phase, not a requirement to run every workflow or a declaration that a deal is feasible or complete.
 
 Steps 4–8 may run in parallel where supported. Each workstream must use the same document inventory, scope, severity definitions and finding schema.
 
 ## Consolidation
 
-The Managing Partner reconciles cross-functional findings, removes duplicates, identifies contradictions and links related issues. Each finding must state:
+The Corporate Lawyer as Matter Owner accepts and reconciles cross-functional contributions, removes duplicates, identifies contradictions and links related issues, then sends one consolidated work product to the Managing Partner for final review. Each finding must state:
 
 - ID, area and issue;
 - severity: Critical, High, Medium, Low or Information gap;
@@ -67,9 +72,9 @@ Critical means a potentially transaction-blocking or fundamentally value-alterin
 ## Review checkpoints
 
 1. Scope, materiality and side confirmed before review starts.
-2. Data-room completeness reviewed before findings are graded.
+2. Data-room inventory reconciled against the expected request list and extraction/retrieval/review coverage disclosed before findings are graded; indexing is not complete substantive review.
 3. Each workstream's contribution checked against its request before consolidation.
-4. Consolidated issue register reviewed before the executive report.
+4. Consolidated issue register reviewed before the executive report, with a recheck for replaced/superseded versions and outstanding registry/legal verifications.
 
 ## Verification
 

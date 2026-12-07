@@ -1,6 +1,6 @@
 ---
 name: singapore-regulatory-compliance-checker
-description: "Singapore singapore business regulation, licensing, competition, AML/CFT and sector obligations. Use when asked: \"Audit the supplied Singapore business activities and controls for regulatory obligations.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore business regulation, licensing, competition, AML/CFT and sector obligations. Use when asked: \"Audit the supplied Singapore business activities and controls for regulatory obligations.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Regulatory Compliance Checker

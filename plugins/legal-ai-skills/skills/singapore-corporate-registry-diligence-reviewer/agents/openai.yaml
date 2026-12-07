@@ -1,0 +1,4 @@
+interface:
+  display_name: "Singapore Corporate Registry Diligence Reviewer"
+  short_description: "Singapore: Corporate Registry Diligence Reviewer"
+  default_prompt: "Use $legal-ai-skills:singapore-corporate-registry-diligence-reviewer. Reconcile a monthly ACRA open-data result with a newer cap table and an older business profile for one UEN. The subscribed API is not configured and ownership information conflicts."

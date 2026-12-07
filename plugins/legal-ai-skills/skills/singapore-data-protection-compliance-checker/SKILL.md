@@ -1,6 +1,6 @@
 ---
 name: singapore-data-protection-compliance-checker
-description: "Singapore singapore PDPA scope, processing, transfers, incidents and compliance evidence. Use when asked: \"Assess PDPA compliance for a Singapore company transferring customer data overseas.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore PDPA scope, processing, transfers, incidents and compliance evidence. Use when asked: \"Assess PDPA compliance for a Singapore company transferring customer data overseas.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Data Protection Compliance Checker

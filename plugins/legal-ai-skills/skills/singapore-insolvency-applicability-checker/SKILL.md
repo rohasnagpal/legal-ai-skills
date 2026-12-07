@@ -1,6 +1,6 @@
 ---
 name: singapore-insolvency-applicability-checker
-description: "Singapore singapore corporate restructuring, winding up, personal bankruptcy and cross-border insolvency. Use when asked: \"A Singapore company cannot pay creditors. Compare restructuring and winding-up routes on the supplied evidence.\" Local applicability and primary-source verification precede the specialist work."
+description: "Singapore corporate restructuring, winding up, personal bankruptcy and cross-border insolvency. Use when asked: \"A Singapore company cannot pay creditors. Compare restructuring and winding-up routes on the supplied evidence.\" Local applicability and primary-source verification precede the specialist work."
 ---
 
 # Singapore Insolvency Applicability Checker

@@ -1,0 +1,4 @@
+interface:
+  display_name: "US Transaction Approvals Screener"
+  short_description: "US: Transaction Approvals Screener"
+  default_prompt: "Use $legal-ai-skills:us-transaction-approvals-checker. A Singapore investor proposes taking a minority stake and board rights in a US technology business. Screen the transaction without assuming that a minority investment avoids review; valuation and ultimate ownership are incomplete."

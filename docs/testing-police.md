@@ -4,7 +4,7 @@
 
 Run `ruby scripts/build-skill-registry.rb` and `ruby scripts/validate.rb`.
 
-Expected current totals: 18 Specialist Lawyers, 15 Jurisdiction Counsel, 467 Legal Skills and 29 Workflows. India has 64 mapped local skills, including 15 police skills. Existing foreign country coverage is unchanged; the police module is India-specific.
+Expected current totals: 18 Specialist Lawyers, 15 Jurisdiction Counsel, 479 Legal Skills and 32 Workflows. India has 64 mapped local skills, including 15 police skills. The police module remains India-specific; separate US/UK/Singapore transaction skills are now included in the overall catalogue.
 
 ## Behavioural evaluation
 

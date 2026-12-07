@@ -1,0 +1,4 @@
+interface:
+  display_name: "Singapore Transaction Approvals Screener"
+  short_description: "Singapore: Transaction Approvals Screener"
+  default_prompt: "Use $legal-ai-skills:singapore-transaction-approvals-checker. A Singapore group is acquiring a regulated target with an overseas parent and substantial local operations. Screen the actual steps; the parties say that no public merger decision means the deal is cleared."

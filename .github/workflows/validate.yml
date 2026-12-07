@@ -29,6 +29,14 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Install local PDF text extraction for data-room tests
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+
+      - name: Test local data-room ingestion and retrieval
+        run: node --test plugins/legal-ai-skills/mcp/data-room-server.test.mjs
+
       - name: Test company-registry MCP server
         run: node --test plugins/legal-ai-skills/mcp/company-registry-server.test.mjs
 
@@ -37,6 +45,9 @@ jobs:
 
       - name: Test legal-research MCP server
         run: node --test plugins/legal-ai-skills/mcp/legal-research-server.test.mjs
+
+      - name: Test US, UK and Singapore source adapters
+        run: node --test plugins/legal-ai-skills/mcp/regional-connectors.test.mjs
 
       - name: Test legal calculators
         run: node --test plugins/legal-ai-skills/mcp/legal-calculators-server.test.mjs

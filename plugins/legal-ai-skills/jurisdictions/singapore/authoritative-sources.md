@@ -48,3 +48,12 @@ Institutional arbitration rules must come from the actual agreed institution, fo
 During this check the SSO root returned HTTP 403, PDPC presented a JavaScript verification page, and a SIAC request was blocked. Other official landing pages and the public judgment search were reachable; individual documents still need checking. The Insolvency Office currently announces a move to the Ministry of Law website on 30 November 2026; follow the official destination and preserve the accessed URL/date.
 
 When a primary source is blocked, request the relevant official text or use an authorised browser/manual official route. Label legal conclusions dependent on unavailable material unverified and explain what needs checking. Do not bypass authentication, paywalls or anti-automation controls, bulk crawl, claim comprehensive later-treatment coverage, or upload confidential material merely to obtain a source.
+
+## Transaction-specific starting points
+
+Additional starting points checked on 7 December 2026; retrieve the actual legislation/instrument in force for the transaction date and verify the competent body's current identity, procedure and source access. No fixed threshold, period or availability of a cross-border route is asserted here.
+
+- [ACRA](https://www.acra.gov.sg/) and Singapore Statutes Online for corporate route eligibility, amalgamation/restructuring requirements and current registry/filing practice. An example certificate or fee entry does not establish route eligibility.
+- [CCS merger notification procedures](https://www.ccs.gov.sg/get-in-touch/for-businesses/notify-a-merger/merger-notification-procedures/) and [public merger register](https://www.ccs.gov.sg/case-register/public-register/mergers-and-acquisitions/), checked against the governing legislation, dated guidelines and actual competition facts. A missing public decision is not clearance.
+- [MAS regulation and licensing](https://www.mas.gov.sg/regulation) for sector instruments and activity-specific permission research; verify exact entity, activities, conditions, exclusions and temporal scope.
+- [ACRA open-data and subscribed services](https://www.acra.gov.sg/resources/eservice-tools-portals/api-marketplace/) have different scope, record dates and access requirements. Use available product fields only; do not infer unavailable beneficial ownership or a complete title/financial verification.

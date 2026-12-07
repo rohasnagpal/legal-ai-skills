@@ -2,13 +2,13 @@
 
 Use a host loading this checkout or version 4.3.0 or later, then start a new chat/reload the plugin. These repository changes do not update an existing plugin installation automatically. Never copy skills into a personal skills folder.
 
-Singapore follows the same counsel/specialist architecture as India, US and UK. All 17 practice areas are routed, with 18 local skills (including privacy); this is maintained coverage, not a guarantee that every niche rule or source will be accessible. No dedicated Singapore MCP connector is added.
+Singapore follows the same counsel/specialist architecture as India, US and UK. All 17 practice areas are routed, with 22 local skills (including privacy and four focused transaction skills); this is maintained coverage, not a guarantee that every niche rule or source will be accessible. Bounded Singapore source adapters and optional registry APIs require their actual setup and permissions; tool presence is not live verification.
 
 ## Welcome and routing
 
 > Hello Rohas
 
-Pass: 15 Jurisdiction Counsel including Singapore and Australia; 467 Legal Skills; 292 jurisdiction-specific skills (64 India, 6 US, 6 UK and 18 each for Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan); 18 specialists and 29 workflows. Singapore websites are not added to the 14 connected-source count.
+Pass: 15 Jurisdiction Counsel including Singapore and Australia; 479 Legal Skills; 304 jurisdiction-specific skills (64 India, 10 US, 10 UK, 22 Singapore and 18 each for Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan); 18 specialists and 32 workflows. Singapore websites are not added to the 14 connected-source count.
 
 > What can Singapore Counsel do?
 

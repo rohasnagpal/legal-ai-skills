@@ -1,7 +1,7 @@
 {
   "name": "legal-ai-skills",
-  "version": "4.7.0",
-  "description": "Legal AI Skills by Rohas Nagpal is a free, open-source AI law firm: a Managing Partner, 18 Specialist Lawyers, 15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), 467 legal skills, 29 workflows, official legal-research connectors, company registries, deadline and interest calculators, sanctions-list screening, and local document production.",
+  "version": "4.8.0",
+  "description": "Legal AI Skills by Rohas Nagpal is a free, open-source AI law firm: a Managing Partner, 18 Specialist Lawyers, 15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), 479 legal skills, 32 workflows, official legal-research connectors, company registries, deadline and interest calculators, sanctions-list screening, and local document production.",
   "author": {
     "name": "Rohas Nagpal",
     "email": "rohasnagpal@gmail.com",
@@ -53,7 +53,17 @@
         "HTTPS_PROXY",
         "HTTP_PROXY",
         "NO_PROXY",
-        "NODE_EXTRA_CA_CERTS"
+        "NODE_EXTRA_CA_CERTS",
+        "ACRA_CONTRACT_FILE",
+        "ACRA_API_KEY",
+        "ACRA_API_TOKEN",
+        "ACRA_CLIENT_ID",
+        "ACRA_CLIENT_SECRET",
+        "IRAS_CLIENT_ID",
+        "IRAS_CLIENT_SECRET",
+        "IRAS_PRODUCTION_ENABLED",
+        "FCA_AUTH_EMAIL",
+        "FCA_AUTH_KEY"
       ],
       "startup_timeout_sec": 20,
       "tool_timeout_sec": 60
@@ -84,7 +94,22 @@
         "HTTPS_PROXY",
         "HTTP_PROXY",
         "NO_PROXY",
-        "NODE_EXTRA_CA_CERTS"
+        "NODE_EXTRA_CA_CERTS",
+        "CONGRESS_API_KEY",
+        "PACER_QA_TOKEN",
+        "PACER_TOKEN",
+        "PACER_PRODUCTION_ENABLED",
+        "COURTLISTENER_API_TOKEN",
+        "RECAP_PAID_FETCH_ENABLED",
+        "PACER_USERNAME",
+        "PACER_PASSWORD",
+        "USPTO_API_KEY",
+        "USPTO_TSDR_API_KEY",
+        "FCA_HANDBOOK_CONTRACT_FILE",
+        "FCA_HANDBOOK_API_KEY",
+        "FCA_HANDBOOK_API_TOKEN",
+        "FCA_HANDBOOK_CLIENT_ID",
+        "FCA_HANDBOOK_CLIENT_SECRET"
       ],
       "startup_timeout_sec": 20,
       "tool_timeout_sec": 60
@@ -137,12 +162,29 @@
       },
       "startup_timeout_sec": 20,
       "tool_timeout_sec": 60
+    },
+    "data-room": {
+      "command": "./mcp/launch-data-room",
+      "args": [],
+      "cwd": ".",
+      "env_vars": [
+        "CODEX_MCP_NODE_PATH",
+        "LEGAL_AI_DATA_ROOM_ROOT",
+        "LEGAL_AI_DATA_ROOM_PRINCIPAL",
+        "LEGAL_AI_DATA_ROOM_ADMIN",
+        "LEGAL_AI_DATA_ROOM_IMPORT_ROOTS",
+        "LEGAL_AI_DATA_ROOM_PYTHON",
+        "LEGAL_AI_PDFTOTEXT_PATH",
+        "VCLO_OCRMYPDF_PATH"
+      ],
+      "startup_timeout_sec": 20,
+      "tool_timeout_sec": 180
     }
   },
   "interface": {
     "displayName": "Legal AI Skills by Rohas",
     "shortDescription": "Your AI law firm",
-    "longDescription": "Legal AI Skills sets up an AI law firm inside Codex or Claude. A Managing Partner receives each matter, consults one of 15 Jurisdiction Counsel, appoints one of 18 Specialist Lawyers as Matter Owner, coordinates other lawyers and reviews the final work. The firm covers corporate, contracts, litigation, dispute resolution, criminal defence, family, real estate, tax, insolvency, banking and finance, employment, IP, compliance, consumer protection, public law, investigations, police and law enforcement, and legal research, with 467 legal skills, 29 workflows, official legal-research connectors, company registries, sanctions-list screening, deadline and interest calculators and local document production. Say Hello Rohas to begin.",
+    "longDescription": "Legal AI Skills sets up an AI law firm inside Codex or Claude. A Managing Partner receives each matter, consults one of 15 Jurisdiction Counsel, appoints one of 18 Specialist Lawyers as Matter Owner, coordinates other lawyers and reviews the final work. The firm covers corporate, contracts, litigation, dispute resolution, criminal defence, family, real estate, tax, insolvency, banking and finance, employment, IP, compliance, consumer protection, public law, investigations, police and law enforcement, and legal research, with 479 legal skills, 32 workflows, official legal-research connectors, company registries, sanctions-list screening, deadline and interest calculators and local document production. Say Hello Rohas to begin.",
     "developerName": "Rohas Nagpal",
     "category": "Productivity",
     "capabilities": [
