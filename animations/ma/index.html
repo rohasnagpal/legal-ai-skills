@@ -1,0 +1,861 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Legal AI Works</title>
+<meta name="description" content="An animated walkthrough of how legal AI handles M&A due diligence: agents, skills, workflows, APIs, MCP, permissions, RAG, search, tool calls and verification.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f3f3f6; --ink:#17171c; --muted:#6c6c7a; --soft:#9a9aa8; --line:rgba(20,20,45,.08);
+  --blue:#6f8cff; --violet:#a67cff; --peach:#ff9671; --yellow:#f5c443; --green:#2fa56f; --red:#e5534b; --orange:#ee8a2f;
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit}
+svg.i{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{max-width:1260px;margin:0 auto;padding:24px 16px 36px}
+
+/* ---------- header ---------- */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 32% 25%,#43434e,#111115 70%);display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45),0 0 0 6px rgba(255,255,255,.75)}
+.logo svg{width:26px;height:26px}
+.brand h1{font-size:18px;margin:0;font-weight:700;letter-spacing:-.015em}
+.brand p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.controls{display:flex;gap:8px}
+.btn{height:40px;min-width:40px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;box-shadow:0 1px 2px rgba(0,0,0,.04);transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink);min-width:104px}
+
+/* ---------- stage ---------- */
+.stage{display:grid}
+.scene{grid-area:1/1;border-radius:30px;padding:40px;display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:40px;align-items:center;opacity:0;visibility:hidden;transition:opacity .45s ease,visibility 0s linear .45s;min-height:620px;border:1px solid rgba(255,255,255,.8);position:relative;overflow:hidden}
+.scene.active{opacity:1;visibility:visible;transition:opacity .45s ease}
+.g-blue{background:linear-gradient(150deg,#e6ecff 0%,#efeafe 55%,#faf7ff 100%)}
+.g-peach{background:linear-gradient(150deg,#ffe6da 0%,#fff0e8 55%,#fffaf6 100%)}
+.g-lilac{background:linear-gradient(150deg,#f5e3fb 0%,#ece5ff 55%,#faf6ff 100%)}
+.g-butter{background:linear-gradient(150deg,#fff1cf 0%,#fff7e4 55%,#fffdf6 100%)}
+.g-mint{background:linear-gradient(150deg,#dff4ec 0%,#ebf6f7 55%,#f8fcfc 100%)}
+.scene::after{content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.7),transparent 65%);pointer-events:none}
+
+.copy{position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:#4f4f60;background:rgba(255,255,255,.75);padding:6px 11px;border-radius:999px;border:1px solid rgba(255,255,255,.95)}
+.eyebrow b{font-family:var(--mono);font-weight:500;color:var(--soft)}
+.copy h2{font-size:34px;line-height:1.12;letter-spacing:-.028em;margin:16px 0 14px;font-weight:600}
+.copy p{font-size:16px;line-height:1.62;color:#4c4c5a;margin:0}
+.takeaway{margin-top:22px;display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:#3d3d4a;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.95);border-radius:14px;padding:12px 14px}
+.takeaway svg{margin-top:2px;color:var(--ink)}
+.copy p+p{margin-top:12px}
+.dyk{margin-top:22px;font-size:13.5px;line-height:1.55;color:#3d3d4a;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.95);border-left:3px solid var(--ink);border-radius:12px;padding:12px 14px}
+.dyk b{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.visual{position:relative;z-index:1;min-width:0}
+
+/* ---------- shared UI ---------- */
+.panel{background:rgba(255,255,255,.88);border-radius:20px;border:1px solid rgba(255,255,255,.95);box-shadow:0 18px 40px -22px rgba(40,40,95,.28),0 2px 6px rgba(40,40,95,.05);padding:20px;min-width:0}
+.ph{font-size:13px;color:var(--muted);font-weight:500;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.pt{font-size:15px;font-weight:600;letter-spacing:-.01em}
+.big{font-size:64px;font-weight:300;letter-spacing:-.045em;line-height:1;margin:14px 0 6px}
+.big small{font-size:18px;font-weight:400;color:var(--muted);letter-spacing:0;margin-left:6px}
+.sm{font-size:12.5px;color:var(--muted)}
+.mono{font-family:var(--mono)}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:600;padding:4px 9px;border-radius:999px;background:#f1f1f5;color:#55556a;white-space:nowrap}
+.pill::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.85}
+.pill.plain::before{display:none}
+.red{background:#fdeceb;color:#cf3f38}.orange{background:#fff0e1;color:#cc6b14}.green{background:#e4f5ec;color:#1f8a57}.blue{background:#e8edff;color:#4058d0}.violet{background:#f0e9ff;color:#7547d6}.yellow{background:#fff5d6;color:#a77a00}
+.row{display:flex;align-items:center;gap:10px}
+.ico{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;flex:none}
+.ico svg.i{width:17px;height:17px}
+.tick{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;flex:none}
+.tick svg.i{width:12px;height:12px;stroke-width:2.6}
+.tick.ok{background:#e1f4ea;color:var(--green)}.tick.no{background:#fde7e6;color:var(--red)}
+
+/* ---------- motion ---------- */
+.scene .a{opacity:0}
+.scene.active .a{animation:rise .7s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
+.scene.active .a.pop{animation-name:pop}
+.scene.active .a.fade{animation-name:fade}
+.scene.active .a.left{animation-name:left}
+@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes pop{0%{opacity:0;transform:scale(.6)}70%{opacity:1;transform:scale(1.06)}100%{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes left{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.bar{height:8px;border-radius:99px;background:#efeff4;overflow:hidden}
+.bar>i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#7d97ff,#b48cff)}
+.scene.active .bar>i{animation:grow 1s cubic-bezier(.3,.7,.2,1) both;animation-delay:var(--d,0s)}
+@keyframes grow{from{width:0}}
+.draw{stroke-dasharray:1;stroke-dashoffset:1}
+.scene.active .draw{animation:draw 1s ease forwards;animation-delay:var(--d,0s)}
+@keyframes draw{to{stroke-dashoffset:0}}
+.flow{stroke-dasharray:3 7;animation:flow 1.2s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-20}}
+.caret{display:inline-block;width:2px;height:1em;background:var(--ink);vertical-align:-2px;margin-left:1px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pulse{animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(111,140,255,.35)}50%{box-shadow:0 0 0 10px rgba(111,140,255,0)}}
+
+/* ---------- rail ---------- */
+.rail{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-top:14px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 10px 10px;text-align:left;cursor:pointer;position:relative;overflow:hidden;min-width:0}
+.chip b{display:block;font-size:10.5px;font-family:var(--mono);font-weight:500;color:var(--soft)}
+.chip span{display:block;font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#5a5a68}
+.chip i{position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--ink)}
+.chip.done i{width:100%;background:#d4d4df}
+.chip.on{border-color:#cfcfdc;box-shadow:0 6px 16px -10px rgba(0,0,0,.3)}
+.chip.on span{color:var(--ink)}
+.foot{margin-top:12px;font-size:12px;color:var(--soft);text-align:center}
+
+/* ---------- scene 1 ---------- */
+.b1{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}
+.chat{grid-row:span 2;display:flex;flex-direction:column;gap:16px}
+.av{width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#7d97ff,#c18cff);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
+.bubble{background:#f6f6fa;border-radius:16px;border-top-left-radius:6px;padding:16px 18px;font-size:17px;line-height:1.55;min-height:190px;letter-spacing:-.005em}
+.inputrow{margin-top:auto;display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:14px;padding:8px 8px 8px 14px;font-size:13px;color:var(--soft)}
+.send{width:34px;height:34px;border-radius:10px;background:var(--ink);color:#fff;display:grid;place-items:center}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.srow{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 0;border-top:1px solid var(--line);font-size:13.5px}
+.srow:first-of-type{border-top:0}
+
+/* ---------- scene 2 ---------- */
+.b2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.model{grid-row:span 3;display:flex;flex-direction:column}
+.orb{width:92px;height:92px;border-radius:50%;margin:8px 0 18px;background:radial-gradient(circle at 30% 30%,#fff,#ffd1bd 40%,#ff9b7a 75%);box-shadow:0 20px 40px -14px rgba(255,120,80,.6),inset 0 -8px 20px rgba(255,255,255,.4);display:grid;place-items:center;color:#fff}
+.orb svg.i{width:38px;height:38px;stroke-width:1.5}
+.knows{display:flex;flex-direction:column;gap:10px;margin-top:14px;font-size:14px}
+.gap{display:flex;gap:14px;align-items:flex-start}
+.gap .ico{background:#fde7e6;color:var(--red)}
+.gap .pt{font-size:14.5px}
+.warn{grid-column:1/-1;display:flex;align-items:center;gap:12px;font-size:14px;background:rgba(255,255,255,.75)}
+
+/* ---------- scene 3 ---------- */
+.org{position:relative}
+.hub{display:flex;flex-direction:column;align-items:center;gap:10px}
+.hub .logo{width:78px;height:78px}
+.hub .logo svg{width:40px;height:40px}
+.hubcard{text-align:center}
+.wires{display:block;width:100%;height:70px;margin:8px 0 6px}
+.wires path{fill:none;stroke:#b9a4ee;stroke-width:2;vector-effect:non-scaling-stroke}
+.agents{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.agent{padding:16px;text-align:left}
+.agent .av{width:38px;height:38px;margin-bottom:12px}
+.agent .pt{font-size:14px}
+.agent .sm{margin:4px 0 10px;line-height:1.4}
+.deleg{margin-top:16px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+
+/* ---------- scene 4 ---------- */
+.b4{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.steps{display:flex;flex-direction:column;gap:2px;margin-top:12px}
+.step{display:grid;grid-template-columns:26px minmax(0,1fr) 90px 22px;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.step:first-child{border-top:0}
+.num{width:26px;height:26px;border-radius:8px;background:#f2f2f6;font-size:12px;font-weight:600;display:grid;place-items:center;color:#5a5a6a}
+.step .t{font-size:14px;font-weight:600}
+.step .s{font-size:11.5px;font-family:var(--mono);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.skill{font-family:var(--mono);font-size:12px;padding:7px 10px;border-radius:10px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 6px -3px rgba(0,0,0,.1)}
+.skill.hot{background:#fff8e3;border-color:#f3dc9a}
+.defn{margin-top:16px;padding:14px;border-radius:14px;background:#fbf8ef;font-size:13.5px;line-height:1.55;color:#4a4a55}
+.firmstat{display:flex;gap:26px;margin-top:16px}
+.firmstat div{font-size:30px;font-weight:300;letter-spacing:-.03em}
+.firmstat span{display:block;font-size:12px;color:var(--muted);letter-spacing:0;font-weight:500}
+
+/* ---------- scene 5 ---------- */
+.sys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.sysc{padding:16px;display:flex;flex-direction:column;gap:12px}
+.sysc .top2{display:flex;justify-content:space-between;align-items:center}
+.sock{font-family:var(--mono);font-size:11px;font-weight:500;padding:4px 8px;border-radius:8px;background:#17171c;color:#fff;display:inline-flex;align-items:center;gap:6px}
+.sock::before{content:"";width:6px;height:6px;border-radius:50%;background:#5ce39a}
+.code{margin-top:14px;background:#16161b;color:#e6e6ee;border-radius:18px;padding:18px 20px;font-family:var(--mono);font-size:12.8px;line-height:1.75;box-shadow:0 20px 40px -20px rgba(0,0,0,.5);overflow:hidden}
+.code .c1{color:#8be9b6}.code .c2{color:#9fb4ff}.code .c3{color:#ffc58a}.code .c4{color:#8a8a99}
+.code div{white-space:pre-wrap;word-break:break-word}
+
+/* ---------- scene 6 ---------- */
+.mcp{display:grid;grid-template-columns:minmax(0,190px) 70px 120px 70px minmax(0,1fr);align-items:center}
+.mcp .line{height:2px;position:relative}
+.mcp .line svg{position:absolute;inset:-6px 0;width:100%;height:14px}
+.mcpHub{display:flex;flex-direction:column;align-items:center;gap:8px}
+.mcpHub .logo{width:104px;height:104px}
+.mcpHub .logo b{color:#fff;font-size:17px;letter-spacing:.06em}
+.fan{height:300px;width:100%}
+.fan path{fill:none;stroke:#b9a4ee;stroke-width:2;vector-effect:non-scaling-stroke}
+.servers{height:300px;display:flex;flex-direction:column;justify-content:space-around}
+.srv{padding:10px 14px;border-radius:14px}
+.srv .mono{font-size:12.5px;font-weight:500}
+.srv .sm{font-size:11.5px;margin-top:2px}
+.menu{margin-top:18px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tool{font-family:var(--mono);font-size:12px;padding:7px 10px;border-radius:10px;background:#f6f4fb;color:#4a3f6b}
+.tool.pick{background:#17171c;color:#fff;box-shadow:0 8px 18px -8px rgba(0,0,0,.5)}
+
+/* ---------- scene 7 ---------- */
+.b7{display:grid;grid-template-columns:1fr 1.25fr;gap:16px}
+.scope .srow{font-size:13.5px}
+.scope .srow .row span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.log{width:100%;border-collapse:collapse;margin-top:10px;font-size:12.5px}
+.log td{padding:10px 6px;border-top:1px solid var(--line);vertical-align:top}
+.log td.mono{font-size:11.5px;color:var(--muted)}
+.log tr.blocked td{background:#fff5f4}
+.shieldbig{display:flex;align-items:center;gap:12px;margin-top:14px;padding:12px 14px;border-radius:14px;background:#ecf8f2;font-size:13px;color:#22644a}
+
+/* ---------- scene 8 ---------- */
+.pipe{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;position:relative}
+.pipe .panel{padding:14px;position:relative}
+.pipe .panel+.panel::before{content:"";position:absolute;left:-18px;top:50%;width:14px;height:2px;background:#e3b7a4}
+.mini{height:46px;margin-top:10px;display:flex;align-items:flex-end;gap:4px}
+.mini i{flex:1;border-radius:4px;background:#ffd9c9}
+.lines i{display:block;height:5px;border-radius:3px;background:#e9e9f0;margin-top:6px}
+.chunks{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin-top:10px}
+.chunks i{height:14px;border-radius:4px;background:#ffe2d6}
+.chunks i:nth-child(3n){background:#e9e4ff}.chunks i:nth-child(4n){background:#dfe8ff}
+.b8{display:grid;grid-template-columns:1fr 1.1fr;gap:16px;margin-top:16px}
+.vspace{width:100%;height:auto;display:block}
+.q{display:flex;align-items:center;gap:8px;font-size:13px;padding:9px 12px;border-radius:12px;background:#17171c;color:#fff;margin-bottom:10px}
+.hit{padding:12px 14px;border-radius:14px;background:#fff;border:1px solid var(--line);margin-top:10px}
+.hit:first-child{margin-top:0}
+.hit q{display:block;font-size:13px;line-height:1.5;color:#3a3a46;quotes:"\201C" "\201D"}
+.hit .src{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:11.5px;color:var(--muted);font-family:var(--mono)}
+
+/* ---------- scene 9 ---------- */
+.b9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.b9 .panel{display:flex;flex-direction:column}
+.qbox{margin-top:14px;font-family:var(--mono);font-size:12px;padding:9px 11px;border-radius:10px;background:#f5f5f9;color:#3c3c4a;min-height:38px}
+.b9 .big{font-size:48px;margin:16px 0 2px}
+.res{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.res .row{font-size:12.5px;line-height:1.4;align-items:flex-start}
+.res .row.miss{color:var(--soft);text-decoration:line-through;text-decoration-color:rgba(229,83,75,.5)}
+.b9 .foot2{margin-top:auto;padding-top:14px;font-size:12.5px;color:var(--muted)}
+
+/* ---------- scene 10 ---------- */
+.b10{display:grid;grid-template-columns:1.45fr 1fr;gap:16px}
+.trace{font-family:var(--mono);font-size:12.3px;line-height:1.55;display:flex;flex-direction:column;gap:9px;margin-top:12px}
+.trace div{display:grid;grid-template-columns:18px 1fr;gap:8px}
+.trace .k{color:var(--soft)}
+.trace .call{color:#4058d0}.trace .ret{color:#1f8a57}.trace .flag{color:#cc6b14}.trace .done{color:var(--ink);font-weight:500}
+.ent{display:flex;flex-direction:column;align-items:stretch;gap:0}
+.node{padding:14px;border-radius:16px;background:#fff;border:1px solid var(--line)}
+.node .pt{font-size:14px}
+.edge{height:30px;width:2px;background:#cdbff2;margin:0 auto}
+.edge+.sm{text-align:center}
+
+/* ---------- scene 11 ---------- */
+.b11{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+.checks{display:flex;flex-direction:column;margin-top:8px}
+.check{display:grid;grid-template-columns:24px 1fr auto;gap:12px;align-items:center;padding:13px 0;border-top:1px solid var(--line);font-size:14px}
+.check:first-child{border-top:0}
+.check .sm{display:block;margin-top:2px}
+.msg{display:flex;gap:10px;align-items:flex-start;margin-top:14px}
+.msg:first-of-type{margin-top:10px}
+.msg .bub{background:#f6f6fa;padding:12px 14px;border-radius:14px;border-top-left-radius:5px;font-size:13.5px;line-height:1.5}
+.msg .who{font-size:12px;font-weight:600;margin-bottom:4px;display:flex;gap:8px;align-items:center}
+.msg.reply .av{background:linear-gradient(135deg,#5fd3a4,#6f8cff)}
+
+/* ---------- scene 12 ---------- */
+.b12{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+.usage{display:flex;height:14px;border-radius:99px;overflow:hidden;margin-top:18px;gap:3px}
+.usage i{display:block;height:100%;border-radius:99px}
+.scene.active .usage i{animation:grow .9s cubic-bezier(.3,.7,.2,1) both;animation-delay:var(--d,0s)}
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px}
+.legend div{font-size:30px;font-weight:300;letter-spacing:-.03em}
+.legend span{display:block;font-size:12px;color:var(--muted);font-weight:500;letter-spacing:0}
+.signoff{display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.approve{display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:14px;background:var(--ink);color:#fff;font-weight:600;font-size:14px}
+.table{grid-column:1/-1;padding:8px 20px 12px}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}
+.tbl th{font-size:10.5px;font-weight:600;color:var(--soft);text-transform:uppercase;letter-spacing:.06em;text-align:left;padding:12px 8px 8px}
+.tbl td{padding:11px 8px;border-top:1px solid var(--line)}
+.tbl td:first-child{font-weight:600}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .scene{grid-template-columns:1fr;gap:26px;align-items:start}
+  .copy h2{font-size:28px}
+}
+@media (max-width:760px){
+  .scene{padding:22px;border-radius:22px;min-height:0}
+  .copy h2{font-size:24px}.copy p{font-size:15px}
+  .b1,.b2,.b4,.b7,.b8,.b10,.b11,.b12,.b9{grid-template-columns:1fr}
+  .chat,.model{grid-row:auto}
+  .agents{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wires{display:none}
+  .sys{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mcp{grid-template-columns:1fr;gap:12px}
+  .mcp .line,.fan{display:none}
+  .servers{height:auto;gap:8px}
+  .pipe{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .pipe .panel+.panel::before{display:none}
+  .rail{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .chip span{display:none}
+  .big{font-size:52px}
+  .tbl th:nth-child(3),.tbl td:nth-child(3){display:none}
+  .table{overflow-x:auto}
+  .legend div{font-size:24px}
+  .step{grid-template-columns:26px minmax(0,1fr) 60px 22px}
+}
+@media (prefers-reduced-motion:reduce){
+  .scene .a,.scene.active .a{animation:none!important;opacity:1}
+  .scene.active .bar>i,.scene.active .usage i{animation:none}
+  .draw{stroke-dashoffset:0}.scene.active .draw{animation:none}
+  .flow,.pulse,.caret{animation:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 40 40"><g fill="#fff"><rect x="15" y="3" width="10" height="10" rx="3.2"/><rect x="27" y="15" width="10" height="10" rx="3.2"/><rect x="15" y="27" width="10" height="10" rx="3.2"/><rect x="3" y="15" width="10" height="10" rx="3.2"/></g><g fill="#fff" opacity=".55"><rect x="8" y="8" width="7" height="7" rx="2.4"/><rect x="25" y="8" width="7" height="7" rx="2.4"/><rect x="25" y="25" width="7" height="7" rx="2.4"/><rect x="8" y="25" width="7" height="7" rx="2.4"/></g></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-warn" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.5v.5"/></symbol>
+  <symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5M8 7h7"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 8h8v13M8 8v.5M8 12v.5M8 16v.5M16 12v.5M16 16v.5M2 21h20"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 21h14M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z" fill="currentColor"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0zM12 17v4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+</svg>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <div class="logo"><svg><use href="#logo"/></svg></div>
+      <div>
+        <h1>How Legal AI Works</h1>
+        <p>One M&amp;A due diligence question, followed end to end</p>
+      </div>
+    </div>
+    <div class="controls">
+      <button class="btn" id="prev" aria-label="Previous scene"><svg class="i"><use href="#i-prev"/></svg></button>
+      <button class="btn primary" id="play" aria-label="Pause"><svg class="i"><use href="#i-pause"/></svg><span>Pause</span></button>
+      <button class="btn" id="next" aria-label="Next scene"><svg class="i"><use href="#i-next"/></svg></button>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+
+    <!-- 01 QUESTION -->
+    <section class="scene g-blue" data-dur="10500" data-label="The question">
+      <div class="copy">
+        <span class="eyebrow"><b>01</b> The question</span>
+        <h2>Ever been handed a data room on a Friday evening?</h2>
+        <p>Here's the ask. Your client is buying Acme Ltd. There are 340 contracts in the data room and closing is three weeks away.</p>
+        <p>The answer sits in three places: those contracts, your firm's playbook and public registers that change every day. Let's see how legal AI handles it.</p>
+        <div class="takeaway a" style="--d:5.5s"><svg class="i"><use href="#i-spark"/></svg>(Spoiler: no single magic prompt can do this.)</div>
+      </div>
+      <div class="visual b1">
+        <div class="panel chat a" style="--d:.1s">
+          <div class="ph"><span class="row"><span class="av">AK</span><span><b style="color:var(--ink);font-weight:600">Partner, Corporate</b><br><span class="sm">Project Falcon</span></span></span><span class="sm">09:12</span></div>
+          <div class="bubble"><span data-type="We're acquiring Acme Ltd. Go through the 340 contracts in the data room, flag every change-of-control and assignment clause, check them against our playbook, and tell me which counterparties need consent before closing."></span><span class="caret"></span></div>
+          <div class="inputrow"><span>Ask the firm…</span><span class="send"><svg class="i"><use href="#i-send"/></svg></span></div>
+        </div>
+        <div class="panel a" style="--d:.6s">
+          <div class="ph">Virtual data room <span class="pill blue">Private</span></div>
+          <div class="big"><span data-count="340">340</span><small>files</small></div>
+          <div class="sm">Target: Acme Ltd · Closing in 21 days</div>
+          <div class="tags">
+            <span class="pill plain">Commercial 212</span><span class="pill plain">Leases 64</span><span class="pill plain">IP licences 41</span><span class="pill plain">Finance 23</span>
+          </div>
+        </div>
+        <div class="panel a" style="--d:1.1s">
+          <div class="ph" style="margin-bottom:6px">What the answer needs</div>
+          <div class="srow"><span class="row"><svg class="i"><use href="#i-folder"/></svg>Data room contracts</span><span class="pill blue">Private</span></div>
+          <div class="srow"><span class="row"><svg class="i"><use href="#i-book"/></svg>Firm playbook</span><span class="pill violet">Private</span></div>
+          <div class="srow"><span class="row"><svg class="i"><use href="#i-globe"/></svg>Public registers</span><span class="pill green">Live</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 LIMITS -->
+    <section class="scene g-peach" data-dur="8500" data-label="Model limits">
+      <div class="copy">
+        <span class="eyebrow"><b>02</b> The model on its own</span>
+        <h2>So, can't we just ask the AI?</h2>
+        <p>A large language model is like a brilliant new associate on day one. It reads fast, writes well and knows its contract law.</p>
+        <p>But it hasn't seen your data room, it has never read your playbook and its knowledge stops at its training date. Ask it anyway and it may confidently quote a clause that doesn't exist (every partner's nightmare).</p>
+      </div>
+      <div class="visual b2">
+        <div class="panel model a" style="--d:.1s">
+          <div class="ph">Large language model</div>
+          <div class="orb"><svg class="i"><use href="#i-spark"/></svg></div>
+          <div class="pt">What it brings</div>
+          <div class="knows">
+            <span class="row a left" style="--d:.6s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>Reads and writes legal language</span>
+            <span class="row a left" style="--d:.8s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>Knows general contract law</span>
+            <span class="row a left" style="--d:1s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>Reasons across long documents</span>
+          </div>
+        </div>
+        <div class="panel gap a" style="--d:1.6s"><span class="ico"><svg class="i"><use href="#i-lock"/></svg></span><div><div class="pt">Data room</div><div class="sm">Can't open the 340 contracts</div></div></div>
+        <div class="panel gap a" style="--d:2.1s"><span class="ico"><svg class="i"><use href="#i-lock"/></svg></span><div><div class="pt">Firm playbook</div><div class="sm">Has never seen the firm's positions</div></div></div>
+        <div class="panel gap a" style="--d:2.6s"><span class="ico"><svg class="i"><use href="#i-lock"/></svg></span><div><div class="pt">Public registers</div><div class="sm">Knowledge stops at its training cutoff</div></div></div>
+        <div class="panel warn a" style="--d:3.6s"><span class="ico red"><svg class="i"><use href="#i-warn"/></svg></span><span>Asked anyway, it may give a confident answer with no source, or invent a clause that isn't there.</span></div>
+      </div>
+    </section>
+
+    <!-- 03 AGENTS -->
+    <section class="scene g-lilac" data-dur="9500" data-label="Agents">
+      <div class="copy">
+        <span class="eyebrow"><b>03</b> Agents</span>
+        <h2>Meet the firm</h2>
+        <p>Remember how a real deal team works? A partner takes the matter, picks the lead associate and pulls in specialists when needed.</p>
+        <p>AI agents work the same way. The Managing Partner makes the Corporate Lawyer the matter owner. If the Contracts Lawyer needs help, they send a delegation request. Only the Managing Partner hands out work (some things never change).</p>
+      </div>
+      <div class="visual org">
+        <div class="hub a pop" style="--d:.1s">
+          <div class="logo pulse"><svg><use href="#logo"/></svg></div>
+          <div class="hubcard"><div class="pt">Managing Partner</div><div class="sm">Receives · assigns · reviews</div></div>
+        </div>
+        <svg class="wires" viewBox="0 0 1000 70" preserveAspectRatio="none">
+          <path class="draw" pathLength="1" style="--d:.6s" d="M500 0 C500 40,125 30,125 70"/>
+          <path class="draw" pathLength="1" style="--d:.7s" d="M500 0 C500 40,375 30,375 70"/>
+          <path class="draw" pathLength="1" style="--d:.8s" d="M500 0 C500 40,625 30,625 70"/>
+          <path class="draw" pathLength="1" style="--d:.9s" d="M500 0 C500 40,875 30,875 70"/>
+        </svg>
+        <div class="agents">
+          <div class="panel agent a" style="--d:1.2s"><div class="av">CL</div><div class="pt">Corporate Lawyer</div><div class="sm">Runs the deal diligence</div><span class="pill blue">Matter owner</span></div>
+          <div class="panel agent a" style="--d:1.45s"><div class="av" style="background:linear-gradient(135deg,#ffab8a,#ff7f9e)">CT</div><div class="pt">Contracts Lawyer</div><div class="sm">Reads every clause</div><span class="pill orange">Clause review</span></div>
+          <div class="panel agent a" style="--d:1.7s"><div class="av" style="background:linear-gradient(135deg,#5fd3a4,#4aa7e8)">UK</div><div class="pt">UK Counsel</div><div class="sm">Local law and registers</div><span class="pill green">Jurisdiction</span></div>
+          <div class="panel agent a" style="--d:4.6s"><div class="av" style="background:linear-gradient(135deg,#f7c948,#f08a4b)">CO</div><div class="pt">Compliance Lawyer</div><div class="sm">Ownership and sanctions</div><span class="pill yellow">Added on request</span></div>
+        </div>
+        <div class="panel deleg a" style="--d:3s">
+          <div class="row"><span class="ico violet"><svg class="i"><use href="#i-send"/></svg></span><div><div class="pt" style="font-size:14px">Delegation request · Contracts Lawyer → Managing Partner</div><div class="sm">12 counterparties need ownership and sanctions checks. Please assign the Compliance Lawyer.</div></div></div>
+          <span class="pill green a pop" style="--d:4.2s">Approved</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 WORKFLOW + SKILLS -->
+    <section class="scene g-butter" data-dur="9500" data-label="Workflow & skills">
+      <div class="copy">
+        <span class="eyebrow"><b>04</b> Workflows and skills</span>
+        <h2>Every firm has a checklist. So does the AI.</h2>
+        <p>A workflow is the order of play: intake, plan, extract, compare, screen, verify and report.</p>
+        <p>At each step, a lawyer runs a skill. Think of a skill as a precedent for a task: when to use it, what it needs, the steps, the checks and what the output should look like. Same task, same standard, every time.</p>
+      </div>
+      <div class="visual b4">
+        <div class="panel a" style="--d:.1s">
+          <div class="ph"><span class="pt" style="color:var(--ink)">M&amp;A diligence workflow</span><span class="pill plain">7 steps</span></div>
+          <div class="steps">
+            <div class="step"><span class="num">1</span><div><div class="t">Intake &amp; conflicts</div><div class="s">conflict-checker</div></div><div class="bar"><i style="--d:.5s"></i></div><span class="tick ok a pop" style="--d:1.4s"><svg class="i"><use href="#i-check"/></svg></span></div>
+            <div class="step"><span class="num">2</span><div><div class="t">Diligence plan</div><div class="s">matter-planner</div></div><div class="bar"><i style="--d:1.3s"></i></div><span class="tick ok a pop" style="--d:2.2s"><svg class="i"><use href="#i-check"/></svg></span></div>
+            <div class="step"><span class="num">3</span><div><div class="t">Extract clauses</div><div class="s">obligations-extractor</div></div><div class="bar"><i style="--d:2.1s"></i></div><span class="tick ok a pop" style="--d:3s"><svg class="i"><use href="#i-check"/></svg></span></div>
+            <div class="step"><span class="num">4</span><div><div class="t">Compare to playbook</div><div class="s">clause-comparator</div></div><div class="bar"><i style="--d:2.9s"></i></div><span class="tick ok a pop" style="--d:3.8s"><svg class="i"><use href="#i-check"/></svg></span></div>
+            <div class="step"><span class="num">5</span><div><div class="t">Screen counterparties</div><div class="s">sanctions-screening-documenter</div></div><div class="bar"><i style="--d:3.7s"></i></div><span class="tick ok a pop" style="--d:4.6s"><svg class="i"><use href="#i-check"/></svg></span></div>
+            <div class="step"><span class="num">6</span><div><div class="t">Verify</div><div class="s">citation-integrity-checker</div></div><div class="bar"><i style="--d:4.5s"></i></div><span class="tick ok a pop" style="--d:5.4s"><svg class="i"><use href="#i-check"/></svg></span></div>
+            <div class="step"><span class="num">7</span><div><div class="t">Report</div><div class="s">closing-checklist-builder</div></div><div class="bar"><i style="--d:5.3s"></i></div><span class="tick ok a pop" style="--d:6.2s"><svg class="i"><use href="#i-check"/></svg></span></div>
+          </div>
+        </div>
+        <div class="panel a" style="--d:.5s">
+          <div class="ph">Skills used on this matter</div>
+          <div class="skills">
+            <span class="skill a pop hot" style="--d:.9s">m-and-a-diligence-checker</span>
+            <span class="skill a pop" style="--d:1.1s">obligations-extractor</span>
+            <span class="skill a pop hot" style="--d:1.3s">clause-comparator</span>
+            <span class="skill a pop" style="--d:1.5s">transaction-document-checker</span>
+            <span class="skill a pop" style="--d:1.7s">sanctions-screening-documenter</span>
+            <span class="skill a pop" style="--d:1.9s">citation-integrity-checker</span>
+            <span class="skill a pop" style="--d:2.1s">adversarial-reviewer</span>
+          </div>
+          <div class="defn a" style="--d:2.6s"><b>Inside a skill:</b> when to use it, the inputs it needs, the steps to follow, the checks to run and the format of the output.</div>
+          <div class="firmstat a" style="--d:3.2s"><div><span data-count="452">452</span><span>skills in the firm</span></div><div><span data-count="24">24</span><span>workflows</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 APIs -->
+    <section class="scene g-blue" data-dur="9000" data-label="APIs">
+      <div class="copy">
+        <span class="eyebrow"><b>05</b> APIs</span>
+        <h2>How does the AI reach your systems?</h2>
+        <p>Through APIs. An API is a fixed way for one piece of software to ask another for data. Ask the company register "who controls this company?" and you get a neat, structured answer back.</p>
+        <p>The catch? Every system has its own API, with its own login, format and rules. Six systems means six different conversations.</p>
+      </div>
+      <div class="visual">
+        <div class="sys">
+          <div class="panel sysc a" style="--d:.1s"><div class="top2"><span class="ico blue"><svg class="i"><use href="#i-folder"/></svg></span><span class="sock">API</span></div><div><div class="pt">Virtual data room</div><div class="sm">Private · deal documents</div></div></div>
+          <div class="panel sysc a" style="--d:.3s"><div class="top2"><span class="ico violet"><svg class="i"><use href="#i-db"/></svg></span><span class="sock">API</span></div><div><div class="pt">Document management</div><div class="sm">Private · matter files</div></div></div>
+          <div class="panel sysc a" style="--d:.5s"><div class="top2"><span class="ico orange"><svg class="i"><use href="#i-book"/></svg></span><span class="sock">API</span></div><div><div class="pt">Precedent bank</div><div class="sm">Private · firm playbook</div></div></div>
+          <div class="panel sysc a" style="--d:.7s"><div class="top2"><span class="ico green"><svg class="i"><use href="#i-building"/></svg></span><span class="sock">API</span></div><div><div class="pt">Company registers</div><div class="sm">Public · ownership, charges</div></div></div>
+          <div class="panel sysc a" style="--d:.9s"><div class="top2"><span class="ico red"><svg class="i"><use href="#i-shield"/></svg></span><span class="sock">API</span></div><div><div class="pt">Sanctions lists</div><div class="sm">Public · updated daily</div></div></div>
+          <div class="panel sysc a" style="--d:1.1s"><div class="top2"><span class="ico yellow"><svg class="i"><use href="#i-scale"/></svg></span><span class="sock">API</span></div><div><div class="pt">Case law &amp; legislation</div><div class="sm">Public · authorities</div></div></div>
+        </div>
+        <div class="code">
+          <div class="a fade" style="--d:1.8s"><span class="c4"># ask the company register who controls a counterparty</span></div>
+          <div class="a fade" style="--d:2.3s"><span class="c2">GET</span> /company/08123456/persons-with-significant-control</div>
+          <div class="a fade" style="--d:3.1s"><span class="c1">200 OK</span></div>
+          <div class="a fade" style="--d:3.5s">{ <span class="c3">"name"</span>: "Vantor Capital Ltd", <span class="c3">"country"</span>: "Cyprus",</div>
+          <div class="a fade" style="--d:3.8s">  <span class="c3">"control"</span>: "ownership-of-shares-75-to-100-percent" }</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 MCP -->
+    <section class="scene g-lilac" data-dur="9500" data-label="MCP">
+      <div class="copy">
+        <span class="eyebrow"><b>06</b> MCP</span>
+        <h2>MCP: think of it as USB-C for AI</h2>
+        <p>Remember when every phone came with its own charger? MCP (Model Context Protocol) fixes the same problem for AI.</p>
+        <p>Each system gets an MCP server with a menu of named tools. The agent reads the menu, picks the tool it needs and calls it the same way every time. APIs are the pipes. MCP is the universal adapter.</p>
+        <div class="dyk a" style="--d:5s"><b>Did you know?</b>Anthropic released MCP as an open standard in November 2024.</div>
+      </div>
+      <div class="visual">
+        <div class="mcp">
+          <div class="panel a left" style="--d:.1s"><div class="av" style="margin-bottom:10px">CL</div><div class="pt" style="font-size:14px">Corporate Lawyer</div><div class="sm">Agent</div></div>
+          <div class="line a fade" style="--d:.5s"><svg viewBox="0 0 70 14" preserveAspectRatio="none"><path class="flow" d="M0 7H70" stroke="#9b84e6" stroke-width="2" fill="none"/></svg></div>
+          <div class="mcpHub a pop" style="--d:.6s"><div class="logo pulse"><b>MCP</b></div><span class="sm">Model Context Protocol</span></div>
+          <svg class="fan" viewBox="0 0 70 300" preserveAspectRatio="none">
+            <path class="draw" pathLength="1" style="--d:1s" d="M0 150 C40 150,30 30,70 30"/>
+            <path class="draw" pathLength="1" style="--d:1.1s" d="M0 150 C40 150,30 90,70 90"/>
+            <path class="draw" pathLength="1" style="--d:1.2s" d="M0 150 H70"/>
+            <path class="draw" pathLength="1" style="--d:1.3s" d="M0 150 C40 150,30 210,70 210"/>
+            <path class="draw" pathLength="1" style="--d:1.4s" d="M0 150 C40 150,30 270,70 270"/>
+          </svg>
+          <div class="servers">
+            <div class="panel srv a" style="--d:1.4s"><div class="mono">company-registries</div><div class="sm">Company registers, LEI records</div></div>
+            <div class="panel srv a" style="--d:1.55s"><div class="mono">sanctions-screening</div><div class="sm">OFAC, UK and EU lists</div></div>
+            <div class="panel srv a" style="--d:1.7s"><div class="mono">legal-research</div><div class="sm">Case law, legislation, gazettes</div></div>
+            <div class="panel srv a" style="--d:1.85s"><div class="mono">document-production</div><div class="sm">OCR, conversion, bundles</div></div>
+            <div class="panel srv a" style="--d:2s"><div class="mono">firm-dms</div><div class="sm">Your data room and DMS</div></div>
+          </div>
+        </div>
+        <div class="panel menu a" style="--d:2.6s">
+          <div class="ph">Tool menu the agent can see <span class="sm">picked ↓</span></div>
+          <div class="tools">
+            <span class="tool">search_legal_entities</span>
+            <span class="tool a pick" style="--d:3.8s">get_uk_company_control_and_charges</span>
+            <span class="tool">screen_sanctions_name</span>
+            <span class="tool">search_uk_case_law</span>
+            <span class="tool">ocr_pdf</span>
+            <span class="tool">calculate_deadline</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 PERMISSIONS -->
+    <section class="scene g-mint" data-dur="9000" data-label="Permissions">
+      <div class="copy">
+        <span class="eyebrow"><b>07</b> Permissions</span>
+        <h2>Would you let a new associate open every client file?</h2>
+        <p>Of course not. The AI gets the same treatment.</p>
+        <p>It works with the user's permissions, sees only this matter and runs into the same ethical walls. Every tool call is logged, so you can show exactly what was read and when.</p>
+      </div>
+      <div class="visual b7">
+        <div class="panel scope a" style="--d:.1s">
+          <div class="ph" style="margin-bottom:6px">Access scope · Project Falcon</div>
+          <div class="srow a left" style="--d:.5s"><span class="row"><svg class="i"><use href="#i-folder"/></svg><span>Falcon / Data room</span></span><span class="pill green">Read</span></div>
+          <div class="srow a left" style="--d:.7s"><span class="row"><svg class="i"><use href="#i-folder"/></svg><span>Falcon / Matter emails</span></span><span class="pill green">Read</span></div>
+          <div class="srow a left" style="--d:.9s"><span class="row"><svg class="i"><use href="#i-book"/></svg><span>Precedent bank</span></span><span class="pill green">Read</span></div>
+          <div class="srow a left" style="--d:1.1s"><span class="row"><svg class="i"><use href="#i-lock"/></svg><span>Kestrel (other client)</span></span><span class="pill red">Ethical wall</span></div>
+          <div class="srow a left" style="--d:1.3s"><span class="row"><svg class="i"><use href="#i-lock"/></svg><span>HR &amp; billing</span></span><span class="pill red">No access</span></div>
+          <div class="shieldbig a" style="--d:5s"><svg class="i"><use href="#i-shield"/></svg>Client data stays inside the firm's approved systems.</div>
+        </div>
+        <div class="panel a" style="--d:.4s">
+          <div class="ph">Audit log <span class="pill plain mono">live</span></div>
+          <table class="log">
+            <tr class="a fade" style="--d:1.6s"><td class="mono">09:14:02</td><td><b>Contracts Lawyer</b><br><span class="sm mono">dms.search · Falcon/Contracts</span></td><td><span class="pill green">Allowed</span></td></tr>
+            <tr class="a fade" style="--d:2.4s"><td class="mono">09:14:05</td><td><b>Corporate Lawyer</b><br><span class="sm mono">registries.get_control · Northwind</span></td><td><span class="pill green">Allowed</span></td></tr>
+            <tr class="blocked a fade" style="--d:3.2s"><td class="mono">09:14:07</td><td><b>Contracts Lawyer</b><br><span class="sm mono">dms.open · Kestrel/Board minutes</span></td><td><span class="pill red">Blocked</span></td></tr>
+            <tr class="a fade" style="--d:4s"><td class="mono">09:14:09</td><td><b>Compliance Lawyer</b><br><span class="sm mono">sanctions.screen · Vantor Capital</span></td><td><span class="pill green">Allowed</span></td></tr>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 RAG -->
+    <section class="scene g-peach" data-dur="11000" data-label="RAG">
+      <div class="copy">
+        <span class="eyebrow"><b>08</b> RAG · retrieval-augmented generation</span>
+        <h2>RAG: an open-book exam for the AI</h2>
+        <p>RAG stands for retrieval-augmented generation. In plain English, the AI answers from your documents instead of its memory.</p>
+        <p>The contracts are OCR'd, split into passages and stored by meaning. Your question is converted the same way, the closest passages are pulled out, and the AI answers from them, page numbers included.</p>
+        <div class="dyk a" style="--d:6s"><b>Did you know?</b>The term RAG comes from a 2020 research paper by Patrick Lewis and colleagues at Facebook AI Research.</div>
+      </div>
+      <div class="visual">
+        <div class="pipe">
+          <div class="panel a" style="--d:.1s"><div class="sm">1 · Files</div><div class="pt"><span data-count="340">340</span> PDFs</div><div class="mini"><i style="height:60%"></i><i style="height:90%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:55%"></i></div></div>
+          <div class="panel a" style="--d:.6s"><div class="sm">2 · OCR</div><div class="pt">Scans → text</div><div class="lines"><i style="width:90%"></i><i style="width:70%"></i><i style="width:84%"></i><i style="width:56%"></i></div></div>
+          <div class="panel a" style="--d:1.1s"><div class="sm">3 · Chunks</div><div class="pt"><span data-count="18402">18,402</span> passages</div><div class="chunks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="panel a" style="--d:1.6s"><div class="sm">4 · Vectors</div><div class="pt">Indexed by meaning</div><div class="mini" style="align-items:center;gap:6px"><i style="height:8px;flex:0 0 8px;border-radius:50%;background:#7d97ff"></i><i style="height:8px;flex:0 0 8px;border-radius:50%;background:#ff9671"></i><i style="height:8px;flex:0 0 8px;border-radius:50%;background:#a67cff"></i><i style="height:8px;flex:0 0 8px;border-radius:50%;background:#7d97ff"></i><i style="height:8px;flex:0 0 8px;border-radius:50%;background:#ff9671"></i></div></div>
+        </div>
+        <div class="b8">
+          <div class="panel a" style="--d:2.4s">
+            <div class="q"><svg class="i"><use href="#i-search"/></svg>Does a change of control need consent?</div>
+            <svg class="vspace" id="vspace" viewBox="0 0 400 210" aria-label="Vector space: the question lands near three relevant passages"></svg>
+          </div>
+          <div class="panel a" style="--d:3.2s">
+            <div class="ph" style="margin-bottom:10px">Retrieved passages <span class="sm">top 3 of 18,402</span></div>
+            <div class="hit a" style="--d:4.4s"><q>Either party may terminate if the other undergoes a change of control without prior written consent.</q><div class="src"><span>Northwind MSA · §18.2 · p.14</span><span class="pill blue plain">0.92</span></div></div>
+            <div class="hit a" style="--d:4.8s"><q>This Licence may not be assigned, including by merger or operation of law, without consent.</q><div class="src"><span>Brightwave Licence · §9.1 · p.6</span><span class="pill blue plain">0.88</span></div></div>
+            <div class="hit a" style="--d:5.2s"><q>A transfer of more than 50% of the Tenant's shares is deemed an assignment.</q><div class="src"><span>Harbour Lease · §31 · p.22</span><span class="pill blue plain">0.85</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 SEARCH vs RETRIEVAL -->
+    <section class="scene g-butter" data-dur="9500" data-label="Search">
+      <div class="copy">
+        <span class="eyebrow"><b>09</b> Search and retrieval</span>
+        <h2>Isn't this just Ctrl+F?</h2>
+        <p>Not quite. Search for "change of control" and you'll get 41 hits. You'll also miss the lease that calls a share transfer a "deemed assignment".</p>
+        <p>Semantic retrieval finds the same idea in different words. Live search, through MCP, goes outside the firm for facts that are true today. Good diligence needs all three.</p>
+      </div>
+      <div class="visual b9">
+        <div class="panel a" style="--d:.1s">
+          <div class="row"><span class="ico" style="background:#f1f1f5"><svg class="i"><use href="#i-search"/></svg></span><div class="pt">Keyword search</div></div>
+          <div class="qbox">"change of control"</div>
+          <div class="big"><span data-count="41">41</span><small>matches</small></div>
+          <div class="res">
+            <div class="row a left" style="--d:1.2s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>“…upon a change of control of either party…”</div>
+            <div class="row miss a left" style="--d:1.6s"><span class="tick no"><svg class="i"><use href="#i-x"/></svg></span>“…deemed an assignment…”</div>
+            <div class="row miss a left" style="--d:2s"><span class="tick no"><svg class="i"><use href="#i-x"/></svg></span>“…by merger or operation of law…”</div>
+          </div>
+          <div class="foot2">Fast and exact, but misses different wording.</div>
+        </div>
+        <div class="panel a" style="--d:.5s">
+          <div class="row"><span class="ico violet"><svg class="i"><use href="#i-spark"/></svg></span><div class="pt">Semantic retrieval</div></div>
+          <div class="qbox">Does the deal need anyone's consent?</div>
+          <div class="big"><span data-count="63">63</span><small>passages</small></div>
+          <div class="res">
+            <div class="row a left" style="--d:2.6s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>“…upon a change of control of either party…”</div>
+            <div class="row a left" style="--d:3s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>“…deemed an assignment…”</div>
+            <div class="row a left" style="--d:3.4s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>“…by merger or operation of law…”</div>
+          </div>
+          <div class="foot2">Finds meaning across the firm's own files.</div>
+        </div>
+        <div class="panel a" style="--d:.9s">
+          <div class="row"><span class="ico green"><svg class="i"><use href="#i-globe"/></svg></span><div class="pt">Live search via MCP</div></div>
+          <div class="qbox">Who controls Northwind Holdings?</div>
+          <div class="big" style="font-size:34px;margin-top:22px">Today</div>
+          <div class="res">
+            <div class="row a left" style="--d:4s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>Company register: control filing current</div>
+            <div class="row a left" style="--d:4.4s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>Sanctions lists: refreshed this morning</div>
+            <div class="row a left" style="--d:4.8s"><span class="tick ok"><svg class="i"><use href="#i-check"/></svg></span>Gazette: no insolvency notices</div>
+          </div>
+          <div class="foot2">Current public facts the model can't know.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 TOOL CALLS -->
+    <section class="scene g-lilac" data-dur="11000" data-label="Tool calls">
+      <div class="copy">
+        <span class="eyebrow"><b>10</b> Tool calls in action</span>
+        <h2>Watch the AI do some detective work</h2>
+        <p>Who really owns Northwind Holdings? The agent checks the company register, finds a parent company in Cyprus and runs that name through the sanctions lists.</p>
+        <p>One possible match. Does the AI declare it a hit? No. It flags it for a human and files every result with its source.</p>
+      </div>
+      <div class="visual b10">
+        <div class="panel a" style="--d:.1s">
+          <div class="ph">Agent trace · Corporate Lawyer <span class="pill plain mono">running</span></div>
+          <div class="trace">
+            <div class="a fade" style="--d:.6s"><span class="k">◆</span><span>Need the real owner of counterparty <b>Northwind Holdings</b></span></div>
+            <div class="a fade call" style="--d:1.4s"><span>→</span><span>company-registries.search_legal_entities<br>{ name: "Northwind Holdings" }</span></div>
+            <div class="a fade ret" style="--d:2.4s"><span>←</span><span>1 match · company 08123456 · active</span></div>
+            <div class="a fade call" style="--d:3.2s"><span>→</span><span>company-registries.get_uk_company_control_and_charges<br>{ company: "08123456" }</span></div>
+            <div class="a fade ret" style="--d:4.2s"><span>←</span><span>Controller: Vantor Capital Ltd (Cyprus) · 75–100%</span></div>
+            <div class="a fade call" style="--d:5s"><span>→</span><span>sanctions-screening.screen_sanctions_name<br>{ name: "Vantor Capital Ltd" }</span></div>
+            <div class="a fade flag" style="--d:6s"><span>!</span><span>1 possible match · score 0.81 · needs human review</span></div>
+            <div class="a fade done" style="--d:6.8s"><span>✓</span><span>Saved to matter file with sources</span></div>
+          </div>
+        </div>
+        <div class="panel ent a" style="--d:2.6s">
+          <div class="ph" style="margin-bottom:12px">What it found</div>
+          <div class="node"><div class="pt">Northwind Holdings Ltd</div><div class="sm">Counterparty · MSA §18.2</div></div>
+          <div class="edge a fade" style="--d:4.3s"></div>
+          <div class="node a" style="--d:4.4s"><div class="pt">Vantor Capital Ltd</div><div class="sm">Controller · Cyprus · 75–100%</div></div>
+          <div class="edge a fade" style="--d:6s"></div>
+          <div class="node a" style="--d:6.1s;background:#fff8ef;border-color:#f6d9b5"><div class="row" style="justify-content:space-between"><div class="pt">Sanctions screen</div><span class="pill orange">Review</span></div><div class="sm">Possible match, not confirmed</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 VERIFY -->
+    <section class="scene g-mint" data-dur="9500" data-label="Verify">
+      <div class="copy">
+        <span class="eyebrow"><b>11</b> Verification</span>
+        <h2>Who checks the AI's homework?</h2>
+        <p>Before anything reaches the partner, every quoted clause is re-read against the original PDF and every authority is checked to confirm it actually exists.</p>
+        <p>Then an adversarial reviewer tries to break the argument. Its only job is to be the senior associate who keeps asking "are you sure?" (we all know one).</p>
+      </div>
+      <div class="visual b11">
+        <div class="panel a" style="--d:.1s">
+          <div class="ph">Quality gate</div>
+          <div class="checks">
+            <div class="check a fade" style="--d:.5s"><span class="tick ok a pop" style="--d:1.2s"><svg class="i"><use href="#i-check"/></svg></span><div>Quoted clauses match the source<span class="sm">Every extract re-read from the original PDF</span></div><span class="pill green plain">87 / 87</span></div>
+            <div class="check a fade" style="--d:1.4s"><span class="tick ok a pop" style="--d:2.1s"><svg class="i"><use href="#i-check"/></svg></span><div>Authorities are real and current<span class="sm">Each citation resolved via legal-research</span></div><span class="pill green plain">4 / 4</span></div>
+            <div class="check a fade" style="--d:2.3s"><span class="tick ok a pop" style="--d:3s"><svg class="i"><use href="#i-check"/></svg></span><div>Consistent across lawyers<span class="sm">No conflicting conclusions between agents</span></div><span class="pill green plain">Pass</span></div>
+            <div class="check a fade" style="--d:3.2s"><span class="tick a pop" style="--d:3.9s;background:#fff0e1;color:var(--orange)"><svg class="i"><use href="#i-warn"/></svg></span><div>Assumptions flagged<span class="sm">Stated in the report, not hidden</span></div><span class="pill orange plain">3</span></div>
+          </div>
+        </div>
+        <div class="panel a" style="--d:.6s">
+          <div class="ph">Adversarial review</div>
+          <div class="msg a" style="--d:4.4s"><span class="av" style="background:linear-gradient(135deg,#ff7f7f,#ffab6b)">AR</span><div><div class="who">Adversarial Reviewer</div><div class="bub">Is Northwind §18.2 really triggered? Acme's shares are sold by its parent, so the change of control is indirect.</div></div></div>
+          <div class="msg reply a" style="--d:5.8s"><span class="av">CL</span><div><div class="who">Corporate Lawyer <span class="pill green">Resolved</span></div><div class="bub">§1.1 defines control to include indirect control. Consent is still required. Note added to the report.</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 OUTPUT -->
+    <section class="scene g-blue" data-dur="12000" data-label="Output">
+      <div class="copy">
+        <span class="eyebrow"><b>12</b> The result</span>
+        <h2>And here's what lands on the partner's desk</h2>
+        <p>A red-flag report and a consent tracker. Every row points to its clause, page and source, so you can check any of it yourself.</p>
+        <p>And the most important part? A lawyer still reviews, decides and signs off.</p>
+        <div class="takeaway a" style="--d:6s"><svg class="i"><use href="#i-user"/></svg><span><b>The lawyer decides.</b> The AI does the groundwork.</span></div>
+      </div>
+      <div class="visual b12">
+        <div class="panel a" style="--d:.1s">
+          <div class="ph">Contracts reviewed</div>
+          <div class="big"><span data-count="340">340</span><small>of 340</small></div>
+          <div class="sm" style="margin-top:16px">50 flagged contracts, by action needed</div>
+          <div class="usage" style="margin-top:8px"><i style="--d:.8s;width:46%;background:#ef6b5f"></i><i style="--d:1s;width:30%;background:#f4a259"></i><i style="--d:1.2s;width:24%;background:#a98bff"></i></div>
+          <div class="legend">
+            <div><span data-count="23">23</span><span>Consent</span></div>
+            <div><span data-count="15">15</span><span>Notify</span></div>
+            <div><span data-count="12">12</span><span>Review</span></div>
+            <div><span data-count="290">290</span><span>Clear</span></div>
+          </div>
+        </div>
+        <div class="panel signoff a" style="--d:.5s">
+          <div>
+            <div class="ph">Partner review</div>
+            <div class="pt" style="font-size:20px;margin-top:12px;letter-spacing:-.02em">Falcon diligence report ready</div>
+            <div class="sm" style="margin-top:6px;line-height:1.5">50 flagged contracts · 3 stated assumptions · every row linked to its source</div>
+          </div>
+          <div class="approve a pop" style="--d:5.2s"><svg class="i"><use href="#i-check"/></svg>Approve and send to client</div>
+        </div>
+        <div class="panel table a" style="--d:1.6s">
+          <table class="tbl">
+            <thead><tr><th>Counterparty</th><th>Clause</th><th>Trigger</th><th>Action</th><th>Priority</th></tr></thead>
+            <tbody>
+              <tr class="a fade" style="--d:2.2s"><td>Northwind Holdings</td><td class="mono sm">MSA §18.2</td><td>Change of control</td><td>Consent before closing</td><td><span class="pill red">Urgent</span></td></tr>
+              <tr class="a fade" style="--d:2.6s"><td>Brightwave Media</td><td class="mono sm">Licence §9.1</td><td>Assignment by merger</td><td>Consent before closing</td><td><span class="pill red">Urgent</span></td></tr>
+              <tr class="a fade" style="--d:3s"><td>Harbour Estates</td><td class="mono sm">Lease §31</td><td>Over 50% share transfer</td><td>Landlord consent</td><td><span class="pill orange">High</span></td></tr>
+              <tr class="a fade" style="--d:3.4s"><td>Corelink Systems</td><td class="mono sm">Supply §22</td><td>Notice within 30 days</td><td>Notify after closing</td><td><span class="pill violet">Medium</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="rail" id="rail" aria-label="Scenes"></nav>
+  <p class="foot">Illustrative matter. Companies, clauses and results are fictional. Use ← → to step, space to pause.</p>
+</div>
+
+<script>
+(function(){
+  const scenes=[...document.querySelectorAll('.scene')];
+  const rail=document.getElementById('rail');
+  const playBtn=document.getElementById('play');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let cur=-1, playing=true, start=0, elapsed=0, token=0;
+
+  scenes.forEach((s,n)=>{
+    const b=document.createElement('button');
+    b.className='chip';
+    b.innerHTML=`<b>${String(n+1).padStart(2,'0')}</b><span>${s.dataset.label}</span><i></i>`;
+    b.addEventListener('click',()=>show(n));
+    rail.appendChild(b);
+  });
+  const chips=[...rail.children];
+
+  // vector space dots (deterministic)
+  (function buildSpace(){
+    const svg=document.getElementById('vspace'); if(!svg) return;
+    let seed=7; const rnd=()=>((seed=(seed*16807)%2147483647)/2147483647);
+    const ns='http://www.w3.org/2000/svg';
+    const clusters=[{x:90,y:70,c:'#9fb2ff'},{x:120,y:160,c:'#ffb59c'},{x:300,y:160,c:'#c6b0ff'},{x:280,y:60,c:'#9fb2ff'}];
+    let out='';
+    clusters.forEach(cl=>{for(let k=0;k<11;k++){const x=cl.x+(rnd()-.5)*110,y=cl.y+(rnd()-.5)*70;out+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4" fill="${cl.c}" opacity=".7"/>`;}});
+    const q={x:225,y:105};
+    const hits=[[200,82],[252,128],[198,132]];
+    hits.forEach((h,k)=>{out+=`<path class="draw" pathLength="1" style="--d:${3.6+k*.25}s" d="M${q.x} ${q.y}L${h[0]} ${h[1]}" stroke="#17171c" stroke-width="1.4" fill="none"/>`;});
+    hits.forEach((h,k)=>{out+=`<circle class="a pop" style="--d:${3.8+k*.25}s;transform-origin:${h[0]}px ${h[1]}px" cx="${h[0]}" cy="${h[1]}" r="7" fill="#ff7a59" stroke="#fff" stroke-width="2"/>`;});
+    out+=`<circle cx="${q.x}" cy="${q.y}" r="32" fill="none" stroke="#17171c" stroke-dasharray="3 4" opacity=".35" class="a fade" style="--d:3.4s"/>`;
+    out+=`<g class="a pop" style="--d:3.2s;transform-origin:${q.x}px ${q.y}px"><circle cx="${q.x}" cy="${q.y}" r="9" fill="#17171c"/><circle cx="${q.x}" cy="${q.y}" r="3" fill="#fff"/></g>`;
+    out+=`<text x="${q.x+14}" y="${q.y-14}" font-size="11" font-family="Plus Jakarta Sans, sans-serif" font-weight="600" fill="#17171c" class="a fade" style="--d:3.4s">your question</text>`;
+    svg.innerHTML=out;
+  })();
+
+  function enter(s,my){
+    // typing
+    s.querySelectorAll('[data-type]').forEach(el=>{
+      const txt=el.dataset.type;
+      if(reduce){el.textContent=txt;return;}
+      el.textContent=''; let k=0;
+      const step=()=>{ if(my!==token) return; k+=2; el.textContent=txt.slice(0,k); if(k<txt.length) setTimeout(step,28); };
+      setTimeout(step,600);
+    });
+    // counters
+    s.querySelectorAll('[data-count]').forEach(el=>{
+      const to=+el.dataset.count;
+      const host=el.closest('.a'); const d=host?parseFloat(getComputedStyle(host).getPropertyValue('--d'))||0:0;
+      if(reduce){el.textContent=to.toLocaleString('en-GB');return;}
+      el.textContent='0';
+      const t0=performance.now()+d*1000+200, dur=1100;
+      const f=now=>{ if(my!==token) return; const p=Math.min(1,Math.max(0,(now-t0)/dur)); const e=1-Math.pow(1-p,3); el.textContent=Math.round(to*e).toLocaleString('en-GB'); if(p<1) requestAnimationFrame(f); };
+      requestAnimationFrame(f);
+    });
+  }
+
+  function show(n){
+    n=(n+scenes.length)%scenes.length;
+    token++;
+    scenes.forEach(s=>s.classList.remove('active'));
+    const s=scenes[n]; void s.offsetWidth; s.classList.add('active');
+    cur=n; elapsed=0; start=performance.now();
+    chips.forEach((c,k)=>{c.classList.toggle('on',k===n);c.classList.toggle('done',k<n);c.querySelector('i').style.width=k<n?'100%':'0';});
+    enter(s,token);
+  }
+
+  function setPlaying(p){
+    playing=p;
+    if(p){start=performance.now()-elapsed;}
+    playBtn.innerHTML=p?'<svg class="i"><use href="#i-pause"/></svg><span>Pause</span>':'<svg class="i"><use href="#i-play"/></svg><span>Play</span>';
+    playBtn.setAttribute('aria-label',p?'Pause':'Play');
+  }
+
+  function tick(now){
+    if(playing && cur>=0){
+      elapsed=now-start;
+      const dur=+scenes[cur].dataset.dur||9000;
+      const p=Math.min(1,elapsed/dur);
+      chips[cur].querySelector('i').style.width=(p*100)+'%';
+      if(p>=1) show(cur+1);
+    }
+    requestAnimationFrame(tick);
+  }
+
+  playBtn.addEventListener('click',()=>setPlaying(!playing));
+  document.getElementById('next').addEventListener('click',()=>show(cur+1));
+  document.getElementById('prev').addEventListener('click',()=>show(cur-1));
+  addEventListener('keydown',e=>{
+    if(e.key==='ArrowRight') show(cur+1);
+    else if(e.key==='ArrowLeft') show(cur-1);
+    else if(e.key===' '){e.preventDefault();setPlaying(!playing);}
+  });
+
+  show(0);
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

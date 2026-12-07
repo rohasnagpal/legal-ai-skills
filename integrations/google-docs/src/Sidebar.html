@@ -1,0 +1,73 @@
+<!doctype html>
+<html><head><base target="_top"><meta charset="utf-8">
+<style>
+body{font:14px system-ui,sans-serif;color:#182d37;margin:16px;background:#f8faf9}h1{font-size:20px;margin-bottom:4px}p{line-height:1.45}.muted,small{color:#50636b;font-size:12px}label{display:block;margin-top:13px;font-weight:600}input,select,textarea{box-sizing:border-box;width:100%;padding:9px;border:1px solid #a9b9bd;border-radius:6px;background:white;font:inherit;margin-top:5px}textarea{resize:vertical}button{background:#145d50;color:white;border:0;border-radius:6px;padding:10px 12px;margin-top:10px;cursor:pointer;font:inherit}button.secondary{background:#e2ece8;color:#173e35}button:disabled{opacity:.5;cursor:wait}input[type=checkbox]{width:auto;margin-right:6px}label.consent{font-size:12px;font-weight:400;line-height:1.5}#status{white-space:pre-wrap;line-height:1.45;margin-top:12px}#status.error{color:#9c2525}#output{min-height:220px}details{margin-top:16px}summary{cursor:pointer}hr{border:0;border-top:1px solid #d9e3df;margin-top:20px}
+</style></head><body>
+<h1>Legal AI Skills</h1><p class="muted">By Rohas Nagpal · Google Docs pilot</p>
+<details open><summary>AI settings</summary>
+<p class="muted">Provider: Google Gemini. You pay Google directly for API usage. Model availability depends on your account.</p>
+<label for="model">Gemini model ID</label><input id="model" value="gemini-2.5-flash" maxlength="100">
+<label for="key">Your Gemini API key</label><input id="key" type="password" autocomplete="off" maxlength="300" placeholder="Enter your API key">
+<button class="secondary" id="clear">Clear key</button>
+<p class="muted">The key stays in this panel until cleared or closed. Requests pass through Google Apps Script to Gemini. This add-on does not deliberately save or log your key or document text.</p></details>
+<label for="jurisdiction">Jurisdiction</label><input id="jurisdiction" maxlength="200" placeholder="For example: India">
+<label for="party">Party represented</label><input id="party" maxlength="200" placeholder="For example: buyer">
+<label for="action">Action</label><select id="action"><option value="review">Review selected text</option><option value="rewrite">Rewrite selected text</option><option value="draft">Draft new wording</option></select>
+<button id="capture" class="secondary">Capture selected text</button>
+<label for="source">Captured text</label><textarea id="source" rows="5" readonly placeholder="Select text in Docs, then click Capture selected text."></textarea>
+<button id="reset" class="secondary">Clear captured text</button>
+<label for="instructions">Your instructions</label><textarea id="instructions" rows="3" maxlength="4000" placeholder="For drafting, describe what you need. For review or rewriting, add your objective."></textarea>
+<label class="consent"><input type="checkbox" id="consent">I authorise sending the captured text, matter details and instructions to Google Gemini using my key. I have checked the provider's data terms for this material.</label>
+<button id="run">Run legal task</button>
+<div id="status" role="status" aria-live="polite"></div>
+<hr><label for="output">Result — edit before inserting</label><textarea id="output" rows="12" placeholder="Your result will appear here."></textarea>
+<button id="insert" disabled>Append approved text to document</button>
+<p class="muted">Appends the contents of the result box to the end of the original document tab. Remove any commentary you do not want to insert. Original text is preserved. No live legal research or native suggestions are included.</p>
+<script>
+const el = id => document.getElementById(id);
+let sourceContext = null, resultContext = null, busy = false;
+function status(message, error = false) { el('status').textContent = message; el('status').className = error ? 'error' : ''; }
+function setBusy(value) {
+  busy = value;
+  ['run','capture','reset','insert','action','source','instructions','jurisdiction','party','model','key','clear','output','consent'].forEach(id => el(id).disabled = value);
+  el('insert').disabled = value || !resultContext || !el('output').value.trim();
+}
+function rpc(name, ...args) { return new Promise((resolve,reject) => google.script.run.withSuccessHandler(resolve).withFailureHandler(reject)[name](...args)); }
+function fail(error) { status(error && error.message ? error.message : 'The operation failed. Try again.', true); }
+el('clear').onclick = () => { el('key').value = ''; status('API key cleared.'); };
+el('reset').onclick = () => { sourceContext = null; el('source').value = ''; status('Captured text cleared.'); };
+el('capture').onclick = async () => {
+  setBusy(true);
+  try { sourceContext = await rpc('captureSelection'); el('source').value = sourceContext.text; status('Captured ' + sourceContext.text.length + ' characters. Only this text will be analysed.'); }
+  catch(error) { sourceContext = null; el('source').value = ''; fail(error); }
+  finally { setBusy(false); }
+};
+el('run').onclick = async () => {
+  resultContext = null; el('output').value = '';
+  const action = el('action').value;
+  if (!el('key').value.trim() || !el('jurisdiction').value.trim() || !el('party').value.trim()) { setBusy(false); return status('Enter your API key, jurisdiction and party represented.', true); }
+  if (!el('consent').checked) { setBusy(false); return status('Confirm permission to send the material to Gemini.', true); }
+  if (action !== 'draft' && !sourceContext) { setBusy(false); return status('Capture selected document text first.', true); }
+  if (action === 'draft' && !el('instructions').value.trim()) { setBusy(false); return status('Describe what you want drafted.', true); }
+  setBusy(true); status('Requesting a response from Gemini…');
+  try {
+    const context = await rpc('getDocumentContext');
+    if (sourceContext && (context.documentId !== sourceContext.documentId || context.tabId !== sourceContext.tabId)) throw new Error('Return to the original document tab or clear and recapture the text.');
+    const result = await rpc('runLegalTask', {action, apiKey: el('key').value, model: el('model').value,
+      jurisdiction: el('jurisdiction').value, party: el('party').value,
+      instructions: el('instructions').value, text: sourceContext ? sourceContext.text : '', consent: true});
+    el('output').value = result.text; resultContext = context;
+    status('Completed with ' + result.model + '. Review and edit the result before inserting.');
+  } catch(error) { fail(error); }
+  finally { setBusy(false); }
+};
+el('output').oninput = () => { el('insert').disabled = busy || !resultContext || !el('output').value.trim(); };
+el('insert').onclick = async () => {
+  if (!resultContext || !el('output').value.trim()) return;
+  setBusy(true);
+  try { status(await rpc('insertApprovedText', {...resultContext, text: el('output').value})); resultContext = null; }
+  catch(error) { fail(error); }
+  finally { setBusy(false); }
+};
+window.addEventListener('pagehide', () => { el('key').value = ''; });
+</script></body></html>

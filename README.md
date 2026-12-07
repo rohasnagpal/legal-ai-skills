@@ -26,12 +26,29 @@ Install Legal AI Skills from https://github.com/rohasnagpal/legal-ai-skills and 
 
 - **14 Official Legal Research Sources and Connectors:** Provide access to legislation, regulations, judgments, court records, official notices, company registries and sanctions lists through official and authoritative legal sources.
 
-- **Built-in Legal Tools:** Exact deadline and interest calculators, and private sanctions screening against the 🇺🇸 US, 🇬🇧 UK and UN lists, all running on your own machine.
+- **Built-in Legal Tools:** Legal research, company lookups, deadline and interest calculators, local sanctions screening, and document production. See [Built-in Tools](#built-in-tools).
 
 **Recommended optional tools:** Add **TinyFish** for interactive website research and **Parallel** for web search and broader research. Legal AI Skills works without them. These are separate optional services, not bundled connections or part of the 14-source count; underlying legal authorities still need verification.
 
+## Built-in Tools
+
+The plugin includes executable tools alongside its legal skills and workflows. Skills guide the legal work; tools perform searches, calculations, screening and document operations when available in your host.
+
+| Tool | What you can do | Example request |
+|---|---|---|
+| **Legal research** | Search supported official legislation, regulations, judgments and notices through bundled adapters and configured research connectors. | “Find the applicable UK legislation and link to the official source.” |
+| **Company lookups** | Look up SEC EDGAR filings, GLEIF legal entity identifiers and UK Companies House records. | “Find this company's LEI and available registry records.” |
+| **Deadline and interest calculators** | Calculate deadlines, periods between dates, and simple or compound interest using supplied rules, rates and holidays. | “Calculate 30 working days from this date, excluding these holidays.” |
+| **Local sanctions screening** | Screen names and aliases against downloaded US, UK and UN lists with fuzzy matching. Potential matches require review; they are not clearance. | “Screen this counterparty against the supported sanctions lists.” |
+| **Document production** | Create DOCX and PDF files, convert documents, OCR scanned PDFs and assemble PDF bundles using installed local engines. | “Create a DOCX memo from this approved draft.” |
+
+**Setup:** Node.js 18+ is required for the bundled local adapters. Research access varies by source; some services require an account or API key. Document operations require the relevant free local engine, such as Pandoc, LibreOffice or OCRmyPDF. The adapter reports which operations are available; installing the plugin alone does not install these engines.
+
+Calculators and sanctions name matching run locally. Research tools contact external sources; the local document adapter does not upload files. Any AI processing remains subject to your host and model provider's data terms. See [source coverage and access requirements](#research-sources-connectors-and-tools), the [calculator guide](plugins/legal-ai-skills/integrations/legal-calculators.md), the [sanctions guide](plugins/legal-ai-skills/integrations/sanctions-screening.md) and the [document-production guide](plugins/legal-ai-skills/integrations/document-production.md).
+
 ## Start with “Hello Rohas”
 
+**Google Docs pilot:** Prefer working beside a document? The separate [Google Docs sidebar pilot](integrations/google-docs/README.md) supports selected-text review, rewriting and drafting with your own Gemini API key. It requires manual Apps Script setup; it is not a published Marketplace add-on or part of the plugin installation.
 
 Type just:
 
