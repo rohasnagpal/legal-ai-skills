@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-property-law-reviewer
 description: "UAE: Identify emirate, designated ownership area, registry, developer/project status, escrow and off-plan rules; do not assume national uniformity."
 ---

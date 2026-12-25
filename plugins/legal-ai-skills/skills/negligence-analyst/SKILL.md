@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: negligence-analyst
 description: "Assess alleged negligent conduct, duty, standard, breach, causation, damage and defences under verified local law. Use for claimant or defendant civil-liability assessment; verify jurisdiction-specific law before conclusions."
 ---

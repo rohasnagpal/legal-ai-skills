@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: chargesheet-analyst
 description: Analyses an Indian police report, chargesheet, final report, supplementary report, and annexed prosecution record for completeness, applicable law, offence elements, accused-specific role, witness and exhibit support, contradictions, digital and forensic proof, chain of custody, sanctions, limitation, jurisdiction, cognizance, and procedural defects. Use when defence counsel needs an evidence map, gap analysis, discharge or quashing orientation, cross-reference audit, or missing-document list. Do not use to invent facts or declare acquittal from an incomplete record.
 ---

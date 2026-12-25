@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-investigation-evidence-checker
 description: "New Zealand: Verify NZ privacy, surveillance, evidence and employment good-faith constraints; document lawful collection, privilege and regulator disclosure obligations."
 ---

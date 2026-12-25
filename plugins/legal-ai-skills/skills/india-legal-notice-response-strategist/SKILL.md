@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: india-legal-notice-response-strategist
 description: Builds a response strategy for a legal notice governed by Indian law before drafting the reply. Use to identify allegations, admissions risk, limitation, statutory preconditions, evidence, forum, settlement posture and whether silence or immediate action has consequences.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-regulatory-compliance-checker
 description: "Russian: Map sector permissions, competition, AML, domestic countermeasures and separately applicable foreign sanctions to verified instruments."
 ---

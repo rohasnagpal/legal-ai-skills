@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-employment-law-applicability-checker
 description: "Kazakhstan: Determine applicable national or AIFC employment rules, worker status, location, migration/work permissions, contracts, payroll, safety and termination requirements from current primary sources."
 ---

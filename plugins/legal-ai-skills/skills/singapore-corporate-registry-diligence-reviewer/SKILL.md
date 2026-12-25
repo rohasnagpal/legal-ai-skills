@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-corporate-registry-diligence-reviewer
 description: "Reconcile Singapore ACRA records with supplied corporate, ownership and transaction documents for diligence. Use to assess dates, identifiers, discrepancies and missing entitled records, not merely retrieve an entity profile."
 ---

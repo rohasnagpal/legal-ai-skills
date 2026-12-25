@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-banking-finance-regulatory-checker
 description: "New Zealand: Identify Reserve Bank, FMA and consumer-credit supervision, lender obligations and PPSR security perfection; verify commencement of regulatory changes."
 ---

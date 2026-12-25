@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-consumer-remedies-checker
 description: "Chinese: Check consumer status, mandatory protections, platform duties, product quality, complaints and remedies."
 ---

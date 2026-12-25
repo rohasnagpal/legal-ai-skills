@@ -29,6 +29,20 @@ if plugin_dirs != EXPECTED_PLUGINS
   errors << "plugins/: missing plugin director#{missing.length == 1 ? 'y' : 'ies'}: #{missing.join(', ')}" unless missing.empty?
 end
 
+# Progressive discovery must cover the complete source catalogue without drift.
+require_relative 'discovery_catalogue'
+DiscoveryCatalogue.files.each do |path, expected|
+  errors << "#{path}: discovery catalogue missing or stale; run registry builder" unless File.file?(path) && File.read(path) == expected
+end
+source_skills = Dir.glob('plugins/legal-ai-skills/skills/*/SKILL.md')
+source_skills.each do |path|
+  data = YAML.safe_load(File.read(path).split(/^---\s*$/m)[1])
+  errors << "#{path}: source skills must load on demand" unless data['disable-model-invocation'] == true
+end
+router_files = Dir.glob('plugins/legal-ai-skills/discovery/*/SKILL.md')
+errors << 'discovery: expected one compact router' unless router_files.length == 1
+errors << 'discovery: router metadata exceeds budget' if router_files.sum { |p| File.read(p).split(/^---\s*$/m)[1].bytesize } > 1500
+
 # ---- 1. SKILL.md frontmatter ----
 skill_files = Dir.glob('plugins/*/skills/*/SKILL.md').sort
 skill_names = []
@@ -55,7 +69,7 @@ skill_files.each do |f|
 
   name = data['name']
   desc = data['description']
-  unexpected_keys = data.keys - %w[name description]
+  unexpected_keys = data.keys - %w[name description disable-model-invocation]
   errors << "#{f}: unexpected frontmatter keys: #{unexpected_keys.join(', ')}" unless unexpected_keys.empty?
 
   errors << "#{f}: missing name field" if name.nil?

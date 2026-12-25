@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: osint-collector
 description: >-
   Plan and document lawful, ethical, reproducible open-source intelligence

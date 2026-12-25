@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-property-law-reviewer
 description: "Irish: Check title registration, conveyancing, tenancy, planning, security and taxes through current Irish sources and authorised records."
 ---

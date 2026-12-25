@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-restructuring-and-amalgamation-planner
 description: "Compare Singapore restructuring and amalgamation routes for an identified group and transaction, including eligibility, evidence and execution dependencies. Use for structure planning, not an assumption of one global merger mechanism."
 ---

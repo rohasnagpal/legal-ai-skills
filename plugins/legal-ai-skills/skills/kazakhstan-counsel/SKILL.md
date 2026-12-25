@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-counsel
 description: "Kazakhstan jurisdiction counsel. Confirm Kazakhstan applicability, region or city, competent forum and material dates. Distinguish national law from any applicable Astana International Financial Centre (AIFC) regime, court, arbitration and regulator; do not assume an AIFC connection displaces all national law. Check Kazakh and Russian primary texts and their legal status; English translations may be unofficial or outdated. Do not import Russian law because a source is in Russian. Select local practice skills and verify law with the responsible specialist."
 ---

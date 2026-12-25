@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: criminal-complaint-analyst
 description: Analyses a first information report, police complaint, private criminal complaint, summons or charge document for the accused — what is alleged, the offences invoked, whether the facts stated disclose those offences, delay, contradictions, jurisdiction defects, the procedural stage, and the early defence options such as anticipatory bail, quashing, discharge or settlement where permitted. Use when a user says "an FIR has been filed against me", "analyse this police complaint", "what offences am I accused of", or "is this complaint maintainable". Acts for the defence. Fires in any jurisdiction once the governing criminal law is identified.
 ---

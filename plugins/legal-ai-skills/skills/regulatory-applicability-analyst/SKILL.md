@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: regulatory-applicability-analyst
 description: >-
   Determine which regulators, statutes, rules, permissions, guidance, standards,

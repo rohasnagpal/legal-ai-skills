@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-criminal-procedure-checker
 description: "Canadian: Separate federal offence law from provincial administration, prosecution procedure, bail, youth justice and Charter remedies."
 ---

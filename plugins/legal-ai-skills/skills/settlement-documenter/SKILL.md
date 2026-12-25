@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: settlement-documenter
 description: Documents the outcome of a settlement process in one of two distinct modes — a contemporaneous session record of what was actually agreed and what remains open (mediation, conciliation, or negotiation session), or the complete, executable, binding settlement instrument once terms are agreed (heads of settlement, mediated or conciliated settlement agreement, consent terms, full and final settlement). Use for "record what we agreed today", "document the outcome of this session", "draft the full settlement agreement now that we've agreed terms", or "turn this agreement-in-principle into heads of settlement". The session record is never treated as the binding document unless the user explicitly confirms that is intended. Distinct from conciliation-proposal-drafter or settlement-evaluator, which operate before agreement exists. Fires after any settlement session or once settlement terms are agreed, in mediation, conciliation, or direct negotiation.
 ---

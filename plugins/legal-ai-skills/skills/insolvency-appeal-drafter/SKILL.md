@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: insolvency-appeal-drafter
 description: Drafts an appeal against an insolvency tribunal or court order — admission or rejection of an insolvency application, approval or rejection of a resolution plan, liquidation orders, claim decisions, or avoidance orders — after confirming the right of appeal, forum, limitation from the verified date, standing and grounds tied to the record. Use when a user says "appeal the admission order", "challenge the approval of the resolution plan", "we want to appeal the liquidation order", or "draft grounds of appeal against the tribunal's order". Fires in any jurisdiction once the insolvency regime is identified.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: learn-law-with-rohas
 description: Acts as an interactive legal tutor for learning a law, legal subject, doctrine, judgment, procedure, or legal concept. Builds a learning path around the user's topic and level, teaches concepts step by step, uses examples and hypotheticals, asks questions and quizzes, explains mistakes, adapts difficulty, revises weak areas, and can run a final assessment. Use for prompts such as "teach me contract law", "help me learn the DPDP Act", "teach me consideration", "quiz me on arbitration law", "I want to understand this statute properly", or "teach me this topic and test me as we go". Do not use for a one-off simple explanation; use legal-explainer for that.
 ---

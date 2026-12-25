@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: vicarious-liability-analyst
 description: "Assess responsibility for another person\u2019s wrong, distinguishing attributed liability from direct organisational fault. Use for claimant or defendant civil-liability assessment; verify jurisdiction-specific law before conclusions."
 ---

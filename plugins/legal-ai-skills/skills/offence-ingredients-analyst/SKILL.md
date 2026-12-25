@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: offence-ingredients-analyst
 description: Breaks a criminal offence into its legal ingredients — conduct, circumstances, consequence and mental element — and tests each against the evidence for the prosecution and the defence, identifying which ingredients are unsupported, which defences or exceptions arise, and what lesser offences remain. Use when a user asks "what does the prosecution have to prove", "do these facts make out cheating", "is intention proved here", or "which charge can actually stand". Can run for the defence or neutrally. Fires for any offence in any jurisdiction once the governing criminal law is identified.
 ---

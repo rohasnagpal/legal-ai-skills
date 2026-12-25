@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: investigation-report-drafter
 description: Drafts neutral, evidence-led investigation reports — internal, regulatory, workplace, fraud, compliance, or other — that separate allegation, evidence, credibility, finding, limitations, and recommendation, written for a reviewer who was not present. Use after interviews and document review, for "write up this misconduct investigation", "draft the fraud investigation report", "prepare the findings report from these interviews", or "turn this workplace grievance investigation into a report". Includes a workplace-investigation mode for misconduct, grievance, discrimination, retaliation, bullying, or policy investigations. Does not perform statutory POSH compliance analysis (Internal Committee constitution, POSH procedure, annual reporting) — use legal-ai-skills:posh-compliance-advisor for that; this skill only writes up the findings once an investigation, POSH or otherwise, has gathered its evidence. Fires for any investigation report once evidence-gathering is complete, in any sector or jurisdiction.
 ---

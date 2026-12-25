@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: loan-agreement-reviewer
 description: Reviews Indian loan and facility agreements from the borrower, lender, guarantor or security-provider perspective, integrating commercial terms, interest and charges, covenants, defaults, acceleration, security, enforcement and applicable RBI conduct requirements. Use for bilateral, syndicated, secured, unsecured, corporate or regulated retail lending documents. Do not use for a generic contract review where lending regulation and finance mechanics are immaterial.
 ---

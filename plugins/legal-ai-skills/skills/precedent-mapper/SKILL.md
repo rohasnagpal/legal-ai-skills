@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: precedent-mapper
 description: Maps the authorities on a specific legal point and how they relate to each other — which follows which, which distinguishes or overrules another, where a genuine split exists — sourcing every case's existence, citation, and holding only from material retrieved this session or supplied by the user. Use this whenever a user needs the case law on a point actually mapped rather than summarised — including phrasings like "map the authorities on this point", "how do these cases relate to each other", "is there a split in the case law here", or "which of these decisions is still good law". Fires for any point needing its authorities mapped, in any jurisdiction — and says plainly when it cannot map authorities without sources, rather than asserting a case's existence or holding from memory.
 ---

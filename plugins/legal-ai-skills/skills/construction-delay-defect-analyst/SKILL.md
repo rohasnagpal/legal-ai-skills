@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: construction-delay-defect-analyst
 description: Analyses construction delay and defect claims for an owner, buyer, contractor or developer — critical delay events, extensions of time, force majeure, liquidated damages, defects and their cause, defects liability periods, rectification, set-off and expert evidence — from the contract, programme and site records. Use when a user asks "who is responsible for the delay", "can we claim liquidated damages", "the contractor is claiming an extension of time", "the building has cracks and leaks, what can we claim", or "assess this defects list". Fires for building and construction projects in any jurisdiction.
 ---

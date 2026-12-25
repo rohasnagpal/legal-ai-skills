@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-authority-validator
 description: "Retrieve enacted text, rules and judgments from official sources, checking versions, commencement, transitions and provision or paragraph pinpoints. Use for Australian authority validator matters. Verify these Australian cases and provisions for a NSW proceeding as at the transaction date, including adverse treatment."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-tax-applicability-checker
 description: "South African: Check SARS income tax, VAT, residence and treaty position; verify assessment, objection, appeal and tax-administration remedies for the relevant tax period."
 ---

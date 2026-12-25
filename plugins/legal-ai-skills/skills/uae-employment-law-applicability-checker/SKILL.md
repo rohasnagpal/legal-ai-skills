@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-employment-law-applicability-checker
 description: "UAE: Distinguish federal private-sector labour, government employment, domestic-worker and DIFC/ADGM regimes, including dispute gateway and end-of-service rules."
 ---

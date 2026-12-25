@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ip-portfolio-analyst
 description: >-
   Audit an intellectual-property portfolio for ownership, protection, scope,

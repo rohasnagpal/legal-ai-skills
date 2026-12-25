@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-criminal-procedure-checker
 description: "Chinese: Check offence elements, investigation, detention, defence access, bail-related measures, prosecution and evidence rules."
 ---

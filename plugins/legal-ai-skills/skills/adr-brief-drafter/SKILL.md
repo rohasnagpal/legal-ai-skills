@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: adr-brief-drafter
 description: Drafts the brief a party submits to a mediator or conciliator ahead of a session — position, facts, interests, chronology, evidence, negotiation history, and settlement obstacles — adapted to whichever process actually applies (mediation or conciliation are not treated as identical) and, within that, to whether the brief is confidential to the neutral or will be shared with the other party. Use for "draft our mediation brief", "prepare a confidential brief for the conciliator", "write a brief we're sharing with the other side too", or "set out our position and interests for this session". Distinct from conciliation-proposal-drafter (communicates proposed settlement terms, not a position brief) and party-interest-analyst (maps interests as an input this skill can draw on, rather than drafting the submission itself). Fires for any written submission to a mediator or conciliator ahead of a session.
 ---

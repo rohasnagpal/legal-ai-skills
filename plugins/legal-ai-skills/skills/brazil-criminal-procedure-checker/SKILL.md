@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-criminal-procedure-checker
 description: "Brazilian: Check offence elements, police investigation, detention, defence rights, pretrial release, prosecution and admissibility."
 ---

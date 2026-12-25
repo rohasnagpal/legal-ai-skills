@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-ip-protection-checker
 description: "Irish: Separate Irish IPOI registrations, EUIPO/EPO routes and copyright; verify territorial effect, ownership and Irish/EU enforcement rather than assuming UK coverage."
 ---

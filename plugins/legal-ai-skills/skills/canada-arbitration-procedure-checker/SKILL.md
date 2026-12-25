@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-arbitration-procedure-checker
 description: "Canadian: Distinguish provincial domestic/international arbitration legislation and the federal regime; do not infer the seat from the institution."
 ---

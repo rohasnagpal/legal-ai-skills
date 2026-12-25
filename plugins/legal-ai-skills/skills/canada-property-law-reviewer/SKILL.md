@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-property-law-reviewer
 description: "Canadian: Identify provincial title and registration, Quebec civil-law interests, Indigenous rights and current federal/provincial foreign-purchaser restrictions."
 ---

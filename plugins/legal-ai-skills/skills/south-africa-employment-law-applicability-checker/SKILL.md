@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-employment-law-applicability-checker
 description: "South African: Check Labour Relations and Basic Conditions frameworks, collective instruments and CCMA/bargaining council/Labour Court jurisdiction; verify referral triggers."
 ---

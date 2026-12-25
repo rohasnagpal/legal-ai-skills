@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: builder-buyer-agreement-reviewer
 description: Reviews an agreement for sale, allotment letter or builder-buyer agreement for an under-construction or off-plan property from the buyer's or developer's side — possession date and extensions, payment plan, delay compensation, specifications, carpet area, cancellation and refund, transfer, defects liability and dispute terms — and compares it with any mandatory or prescribed form flagged by jurisdiction counsel. Use when a user asks "review my flat purchase agreement", "is this builder agreement fair", "what happens if possession is late under this agreement", or "check this allotment letter before I sign". Fires for off-plan property purchases in any jurisdiction.
 ---

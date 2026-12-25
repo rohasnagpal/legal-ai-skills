@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-companies-act-compliance-checker
 description: Checks Companies Act and related UK corporate compliance for an identified company, transaction and reporting period. Use for company records, accounts, confirmation statements, directors, members, PSCs, approvals and Companies House filings; verify company type and territorial scope first.
 ---

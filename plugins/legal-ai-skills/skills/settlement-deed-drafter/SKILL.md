@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: settlement-deed-drafter
 description: Converts agreed family or separation terms into a complete, workable settlement deed with implementation steps. Use for marital settlements, separation agreements, consent terms, parenting and support arrangements, property division or litigation closure.
 ---

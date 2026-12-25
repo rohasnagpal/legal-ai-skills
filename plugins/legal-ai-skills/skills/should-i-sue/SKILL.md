@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: should-i-sue
 description: Front door for Should I Sue, by Rohas Nagpal. Always invoke when a person asks about their own dispute in words such as Should I sue, should I take them to court, do I have a case, is it worth suing, can I sue my builder, landlord, employer or supplier, or when the install prompt ended with say Should I Sue. Interviews the person in plain language, reads every document in the opened folder, has the AI law firm examine the claims, evidence, risks, costs, chances and alternatives, and gives a reasoned recommendation among litigation, arbitration, mediation, negotiation, a regulatory or consumer complaint, or walking away. Uses litigation-viability-assessor for the underlying analysis.
 ---

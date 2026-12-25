@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-insolvency-applicability-checker
 description: "Russian: Check corporate versus individual insolvency, debtor eligibility, moratoria, priorities, avoidance and cross-border recognition."
 ---

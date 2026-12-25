@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-criminal-procedure-checker
 description: "Argentina: Identify the competent federal or local criminal system, procedural stage and implementation of procedural reforms; verify arrest, defence, evidence, bail and appeal rules before advising."
 ---

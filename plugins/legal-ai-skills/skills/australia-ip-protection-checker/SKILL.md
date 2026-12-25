@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-ip-protection-checker
 description: "Verify ownership, assignments, licences, registration status and relevant IP Australia or other authorised records. Use for Australian ip protection checker matters. An Australian business alleges infringement of its registered trade mark. Check ownership, evidence and remedies."
 ---

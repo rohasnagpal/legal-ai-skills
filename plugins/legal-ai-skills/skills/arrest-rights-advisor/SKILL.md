@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: arrest-rights-advisor
 description: Advises a person who has been arrested, detained, summoned for questioning or fears arrest on their rights and immediate steps — grounds of arrest, the right to a lawyer and to inform family, silence and self-incrimination, time limits for production before a court, medical examination, search and seizure, notices to appear, and how to respond to police — under the criminal procedure confirmed by jurisdiction counsel. Use when a user says "the police have arrested my brother", "I've been called for questioning", "can the police hold me without charge", "do I have to answer their questions", or "the police want to search my house". Fires in any jurisdiction; urgent.
 ---

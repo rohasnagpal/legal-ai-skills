@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: criminal-evidence-admissibility-analyst
 description: Tests whether evidence in a criminal case is admissible and how much weight it carries — confessions and statements to police, electronic records and their certification, recovery and seizure, identification, expert and forensic evidence, hearsay, chain of custody, and illegally obtained evidence — and plans objections and challenges. Use when a user asks "is this confession admissible", "can the WhatsApp messages be used against me", "was the seizure done properly", or "how do we challenge the forensic report". Fires in any jurisdiction once the governing evidence law is identified.
 ---

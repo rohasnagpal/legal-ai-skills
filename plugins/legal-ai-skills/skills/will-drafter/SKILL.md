@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: will-drafter
 description: Drafts jurisdiction-specific wills with clear gifts, fiduciary powers, residue and execution safeguards. Use for a new will, codicil or restatement, estate-planning instructions, executor and guardian appointments, or an execution and storage plan.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-tax-applicability-checker
 description: "Kazakhstan: Identify taxpayer, nexus, period, national/local duties and any evidenced AIFC treatment; verify operative tax text, commencement, treaty and exemption conditions without assuming AIFC status creates a blanket exemption."
 ---

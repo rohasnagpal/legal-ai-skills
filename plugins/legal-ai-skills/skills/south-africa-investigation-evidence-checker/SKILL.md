@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-investigation-evidence-checker
 description: "South African: Assess POPIA, interception, labour fairness, privilege and evidence restrictions before collection; separate allegations from findings and regulator/criminal reporting duties."
 ---

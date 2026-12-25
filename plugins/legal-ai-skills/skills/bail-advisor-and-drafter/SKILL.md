@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: bail-advisor-and-drafter
 description: Determines the correct bail posture in India — anticipatory (pre-arrest), or regular, interim, statutory/default, medical, or appellate (post-arrest) — advises on strategy and evidence, and drafts the application when requested. Use when a person fears arrest, has received a notice, summons, or is named in an FIR (anticipatory posture); or is already arrested or in custody and needs an application, custody calculation, or hearing note (post-arrest posture) — including "will anticipatory bail work here", "draft our bail application", "we've been arrested, what are our options", "check if default bail is available", or "draft the appellate bail application". India-specific; retrieves current statutory text and controlling authority rather than relying on memory. Distinct from quashing-petition-drafter (attacks the proceeding itself, not custody) and legal-ai-skills:defence-strategy-planner (whole-case strategy, not the bail question specifically).
 ---

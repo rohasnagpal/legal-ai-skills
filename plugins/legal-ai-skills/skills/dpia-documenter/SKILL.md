@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: dpia-documenter
 description: >-
   Screen, conduct, and document data-protection or privacy impact assessments

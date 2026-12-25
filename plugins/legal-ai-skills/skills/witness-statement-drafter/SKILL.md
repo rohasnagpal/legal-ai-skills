@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: witness-statement-drafter
 description: >-
   Draft first-person witness statements, affidavits, declarations, or proofs of

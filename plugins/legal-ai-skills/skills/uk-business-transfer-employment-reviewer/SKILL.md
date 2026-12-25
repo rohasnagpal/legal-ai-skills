@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-business-transfer-employment-reviewer
 description: "Review employment implications of a proposed UK business transfer, service change, acquisition or integration. Use to assess structure-specific transfer, consultation, liability and workforce actions."
 ---

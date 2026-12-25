@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-property-law-reviewer
 description: "Chinese: Check land ownership versus land-use rights, urban/rural status, registration, leases, security and foreign acquisition restrictions."
 ---

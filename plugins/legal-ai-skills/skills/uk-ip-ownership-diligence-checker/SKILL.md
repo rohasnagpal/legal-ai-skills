@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-ip-ownership-diligence-checker
 description: "Review the chain of ownership, licensing and transfer of UK-related IP in diligence, reconciling creator agreements with available official records. Use for title gaps and transaction protections."
 ---

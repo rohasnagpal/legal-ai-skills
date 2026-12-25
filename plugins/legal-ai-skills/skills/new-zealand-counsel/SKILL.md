@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-counsel
 description: "New Zealand jurisdiction counsel. Confirm New Zealand applicability, forum and material dates. Treat Te Tiriti o Waitangi/Treaty of Waitangi, tikanga Māori and Māori land issues as distinct questions where relevant; do not import Australian law or assume Cook Islands, Niue or Tokelau share the same regime. Select local practice skills and verify law with the responsible specialist."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: rti-application-drafter
 description: >-
   Draft focused applications under India's Right to Information Act, 2005 for

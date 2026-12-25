@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-companies-compliance-checker
 description: "Singapore company formation, governance, beneficial ownership, transactions and filings. Use when asked: \"We are a Singapore private company planning a share issue. Check approvals and filings.\" Local applicability and primary-source verification precede the specialist work."
 ---

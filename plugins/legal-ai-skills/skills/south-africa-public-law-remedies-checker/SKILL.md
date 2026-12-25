@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-public-law-remedies-checker
 description: "South African: Distinguish administrative justice, legality and constitutional relief; verify standing, internal-remedy exhaustion, reasons requests and review deadlines."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: data-processing-agreement-reviewer
 description: >-
   Review and draft data-processing agreements and privacy schedules for

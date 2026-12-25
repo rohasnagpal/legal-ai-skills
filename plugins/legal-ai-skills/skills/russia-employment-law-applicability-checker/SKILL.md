@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-employment-law-applicability-checker
 description: "Russian: Check Labour Code coverage, worker status, collective instruments, termination, protected categories and dispute forum."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-civil-procedure-checker
 description: "Russian: Distinguish commercial arbitrazh courts from general-jurisdiction courts; verify procedure, service, limitation and enforcement."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: arbitration-clause-reviewer
 description: Reviews an arbitration agreement for validity, scope, seat, venue, governing law, institutional rules, tribunal constitution, appointment mechanics, escalation steps, interim-relief routes, and drafting pathologies. Use when a user asks whether an arbitration clause works, is enforceable, is pathological, or should be revised, including requests such as "review this dispute-resolution clause", "which court supervises this arbitration", "does this clause specify a seat", or "fix the arbitrator appointment language". Use for clause-level analysis, not for commencing a dispute or assessing an award.
 ---

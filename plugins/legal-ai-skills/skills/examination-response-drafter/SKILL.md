@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: examination-response-drafter
 description: >-
   Analyse and draft responses to regulatory examinations, inspection findings,

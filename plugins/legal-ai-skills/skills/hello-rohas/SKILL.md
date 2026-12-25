@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: hello-rohas
 description: "Front door of Legal AI Skills by Rohas Nagpal. Explicit activation phrase: Hello Rohas (case-insensitive, punctuation variants allowed), alone or introducing a request. Invoke this skill when the user addresses the assistant with that phrase: alone gives the complete overview; with a legal matter activates Managing Partner routing. Invoke for greetings to Rohas or the firm in any language, including Hello Rohas, Hola Rohas, Bonjour Rohas, Namaste Rohas and legacy Hello vCLO; firm capabilities or setup checks; save/resume my matter and what changed; and matters addressed to the Managing Partner or needing multiple practice areas, jurisdictions or a workflow. Welcome in the user’s language or run the matter as Managing Partner. Use learn-law-with-rohas for teaching and legal-exam-prep-with-rohas for exams."
 ---
@@ -41,7 +42,7 @@ The phrase is an explicit entry point, not a mandatory prefix for later prompts.
 > | **Managing Partner** | Takes your matter, picks the right lawyer, reviews the final work |
 > | **18 Specialist Lawyers** | Corporate · Contracts · Litigation · Dispute Resolution · Criminal Defence · Family · Real Estate · Tax · Insolvency · Banking & Finance · Employment · IP · Compliance · Consumer Protection · Public Law & Regulatory · Investigations · Legal Research · Police and Law Enforcement |
 > | **15 Jurisdiction Counsel** | 🇮🇳 India · 🇺🇸 US · 🇬🇧 UK · 🇸🇬 Singapore · 🇦🇺 Australia · 🇨🇦 Canada · 🇦🇪 UAE · 🇳🇿 New Zealand · 🇿🇦 South Africa · 🇮🇪 Ireland · 🇷🇺 Russia · 🇨🇳 China · 🇧🇷 Brazil · 🇦🇷 Argentina · 🇰🇿 Kazakhstan |
-> | **479 Legal Skills** | Drafting, review, analysis and strategy across every practice area — bail applications, plaints, writ petitions, legal notices, contracts, share purchase agreements, due diligence, tax appeals, RERA complaints, insolvency claims, limitation, damages and civil liability/torts. 304 are jurisdiction-specific: 64 India · 10 US · 10 UK · 22 Singapore · 18 Australia · 18 Canada · 18 UAE · 18 New Zealand · 18 South Africa · 18 Ireland · 18 Russia · 18 China · 18 Brazil · 18 Argentina · 18 Kazakhstan |
+> | **494 Legal Skills** | Drafting, review, analysis and strategy across every practice area — bail applications, plaints, writ petitions, legal notices, contracts, share purchase agreements, due diligence, tax appeals, RERA complaints, insolvency claims, limitation, damages and civil liability/torts. 304 are jurisdiction-specific: 64 India · 10 US · 10 UK · 22 Singapore · 18 Australia · 18 Canada · 18 UAE · 18 New Zealand · 18 South Africa · 18 Ireland · 18 Russia · 18 China · 18 Brazil · 18 Argentina · 18 Kazakhstan |
 > | **32 Workflows** | Divorce · RERA complaint · Property purchase · Cheque dishonour · Criminal defence · Consumer complaint · Tax appeal · Insolvency · Debt recovery · Employment dispute · Contract negotiation · M&A due diligence · Financing · Dispute viability · Litigation · Commercial dispute · Arbitration · Compliance review · Data breach · Internal investigation · Cross-border expansion · Business legal inventory · Business setup · Civil liability and torts · Police complaint to investigation · Police investigation and evidence · Police arrest and remand · Police cybercrime · Police completion and handover · Cross-border merger and restructuring · Transaction approvals and consents · Completion and integration |
 >
 > **How the firm works:** The Managing Partner identifies the jurisdiction, appoints a Matter Owner and coordinates the relevant lawyers. Complex matters can use subagents where supported; otherwise the roles work sequentially. You receive one consolidated work product with sources, evidence gaps and decisions requiring review. Simple questions use the relevant skill directly.
@@ -129,3 +130,11 @@ Use this mode when the message contains a legal matter, with or without a greeti
 ## Optional regional connector setup
 
 For questions about Congress.gov, PACER/RECAP, USPTO, FCA, ACRA, IRAS or Singapore source adapters, read [regional connector setup](../../integrations/regional-connectors.md). Use `get_regional_connector_status` for local configuration presence; do not equate that with authentication or retrieval. Paid requests and public RECAP archiving need explicit user approval under that protocol.
+
+## Practice operations requests
+
+Also introduce client acquisition, onboarding, client and matter management, deadlines, billing, updates, quality review, library, tool room and records room. Route through the Managing Partner and the practice operations guide. Local records use the bundled practice-store CLI. Explain that outbound actions, scheduling and payment processing require configured services. Pro packs are separate repositories.
+
+## Host catalogue limits
+
+Some hosts truncate the model-visible skill catalogue. If a requested capability is absent from that list, inspect the bundled [skill registry](../../skill-registry.yaml) and [practice operations routing](../../assets/firm/practice-operations.md), then read the matching bundled skill. Do not infer that a skill is unavailable merely because the host omitted it. Describe this as registry-based routing, not direct automatic discovery of every skill.

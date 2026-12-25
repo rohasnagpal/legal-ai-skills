@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ask-vclo
 description: Legacy alias for the former vCLO product name, kept for one release so existing prompts keep working. Invoke whenever the user's prompt contains vCLO, VCLO, cVLO, cvlo or virtual CLO, including a greeting with no legal task. Hands over to hello-rohas, which runs the Legal AI Skills law firm. Do not use when the prompt does not mention vCLO.
 ---

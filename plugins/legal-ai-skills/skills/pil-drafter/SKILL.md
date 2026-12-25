@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: pil-drafter
 description: >-
   Assess and draft public interest litigation in India under Article 32 or

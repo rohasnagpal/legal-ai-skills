@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-criminal-procedure-checker
 description: "South African: Verify constitutional custody rights, arrest/bail procedure, prosecution, disclosure, evidentiary safeguards and applicable child justice regime."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-property-law-reviewer
 description: "South African: Verify deeds, ownership, land claims/restitution, tenure, eviction protections, municipal planning and current expropriation law/commencement."
 ---

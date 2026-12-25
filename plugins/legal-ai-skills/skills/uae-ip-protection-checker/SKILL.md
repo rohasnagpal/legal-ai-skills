@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-ip-protection-checker
 description: "UAE: Verify federal IP registration and enforcement, copyright ownership and licensing; distinguish free-zone contract forums from territorial IP rights."
 ---

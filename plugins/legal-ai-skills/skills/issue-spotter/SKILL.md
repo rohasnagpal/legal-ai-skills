@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: issue-spotter
 description: Reads a fact pattern and spots every legally relevant issue, potential cause of action, and threshold problem — limitation, standing, jurisdiction, procedural preconditions — comprehensively rather than narrowing to the strongest-looking claim, and flags which deeper-analysis skill each issue needs next rather than analysing any of them in depth itself. Use this whenever a user has facts and wants to know what is legally live in them — including phrasings like "what issues arise on these facts", "spot the claims here", "what threshold problems could kill this case before we even get to the merits", or "read this fact pattern and tell us what we're dealing with". Fires on any fact pattern, at the start of matter analysis, before any single issue is worked in depth.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-regulatory-compliance-checker
 description: "Chinese: Map market access, licences, competition, AML, export controls and applicable countermeasures by sector and location."
 ---

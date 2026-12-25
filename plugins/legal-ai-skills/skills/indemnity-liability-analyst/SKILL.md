@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: indemnity-liability-analyst
 description: Analyses the warranty, indemnity, exclusion, cap and insurance provisions in a contract as one interacting system for one identified party. Use for focused prompts such as "what is our exposure under this indemnity", "does the cap still protect the Supplier after the carve-outs", "which liabilities are capped or uncapped", or "does the IP indemnity sit inside the cap". Reports stated and functional caps, sub-caps, quantifiable exposure, apparently uncapped categories and unquantifiable dependencies. It does not infer insurance coverage without the actual policy. Distinct from contract-reviewer, which ranks issues across an agreement.
 ---

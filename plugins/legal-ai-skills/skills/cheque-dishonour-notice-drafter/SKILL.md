@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cheque-dishonour-notice-drafter
 description: Drafts the statutory demand notice that precedes a cheque-dishonour complaint under section 138 of India's Negotiable Instruments Act, 1881. Use when a payee or holder in due course needs to test notice eligibility, calculate the statutory sequence, particularise the cheque and dishonour, demand payment, and preserve service evidence. Do not use for the later complaint, a generic debt demand, or a cheque not governed by Indian law.
 ---

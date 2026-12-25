@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: maintenance-calculator
 description: Models transparent spousal, child or family maintenance scenarios from verified income, resources and needs. Use for interim or final claims, settlement analysis, variation, arrears, affidavits, disclosure requests or affordability testing.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-investigation-evidence-checker
 description: "Canadian: Map federal/provincial privacy, employment, privilege and criminal-investigation constraints; assess lawful collection and Indigenous or language issues on actual facts."
 ---

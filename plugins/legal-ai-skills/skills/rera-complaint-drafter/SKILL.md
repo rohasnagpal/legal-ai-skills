@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: rera-complaint-drafter
 description: Prepares an allottee's complaint to the State Real Estate Regulatory Authority or adjudicating officer for delayed possession, refund with interest, compensation, defects or other promoter breaches — choosing the relief and forum, computing amounts from supplied payment records, organising evidence and drafting the complaint in the State's prescribed form. Use when a homebuyer says "my builder is late on possession", "I want a refund with interest", "file a RERA complaint", or "claim delay interest". India-specific. Fires for any allottee claim against a promoter of a RERA-registrable project in India.
 ---

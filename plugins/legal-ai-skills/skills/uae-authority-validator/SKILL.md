@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-authority-validator
 description: "UAE: Retrieve operative Arabic legislation, verify English translation status and federal/emirate/DIFC/ADGM hierarchy; do not treat a portal translation as authoritative by default."
 ---

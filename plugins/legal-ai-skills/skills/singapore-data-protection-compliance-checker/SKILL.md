@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-data-protection-compliance-checker
 description: "Singapore PDPA scope, processing, transfers, incidents and compliance evidence. Use when asked: \"Assess PDPA compliance for a Singapore company transferring customer data overseas.\" Local applicability and primary-source verification precede the specialist work."
 ---

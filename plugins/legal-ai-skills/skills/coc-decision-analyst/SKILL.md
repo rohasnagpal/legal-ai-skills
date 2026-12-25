@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: coc-decision-analyst
 description: Analyses decisions of the committee of creditors in an Indian corporate insolvency resolution process — voting shares and thresholds, matters requiring approval, conflicts and related-party exclusions, commercial wisdom and its limits, treatment of dissenting and operational creditors, and grounds to challenge a decision — for a creditor, resolution applicant or the resolution professional. Use when a user asks "can the CoC approve this", "what vote is needed", "can a dissenting creditor challenge the plan approval", or "was this CoC decision valid". India-specific. Fires for CoC decisions in Indian CIRPs.
 ---

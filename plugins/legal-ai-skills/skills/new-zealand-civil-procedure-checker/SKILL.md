@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-civil-procedure-checker
 description: "New Zealand: Distinguish District Court, High Court and specialist tribunals; verify jurisdiction, procedural rules, limitation and service abroad."
 ---

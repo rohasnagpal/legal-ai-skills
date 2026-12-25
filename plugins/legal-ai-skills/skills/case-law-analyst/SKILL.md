@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: case-law-analyst
 description: >-
   Turn judgments into source-verified case notes covering procedural posture,

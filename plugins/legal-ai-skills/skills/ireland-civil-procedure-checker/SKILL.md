@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-civil-procedure-checker
 description: "Irish: Identify District, Circuit, High or specialist jurisdiction, current rules and forms, limitation and Irish/EU cross-border service routes."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-risk-assessor
 description: Sets out the realistic options on a decision a client faces, with the downside risk, the likely outcome, and the best case of each — to inform the client's decision, not to make it for them. Use this whenever a user is weighing options and wants the risk of each worked through — including phrasings like "what are our options here and how risky is each", "should we settle or litigate, what's the downside of each", "lay out the risk of disclosing versus not disclosing", "what could go wrong if we sign versus if we walk away", or "help the client weigh this decision". Distinct from legal-opinion-drafter, which answers one legal question — this compares multiple options against what the client actually cares about (cost, time, certainty, relationship, reputation). Fires for any legal decision with more than one realistic path, in any practice area.
 ---

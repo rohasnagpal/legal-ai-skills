@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: listing-obligations-checker
 description: Checks event-based and periodic disclosure, governance, website, shareholder, exchange, and recordkeeping obligations for Indian listed entities under current SEBI regulations, master circulars, exchange requirements, and entity policies. Use when a user asks whether an event is material, what and when to disclose, whether trading-window or unpublished-price-sensitive-information controls apply, or which recurring listing filings are due. Use current official sources because SEBI regulations, circulars, thresholds, and timelines change frequently.
 ---

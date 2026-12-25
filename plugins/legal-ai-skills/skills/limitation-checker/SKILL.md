@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: limitation-checker
 description: >-
   Identify and calculate competing limitation, prescription, repose, appeal,

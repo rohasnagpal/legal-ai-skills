@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: production-set-checker
 description: >-
   Audits document productions before or after disclosure for scope, completeness,

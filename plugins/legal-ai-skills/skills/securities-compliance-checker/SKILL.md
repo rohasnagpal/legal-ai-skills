@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: securities-compliance-checker
 description: Maps current Indian securities-law approvals, eligibility, pricing, disclosures, filings and timelines for an issue or transaction. Use for public, rights, preferential, private-placement, debt, takeover, buyback, listing or listed-company capital actions.
 ---

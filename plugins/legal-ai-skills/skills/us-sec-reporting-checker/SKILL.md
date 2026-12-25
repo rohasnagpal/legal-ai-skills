@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-sec-reporting-checker
 description: Maps SEC registration, periodic, current-report and beneficial-ownership obligations for an identified issuer, security and event. Use for federal securities reporting and filing readiness checks; do not treat it as State blue-sky-law analysis.
 ---

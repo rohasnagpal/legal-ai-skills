@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-translator
 description: "Translate legal documents between languages with aligned clauses, consistent terminology, ambiguity flags and preserved legal meaning; distinguish translation from local-law adaptation."
 ---

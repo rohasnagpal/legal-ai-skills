@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: statutory-interpreter
 description: Interprets a specific statutory provision using the recognised canons of interpretation — textual, structural, purposive, and any specific canon whose structural trigger is actually present — checking first whether existing authority already construes the provision, and showing every step of the reasoning rather than asserting a conclusion. Use this whenever a user needs a provision actually interpreted, not just read — including phrasings like "interpret this provision using the accepted canons", "does the ordinary meaning support this reading", "walk through how a court would construe this section", or "is there a stronger interpretive argument for the other reading". Fires for any statutory interpretation question, in any jurisdiction — never assumes a jurisdiction's specific interpretive methodology or canon hierarchy without confirming it.
 ---

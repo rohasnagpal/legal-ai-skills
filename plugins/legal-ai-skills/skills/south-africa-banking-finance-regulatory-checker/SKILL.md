@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-banking-finance-regulatory-checker
 description: "South African: Distinguish prudential and conduct regulation, National Credit applicability, security perfection and debt enforcement; verify relevant regulator and registration."
 ---

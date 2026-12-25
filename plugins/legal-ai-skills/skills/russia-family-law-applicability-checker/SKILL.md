@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-family-law-applicability-checker
 description: "Russian: Check marriage, divorce, parenting, maintenance and succession nexus; verify recognition of foreign orders."
 ---

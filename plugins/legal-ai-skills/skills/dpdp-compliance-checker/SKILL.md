@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: dpdp-compliance-checker
 description: >-
   Assess a processing activity against India's Digital Personal Data Protection

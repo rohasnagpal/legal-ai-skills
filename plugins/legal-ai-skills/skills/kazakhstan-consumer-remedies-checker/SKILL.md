@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-consumer-remedies-checker
 description: "Kazakhstan: Check national consumer status, mandatory protections, advertising, product/service claims and forum; verify any relevant special regime rather than assuming AIFC terms waive national protections."
 ---

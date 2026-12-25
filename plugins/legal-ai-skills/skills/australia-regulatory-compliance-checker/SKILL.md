@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-regulatory-compliance-checker
 description: "Verify legislation, instruments, licences, exemptions, commencement and regulator powers, distinguishing guidance from binding requirements. Use for Australian regulatory compliance checker matters. Map applicable Australian regulatory duties for our business operating in NSW and Queensland."
 ---

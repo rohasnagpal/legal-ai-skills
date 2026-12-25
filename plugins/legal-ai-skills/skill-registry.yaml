@@ -3,7 +3,7 @@
 version: 1
 generated_by: scripts/build-skill-registry.rb
 counts:
-  legal_skills: 479
+  legal_skills: 494
   specialist_lawyers: 18
   jurisdiction_counsel: 15
   workflows: 32
@@ -2111,6 +2111,156 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Prepare an Indian police FIR narrative draft from the actual complaint, keeping allegations, quotations and missing particulars distinct.
+- skill_id: firm-billing-manager
+  name: Billing and payments
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect agreed currency, rates, time entries, expenses, approved tax amount and invoice recipient.
+- skill_id: firm-client-matter-manager
+  name: Client and matter management
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Create or resume client and matter IDs, represented party, owner, scope, status, next action and review date.
+- skill_id: firm-client-onboarding
+  name: Client onboarding
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect client identity, authorised contact, parties, jurisdictions and proposed scope.
+- skill_id: firm-client-update-writer
+  name: Client updates
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Read the current matter record, approved work and outstanding actions.
+- skill_id: firm-deadline-manager
+  name: Deadlines
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect trigger date, source locator, jurisdiction, rule, timezone, holidays, owner and verification status.
+- skill_id: firm-enquiry-manager
+  name: Enquiries
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect contact details only as necessary, enquiry source, parties, jurisdiction, urgency and desired outcome.
+- skill_id: firm-library-curator
+  name: Library
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Catalogue approved references with title, source, jurisdiction, publication date, verification date, version, location and reuse rights.
+- skill_id: firm-marketing-planner
+  name: Marketing
+  category: advice-and-planning
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect objectives, audience, budget, channels and dates.
+- skill_id: firm-newsletter-webinar-producer
+  name: Newsletter and webinars
+  category: research-and-documents
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect topic, audience, sources, date and speaker details.
+- skill_id: firm-proposal-pricing
+  name: Proposals and pricing
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect scope, deliverables, exclusions, currency, rate basis, staffing assumptions and expenses.
+- skill_id: firm-quality-security-reviewer
+  name: Quality and security
+  category: review
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Review source support, jurisdiction, currency, confidentiality, conflicts, scope, deadlines and final approval.
+- skill_id: firm-records-room-manager
+  name: Records room
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Register authorized matter files with source, location, version, custodian, date, review status and retention or hold flags.
+- skill_id: firm-social-media-planner
+  name: Social media
+  category: advice-and-planning
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect platforms, audience, tone and approved source material.
+- skill_id: firm-tool-room-manager
+  name: Tool room
+  category: other
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Inventory configured tools, purpose, setup, dependencies, permissions and last successful check.
+- skill_id: firm-website-planner
+  name: Website
+  category: advice-and-planning
+  practice_area: firm-operations
+  jurisdiction: neutral
+  owner: managing-partner
+  shared_with: []
+  counts_as_legal_skill: true
+  review_required: true
+  summary: Collect services, audience, jurisdiction, approved credentials and contact route.
 - skill_id: forensic-referral-drafter
   name: Forensic Referral Drafter
   category: drafting

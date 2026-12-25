@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-authority-validator
 description: "Kazakhstan: Check Kazakh/Russian text, hierarchy, normative court resolutions, relevant versions, amendments and translation status. Verify AIFC instruments and court materials separately; do not treat English search snippets as authoritative law."
 ---

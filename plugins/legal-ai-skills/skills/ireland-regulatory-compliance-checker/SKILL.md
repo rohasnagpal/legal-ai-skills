@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-regulatory-compliance-checker
 description: "Irish: Map Irish licensing, AML, sanctions, competition and applicable EU obligations; identify responsible national authority and binding versus guidance status."
 ---

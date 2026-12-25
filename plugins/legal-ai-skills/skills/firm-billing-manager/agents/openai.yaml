@@ -1,0 +1,4 @@
+interface:
+  display_name: "Billing and payments"
+  short_description: "Prepare and track firm billing and payments"
+  default_prompt: "Use $firm-billing-manager to prepare billing and payments work and record review status."

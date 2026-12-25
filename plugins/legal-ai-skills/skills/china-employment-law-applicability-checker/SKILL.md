@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-employment-law-applicability-checker
 description: "Chinese: Check employment and labour-contract rules, local standards, worker status, termination and labour arbitration prerequisites."
 ---

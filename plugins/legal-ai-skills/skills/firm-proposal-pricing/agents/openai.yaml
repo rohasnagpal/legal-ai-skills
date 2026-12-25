@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proposals and pricing"
+  short_description: "Prepare and track firm proposals and pricing"
+  default_prompt: "Use $firm-proposal-pricing to prepare proposals and pricing work and record review status."

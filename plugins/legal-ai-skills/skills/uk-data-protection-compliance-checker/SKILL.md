@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-data-protection-compliance-checker
 description: Assesses UK GDPR, Data Protection Act 2018 and PECR applicability and compliance for identified processing. Use for controller/processor roles, lawful basis, transparency, rights, security, marketing, transfers and ICO-facing obligations; distinguish each UK legal jurisdiction where procedure matters.
 ---

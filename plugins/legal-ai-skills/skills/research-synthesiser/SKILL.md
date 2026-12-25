@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: research-synthesiser
 description: Weaves research that has already been gathered — from multiple sources, possibly by different people over time, or from other research skills' output — into a single reasoned position on a specific question, surfacing conflicts between sources rather than silently picking a side, flagging gaps rather than filling them, and keeping every step of the reasoning traceable back to the specific supplied material that supports it. Use this whenever a user has scattered research and needs it pulled into one position — including phrasings like "synthesise this research into a single position", "these sources point different directions, help us reason through it", "pull this scattered research together and tell us where we stand", or "what's our overall position given everything we've gathered". Does not conduct fresh research itself — works only from material actually supplied. Fires whenever multiple pieces of existing research need to become one traceable, reasoned answer.
 ---

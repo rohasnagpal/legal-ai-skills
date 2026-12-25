@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: posh-compliance-advisor
 description: Assesses Indian workplace sexual-harassment prevention and redressal compliance under the POSH Act and Rules. Use for Internal Committee constitution, policy and training audits, complaint procedure, inquiry governance, annual reporting or remediation.
 ---

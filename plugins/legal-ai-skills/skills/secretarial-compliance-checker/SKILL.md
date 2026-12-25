@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: secretarial-compliance-checker
 description: Checks recurring and event-based secretarial, governance, register, meeting, beneficial-ownership, share-capital, accounts, audit, charge, director, key-managerial-personnel, and MCA filing obligations for an Indian company. Use when a user needs a company-law compliance calendar, filing audit, statutory-register review, missed-deadline assessment, annual compliance check, or remediation plan. Use current official Companies Act, rules, notifications, MCA forms and instructions, and applicable ICSI Secretarial Standards because forms, exemptions, thresholds, and due dates change.
 ---

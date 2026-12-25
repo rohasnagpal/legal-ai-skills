@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: privilege-log-builder
 description: >-
   Builds and audits privilege or withheld-document logs for litigation,

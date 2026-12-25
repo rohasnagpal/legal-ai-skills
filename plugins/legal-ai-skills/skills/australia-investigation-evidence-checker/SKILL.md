@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-investigation-evidence-checker
 description: "Verify applicable Commonwealth and state or territory evidence, surveillance, privacy and compulsory production rules. Use for Australian investigation evidence checker matters. An Australian internal investigation involves NSW workplace recordings and a compulsory regulator notice. Check evidence handling."
 ---

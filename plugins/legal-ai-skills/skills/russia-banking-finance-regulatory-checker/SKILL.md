@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-banking-finance-regulatory-checker
 description: "Russian: Identify Bank of Russia supervision, activity permissions, security, currency controls and cross-border payment restrictions."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: procedural-order-drafter
 description: Drafts arbitral procedural orders and case-management timetables from tribunal directions, party submissions, applicable rules, and hearing logistics. Use when a tribunal secretary, arbitrator, or counsel needs Procedural Order No. 1, a timetable, document-production protocol, hearing directions, confidentiality arrangements, or an order recording procedural decisions. Use a neutral tribunal voice and distinguish agreed matters, tribunal rulings, and unresolved proposals; do not use for merits awards or party pleadings.
 ---

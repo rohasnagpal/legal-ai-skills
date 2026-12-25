@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: defence-strategy-planner
 description: Builds a lawful, evidence-led criminal defence theory and action plan. Use when preparing a case strategy, testing prosecution allegations, planning motions or trial work, or advising on plea and other resolution options.
 ---

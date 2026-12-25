@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-data-protection-compliance-checker
 description: "Map collection, use, disclosure, security, access, correction, retention and overseas disclosure against verified obligations. Use for Australian data protection compliance checker matters. Our Australian business handles health information and has discovered a breach. Check privacy coverage and notification."
 ---

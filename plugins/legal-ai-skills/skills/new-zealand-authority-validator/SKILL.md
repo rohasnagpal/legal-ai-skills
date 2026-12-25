@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-authority-validator
 description: "New Zealand: Check NZ legislation versions, commencement and court hierarchy, including Treaty/tikanga authority where relevant; distinguish NZ judgments from Australian persuasive material."
 ---

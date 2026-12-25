@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-regulatory-compliance-checker
 description: "South African: Identify licensing, FIC reporting, competition, empowerment and sector duties from actual activity; distinguish statutory requirements from procurement preferences."
 ---

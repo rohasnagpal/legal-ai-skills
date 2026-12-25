@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-insolvency-applicability-checker
 description: "South African: Separate company business rescue/liquidation from individual sequestration; verify creditor priorities, employee interests, stays and impeachable dispositions."
 ---

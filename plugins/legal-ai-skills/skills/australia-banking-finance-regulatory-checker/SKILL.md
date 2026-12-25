@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-banking-finance-regulatory-checker
 description: "Verify licensing, exemptions and conditions using legislation and ASIC, APRA, AUSTRAC or other relevant official material. Use for Australian banking finance regulatory checker matters. An Australian fintech proposes customer funds and consumer credit products. Map licences and controls."
 ---

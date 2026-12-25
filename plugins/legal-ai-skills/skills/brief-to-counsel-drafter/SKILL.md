@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brief-to-counsel-drafter
 description: >-
   Prepare focused, confidential briefs or instructions to counsel covering the

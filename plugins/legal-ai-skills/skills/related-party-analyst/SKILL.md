@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: related-party-analyst
 description: Determines whether persons, entities, relationships, and transactions are related-party matters for an Indian company and maps audit committee, board, shareholder, abstention, disclosure, register, financial-reporting, and listed-entity requirements. Use when a user asks whether a transaction is an RPT, whether it is ordinary course or arm's length, whether aggregation or materiality applies, who may vote, or how to approve, ratify, disclose, or remediate it. Use current official Companies Act, rules, SEBI, accounting, and company-policy sources.
 ---

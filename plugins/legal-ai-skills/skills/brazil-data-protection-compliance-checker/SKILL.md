@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-data-protection-compliance-checker
 description: "Brazilian: Check LGPD coverage, roles, lawful bases, rights, ANPD rules, security, breach notification and international transfers."
 ---

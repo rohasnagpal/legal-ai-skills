@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-counsel
 description: "Argentina jurisdiction counsel. Confirm Argentina applicability, province or the Autonomous City of Buenos Aires (CABA), municipality, competent federal or local forum and material dates. Distinguish national substantive law from provincial/CABA procedure, registration and local regulation. Verify authoritative Spanish text and amendments; do not import Spanish or other Latin American law. Select local practice skills and verify law with the responsible specialist."
 ---

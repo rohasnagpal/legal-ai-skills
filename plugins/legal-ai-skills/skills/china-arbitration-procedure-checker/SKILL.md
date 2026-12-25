@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-arbitration-procedure-checker
 description: "Chinese: Check arbitration law version and transition, agreement, seat, institution, arbitrability, court support and recognition routes."
 ---

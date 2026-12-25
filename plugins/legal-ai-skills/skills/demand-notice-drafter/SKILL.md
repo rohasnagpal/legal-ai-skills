@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: demand-notice-drafter
 description: Drafts a pre-litigation demand notice — the formal letter setting out a claim, particularising the facts and the amount or relief demanded, and requiring specific action by a stated deadline. Use this whenever a user wants a formal demand sent before litigation — including phrasings like "draft a demand notice for unpaid invoices", "send a formal notice before we sue", "particularise this claim and demand payment", "draft a cease and desist with a deadline", or "prepare a legal notice demanding possession back". Side-specific — drafted on behalf of the sender, against a named recipient. Fires for any pre-litigation demand — debt, breach of contract, tortious claim, statutory notice — in any practice area.
 ---

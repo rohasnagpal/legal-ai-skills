@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-criminal-procedure-checker
 description: "Russian: Check criminal offence elements, investigation powers, detention, defence access, bail or other restraint and admissibility against current codes."
 ---

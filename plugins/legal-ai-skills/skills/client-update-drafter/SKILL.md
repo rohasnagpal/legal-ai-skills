@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: client-update-drafter
 description: Drafts a plain, honest status update for a client on a matter already underway — what has happened, what it means, what happens next, and any bad news or delay stated plainly rather than buried. Use this whenever a user wants a client informed of progress — including phrasings like "draft an update for the client on where this stands", "write a status email covering what happened this month", "let the client know about the delay", "prepare a progress note for the board", or "tell the client we're over budget on this". Fires for any running matter in any practice area, whether the news is good, mixed, or bad.
 ---

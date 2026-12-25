@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-regulatory-compliance-checker
 description: "New Zealand: Identify responsible NZ regulator and activity licensing, AML/CFT supervisor, sanctions and reporting duties; verify sector-specific commencement and exemptions."
 ---

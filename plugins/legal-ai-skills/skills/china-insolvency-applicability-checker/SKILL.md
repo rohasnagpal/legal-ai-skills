@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-insolvency-applicability-checker
 description: "Chinese: Check enterprise bankruptcy eligibility, restructuring, liquidation and creditor priority; do not assume a nationwide personal bankruptcy route."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-investigation-evidence-checker
 description: "Argentina: Identify lawful access, privilege, privacy, labour and criminal-process constraints; preserve evidence and provenance without assuming permission to access private accounts or export records."
 ---

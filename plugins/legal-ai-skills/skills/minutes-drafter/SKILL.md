@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: minutes-drafter
 description: Drafts accurate minutes of board, committee, shareholder, member, and other corporate meetings from notices, agendas, attendance records, meeting notes, papers, decisions, votes, dissent, and action items. Use when a user wants formal minutes, a minute-book entry, a decision record, or corrections to draft minutes. Distinct from board-resolution-drafter, which creates the approval language before or for a decision; this records what actually occurred and must not invent deliberation.
 ---

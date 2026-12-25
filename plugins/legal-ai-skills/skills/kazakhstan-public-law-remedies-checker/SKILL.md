@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-public-law-remedies-checker
 description: "Kazakhstan: Identify challenged authority and act, applicable administrative or constitutional route, jurisdiction, admissibility, remedies and current deadlines; verify legal hierarchy and relevant court resolutions."
 ---

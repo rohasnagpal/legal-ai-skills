@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ip-assignment-drafter
 description: >-
   Draft and review transfers of intellectual-property ownership. Use for

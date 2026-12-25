@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: evidence-organizer
 description: >-
   Organise physical, documentary, digital, demonstrative, witness, and expert

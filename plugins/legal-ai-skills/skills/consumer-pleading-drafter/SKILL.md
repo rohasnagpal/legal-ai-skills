@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: consumer-pleading-drafter
 description: Drafts the two sides of a consumer-forum pleading — the complaint (complainant side) or the reply/written statement (opposite-party side). The complaint states the parties, the forum's jurisdiction, the particularised defect, deficiency, or unfair trade practice, and relief sought. The reply raises any threshold objection prominently, then answers each allegation as admitted, denied with the client's own account, denied for insufficient knowledge, or qualified. Use for "draft a consumer complaint over this defective appliance", "file a complaint for deficiency in service", "draft our reply to this consumer complaint", or "we've been named as opposite party, help us respond". Pairs with compensation-quantifier for relief figures and deficiency-analyst for a fuller merits test. Fires for either side of any consumer complaint, in any jurisdiction with a consumer-forum or equivalent process.
 ---

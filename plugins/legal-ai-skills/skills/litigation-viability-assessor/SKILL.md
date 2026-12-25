@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: litigation-viability-assessor
 description: >-
   Assesses whether and how to pursue, defend, settle or further investigate a

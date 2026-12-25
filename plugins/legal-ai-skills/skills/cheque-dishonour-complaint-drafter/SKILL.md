@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cheque-dishonour-complaint-drafter
 description: Tests and drafts a complaint for cheque dishonour under section 138 of India's Negotiable Instruments Act, 1881 after the statutory notice process is complete. Use when counsel has the cheque, return memo, notice, service evidence and non-payment record and needs a limitation, territorial-jurisdiction and pleading audit. Do not use to draft the preceding notice or to assume company-officer liability without role-specific facts.
 ---

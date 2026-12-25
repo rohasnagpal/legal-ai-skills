@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-civil-procedure-checker
 description: "Canadian: Identify the provincial or territorial superior/lower court versus Federal Court, territorial competence, local civil rules and service outside the province."
 ---

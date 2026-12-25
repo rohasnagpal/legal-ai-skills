@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-financial-services-licensing-assessor
 description: "Assess Singapore financial-services permissions for identified activities, entities and customer flows, including transaction-related licensing implications. Use for a focused licensing perimeter analysis beyond a broad regulatory checklist."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-property-law-reviewer
 description: "Russian: Check land category, title, encumbrances, registration, leases and foreign ownership restrictions using authorised records."
 ---

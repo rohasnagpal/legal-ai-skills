@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: board-resolution-drafter
 description: Drafts board, committee, shareholder, member, and written-consent resolutions with correct authority, approval level, quorum, conflicts, conditions, delegations, filing actions, and certification language. Use when a user asks to approve a transaction, appointment, financing, bank mandate, allotment, contract, restructuring step, corporate filing, or other company action by resolution. Use for the formal approval instrument and action trail, not for narrative meeting minutes or a general compliance audit.
 ---

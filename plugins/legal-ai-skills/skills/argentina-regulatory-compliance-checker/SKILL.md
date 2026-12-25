@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-regulatory-compliance-checker
 description: "Argentina: Map business activities to national, provincial/CABA and municipal regulators, licences, binding directions and reporting obligations; distinguish official guidance from operative rules."
 ---

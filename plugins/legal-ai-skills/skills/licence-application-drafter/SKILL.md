@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: licence-application-drafter
 description: >-
   Prepare regulator-facing licence, permit, authorisation, approval, registration,

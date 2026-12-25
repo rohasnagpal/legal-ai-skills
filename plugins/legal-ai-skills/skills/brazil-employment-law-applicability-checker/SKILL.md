@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-employment-law-applicability-checker
 description: "Brazilian: Check CLT coverage, worker status, collective agreements, termination, employment rights and labour-court competence."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: family-court-procedure-checker
 description: Checks the procedure for a family case — which court has jurisdiction, where to file, filing requirements and documents, service, mandatory counselling or mediation, interim applications, hearings, evidence, decree, appeal and enforcement — against the rules confirmed by jurisdiction counsel, and builds the procedural timeline. Use when a user asks "which family court do I file in", "what documents do I need to file for divorce", "is mediation compulsory", "how long will the case take", or "how do I enforce a maintenance order". Fires for any family case in any jurisdiction once the governing law and court are identified.
 ---

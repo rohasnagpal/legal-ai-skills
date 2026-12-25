@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-investigation-evidence-checker
 description: "Singapore investigations, corruption, digital evidence, preservation, privilege and admissibility. Use when asked: \"Investigate suspected bribery in a Singapore business while preserving evidence and privilege.\" Local applicability and primary-source verification precede the specialist work."
 ---

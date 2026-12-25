@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: domestic-violence-remedies-advisor
 description: Advises a person facing domestic violence or abuse on immediate safety steps and the legal protection available — protection, residence, monetary, custody and non-molestation or occupation orders, emergency and interim relief, police and criminal routes — under the law confirmed by jurisdiction counsel, and identifies the evidence to gather safely. Use when a user says "my husband is abusive", "I need a protection order", "can I stay in the shared home", "what can I do about domestic violence", or when abuse appears in any family matter. Fires in any jurisdiction; safety comes before legal analysis.
 ---

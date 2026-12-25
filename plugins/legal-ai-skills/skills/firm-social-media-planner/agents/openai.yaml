@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social media"
+  short_description: "Prepare and track firm social media"
+  default_prompt: "Use $firm-social-media-planner to prepare social media work and record review status."

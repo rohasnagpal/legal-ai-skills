@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-tax-applicability-checker
 description: "Irish: Verify Irish Revenue treatment, residence, income/corporation tax, VAT and treaty/EU overlays; identify assessment, appeal and collection rules by tax period."
 ---

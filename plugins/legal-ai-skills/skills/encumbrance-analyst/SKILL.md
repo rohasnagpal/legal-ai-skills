@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: encumbrance-analyst
 description: Reads an encumbrance certificate for a property, extracting every entry chronologically, flagging charges that appear still subsisting, checking the chain of title implied by the transaction entries for gaps or breaks, and stating plainly what the certificate cannot show — a "nil encumbrance" period is not proof of clean title. Use this whenever a user has an encumbrance certificate to review — including phrasings like "check this encumbrance certificate for charges", "does this EC show a clean title", "is this mortgage still subsisting on the property", or "read this EC and flag anything concerning". India-specific. Fires for any encumbrance certificate review, as one input to a fuller title investigation — pair with title-diligence-analyst for the complete picture.
 ---

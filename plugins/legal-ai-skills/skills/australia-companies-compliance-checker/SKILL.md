@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-companies-compliance-checker
 description: "Verify the Corporations Act framework, constitution, directors\u2019 duties, share issue or transfer approvals, registers and ASIC lodgements for the transaction. Use for Australian companies compliance checker matters. Our Australian private company proposes a share issue. Check approvals, duties and ASIC filings."
 ---

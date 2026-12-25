@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: trademark-opposition-drafter
 description: >-
   Draft and review Indian trademark opposition, counterstatement, evidence, and

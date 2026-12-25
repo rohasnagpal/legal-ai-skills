@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-insolvency-applicability-checker
 description: "UAE: Distinguish federal corporate restructuring/bankruptcy, personal insolvency and DIFC/ADGM regimes; verify exclusions, filing gateway and stay effects."
 ---

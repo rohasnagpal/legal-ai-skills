@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: professional-negligence-analyst
 description: "Assess civil claims against professional advisers and practitioners, including engagement scope, standard, causation and expert evidence. Use for claimant or defendant civil-liability assessment; verify jurisdiction-specific law before conclusions."
 ---

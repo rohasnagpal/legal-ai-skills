@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-insolvency-applicability-checker
 description: "Irish: Distinguish examinership, SCARP, liquidation, receivership and personal insolvency; verify debtor eligibility, creditor protections and EU recognition issues."
 ---

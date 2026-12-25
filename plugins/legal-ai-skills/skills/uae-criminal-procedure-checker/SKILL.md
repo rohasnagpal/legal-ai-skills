@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-criminal-procedure-checker
 description: "UAE: Identify police, public prosecution and competent criminal court; verify custody, bail, interpreter, representation, immigration consequences and procedural stage."
 ---

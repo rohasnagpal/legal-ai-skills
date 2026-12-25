@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-tax-applicability-checker
 description: "New Zealand: Check Inland Revenue treatment of income, GST, residence and treaties, with period-specific positions and verified disputes/challenge procedure."
 ---

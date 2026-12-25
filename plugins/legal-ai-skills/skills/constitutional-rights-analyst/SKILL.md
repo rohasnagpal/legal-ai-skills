@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: constitutional-rights-analyst
 description: Analyses whether a law, policy or State action infringes a constitutional or fundamental right — equality, free speech, religion, liberty and due process, privacy, property, occupation and trade — identifying the right engaged, whether the respondent is the State, the permitted restrictions and the justification test applied in that jurisdiction, and the remedies. Use when a user asks "does this rule violate our fundamental rights", "is this ban constitutional", "can the government restrict this speech", or "is this law discriminatory". Fires in any jurisdiction with constitutional rights once the constitutional framework is identified.
 ---

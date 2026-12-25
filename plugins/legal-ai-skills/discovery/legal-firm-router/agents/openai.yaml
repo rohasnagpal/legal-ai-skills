@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legal AI Firm"
+  short_description: "Route legal and firm operations work to the full catalogue"
+  default_prompt: "Use $legal-firm-router for this matter."

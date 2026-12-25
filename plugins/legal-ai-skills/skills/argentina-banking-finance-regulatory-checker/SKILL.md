@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-banking-finance-regulatory-checker
 description: "Argentina: Identify regulated activities and verify BCRA, securities or other competent regulator instruments, foreign-exchange rules, licensing and security requirements for the relevant transaction date."
 ---

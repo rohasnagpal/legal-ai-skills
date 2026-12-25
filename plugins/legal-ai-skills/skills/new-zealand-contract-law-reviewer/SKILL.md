@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-contract-law-reviewer
 description: "New Zealand: Verify contract formation and statutory remedies, fair trading and consumer guarantees, unfair terms and contracting-out conditions."
 ---

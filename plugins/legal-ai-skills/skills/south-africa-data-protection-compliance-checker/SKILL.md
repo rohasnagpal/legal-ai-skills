@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-data-protection-compliance-checker
 description: "South African: Verify POPIA applicability, responsible party/operator roles, processing justification, security, breach and cross-border duties; distinguish PAIA access questions."
 ---

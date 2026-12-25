@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-consumer-remedies-checker
 description: "Brazilian: Check Consumer Defence Code coverage, unfair terms/practices, product liability, administrative complaints and court remedies."
 ---

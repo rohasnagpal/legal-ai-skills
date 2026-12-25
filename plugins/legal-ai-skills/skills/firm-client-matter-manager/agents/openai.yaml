@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client and matter management"
+  short_description: "Prepare and track firm client and matter management"
+  default_prompt: "Use $firm-client-matter-manager to prepare client and matter management work and record review status."

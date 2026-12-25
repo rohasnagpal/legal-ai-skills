@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: separation-documenter
 description: Prepares lawful, internally consistent documents for resignation, termination, redundancy, retirement, fixed-term expiry or negotiated exit. Use for decision records, notices, settlement terms, releases, final-pay calculations, handover and post-employment obligations.
 ---

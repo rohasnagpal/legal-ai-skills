@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-contract-law-reviewer
 description: "Use contract-reviewer and redline-proposer for clause-level findings and exact replacements supported by Australian authority. Use for Australian contract law reviewer matters. Review this NSW-law services agreement for the supplier and propose replacement liability clauses."
 ---

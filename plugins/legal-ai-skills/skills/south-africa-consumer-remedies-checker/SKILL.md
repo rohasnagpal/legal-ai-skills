@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-consumer-remedies-checker
 description: "South African: Assess Consumer Protection and National Credit coverage separately, ombud/regulator/tribunal jurisdiction, protected transaction thresholds and prescribed remedies."
 ---

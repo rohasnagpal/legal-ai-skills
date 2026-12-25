@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cap-table-analyst
 description: Works through dilution and ownership on a cap table using only the share counts, valuations, and round terms actually supplied — showing the arithmetic for every calculation and flagging option-pool timing, conversion order, or preference terms that were not specified rather than assuming a standard treatment. Use this whenever a user needs a cap table calculation worked through — including phrasings like "what does this round do to our ownership", "model the dilution from this SAFE conversion", "work out the post-money cap table", "how much does the option pool top-up dilute existing holders", or "run the liquidation waterfall on these preference terms". A quantification tool, not a fairness assessment — it does not judge whether the round terms are good; pair it with investment-and-shareholder-agreement-reviewer for that. Fires for any priced round, conversion, or waterfall calculation on a startup cap table.
 ---

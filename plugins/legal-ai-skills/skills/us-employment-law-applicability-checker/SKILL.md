@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-employment-law-applicability-checker
 description: Determines which US federal, State and local employment regimes may apply to a worker, employer and workplace. Use before drafting employment advice or documents where worker status, headcount, location or protected activity affects coverage; it does not decide disputed facts.
 ---

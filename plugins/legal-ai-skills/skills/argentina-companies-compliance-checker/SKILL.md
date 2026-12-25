@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-companies-compliance-checker
 description: "Argentina: Identify the entity form, founders and provincial/CABA registry; check corporate legislation, local registration, governance, beneficial ownership, foreign-company requirements and sector restrictions. Do not treat IGJ procedures as nationwide."
 ---

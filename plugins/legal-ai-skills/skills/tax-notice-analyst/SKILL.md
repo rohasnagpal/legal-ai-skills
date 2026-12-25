@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: tax-notice-analyst
 description: Reads a tax notice, show-cause notice, demand, scrutiny or audit query, or assessment order — income tax, GST, VAT, customs or other taxes — and sets out its legal basis, what is alleged, the period, the amounts of tax, interest and penalty, the response deadline, validity and limitation issues, the documents needed, and the response options. Use when a user says "we got a GST show-cause notice", "what does this income tax notice mean", "how much are we exposed to under this demand", or "is this notice time-barred". Stops before drafting the reply. Fires for any tax notice in any jurisdiction.
 ---

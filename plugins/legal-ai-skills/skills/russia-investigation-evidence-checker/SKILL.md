@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-investigation-evidence-checker
 description: "Russian: Check lawful evidence collection, privacy, employment procedure, privilege, reporting and state-secret restrictions."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-federal-state-issue-mapper
 description: Separates federal, State, territorial, tribal and local issues in a US matter, identifies the relevant sovereign and forum, and flags choice-of-law, pre-emption, Erie and concurrent-jurisdiction questions. Use at intake when a US matter crosses legal systems; do not use as a substitute for substantive analysis.
 ---

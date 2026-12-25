@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-consumer-remedies-checker
 description: "Argentina: Check consumer status, federal substantive protections, contracts, advertising, product/service responsibility and the competent local administrative or judicial remedy."
 ---

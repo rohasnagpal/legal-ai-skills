@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-ip-ownership-diligence-checker
 description: "Check the ownership and transfer chain of US-related IP in transaction diligence. Use for employee/founder/contractor assignments, licences and registry inconsistencies; not a freedom-to-operate opinion."
 ---

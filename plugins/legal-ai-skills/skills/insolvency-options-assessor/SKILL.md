@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: insolvency-options-assessor
 description: Assesses the options for a creditor, debtor company, guarantor or individual facing insolvency — eligibility and thresholds for formal insolvency, alternatives such as negotiated settlement, security enforcement, recovery suits, schemes or pre-packs, and the effect of each on recovery, control, cost and time — and recommends a route. Use when a user asks "should we file insolvency against this debtor", "can our company use a pre-pack", "insolvency or recovery suit", or "what are our options as a creditor of a failing company". Fires for insolvency choices in any jurisdiction once the insolvency regime is identified.
 ---

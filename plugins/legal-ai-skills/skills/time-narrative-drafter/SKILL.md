@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: time-narrative-drafter
 description: >-
   Convert contemporaneous legal work records into accurate, specific,

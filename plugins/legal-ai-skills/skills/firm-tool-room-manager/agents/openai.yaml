@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tool room"
+  short_description: "Prepare and track firm tool room"
+  default_prompt: "Use $firm-tool-room-manager to prepare tool room work and record review status."

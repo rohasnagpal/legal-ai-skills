@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-civil-procedure-checker
 description: "Brazilian: Identify federal or state court and specialist jurisdiction; verify Civil Procedure Code, local rules, service, deadlines and enforcement."
 ---

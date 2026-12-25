@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-insolvency-applicability-checker
 description: Maps potentially applicable UK corporate insolvency and restructuring routes for an identified entity and objective. Use to distinguish England and Wales, Scotland and Northern Ireland regimes, thresholds, moratoria, office-holders and court procedure; it does not replace licensed insolvency-practitioner advice.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ecommerce-consumer-compliance-checker
 description: Checks an e-commerce platform's or online seller's consumer-law compliance — mandatory disclosures, pricing and country of origin, returns and refunds, cancellation, grievance officer and complaint handling, seller information, dark patterns, fake reviews, flash sales, and marketplace versus inventory model duties — against the consumer and e-commerce rules confirmed by jurisdiction counsel. Use when a user asks "is our website compliant with e-commerce rules", "check our returns policy", "are these dark patterns", or "what must a marketplace disclose about sellers". Fires for online selling in any jurisdiction.
 ---

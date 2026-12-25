@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: guarantee-analyst
 description: Analyses guarantee and indemnity scope, liability triggers, defences, release risks and enforcement. Use when reviewing or enforcing corporate, personal, limited, continuing, demand or performance guarantees and related contribution or subrogation rights.
 ---

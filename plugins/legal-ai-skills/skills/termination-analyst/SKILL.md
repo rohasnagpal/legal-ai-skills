@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: termination-analyst
 description: Reads every termination, notice, cure and survival clause in a contract as one system, for one identified party, and reports how each party can actually get out, on what notice, and what happens next — including whether a client's live intent to terminate right now would actually satisfy the trigger as drafted. Use this whenever a user wants the exit position worked through in depth rather than as one part of a full review — including phrasings like "can we terminate this for breach", "what notice do we need to give to get out of this MSA", "does this failure count as a material breach under the contract", "what survives if we terminate", "is our termination right weaker than theirs", or "can they walk away from this with no notice at all". Distinct from contract-reviewer, which covers exit as one part of a whole-agreement review — this goes deep on termination alone. Fires for any contract with termination, expiry or exit provisions.
 ---

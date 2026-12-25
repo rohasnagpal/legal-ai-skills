@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-family-law-applicability-checker
 description: "Brazilian: Check marriage or stable union, divorce, parenting, maintenance, succession and cross-border recognition."
 ---

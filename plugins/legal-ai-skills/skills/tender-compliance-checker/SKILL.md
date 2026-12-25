@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: tender-compliance-checker
 description: >-
   Check a public or private tender, RFP, RFQ, auction, or bid for eligibility,

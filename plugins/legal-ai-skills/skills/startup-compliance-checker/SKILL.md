@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: startup-compliance-checker
 description: Checks the compliance obligations applicable to a startup given its entity structure, stage, and sector — post-incorporation and structural filings, DPIIT recognition considerations, funding-triggered compliance, and ESOP-related requirements — flagging current specific forms, deadlines, and fees for verification rather than asserting them from memory. Use this whenever a user needs a startup's compliance position checked — including phrasings like "what compliance do we need at our stage", "check our post-funding filing obligations", "does raising this round trigger any FEMA reporting", "what does DPIIT recognition actually require of us", or "build a compliance checklist for our current stage". India-specific. Fires for any private limited company or LLP startup checking its obligations by stage.
 ---

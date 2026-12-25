@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-contract-law-reviewer
 description: "Brazilian: Check Civil Code, mandatory consumer rules, good faith, authority, remedies and choice-of-law and forum treatment."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-authority-validator
 description: "Brazilian: Retrieve official legislation and STF/STJ or competent specialist court decisions; verify binding effect, themes, later treatment and applicable version."
 ---

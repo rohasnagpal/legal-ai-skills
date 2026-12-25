@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-tax-applicability-checker
 description: "Brazilian: Check federal/state/municipal tax competence, tax period and reform transitions; verify rates, credits, filings and administrative/judicial challenge."
 ---

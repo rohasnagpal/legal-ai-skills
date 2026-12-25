@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: consumer-complaint-eligibility-checker
 description: Checks whether a consumer complaint can be brought and where — whether the complainant is a consumer and not buying for a commercial purpose, the opposite party, the cause of action, pecuniary and territorial jurisdiction of the consumer forum, limitation, any arbitration clause or parallel proceeding, and the pre-complaint notice — before the merits are argued. Use when a user asks "can I file a consumer complaint", "which consumer forum do I go to", "am I too late to complain", or "does the arbitration clause stop my consumer case". Merits go to deficiency-analyst. Fires in any jurisdiction with a consumer protection regime.
 ---

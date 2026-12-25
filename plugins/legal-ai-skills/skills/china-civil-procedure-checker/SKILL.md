@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-civil-procedure-checker
 description: "Chinese: Check competent people’s court, jurisdiction, service, preservation, evidence, appeal and enforcement under applicable procedural rules."
 ---

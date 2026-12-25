@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-ip-protection-checker
 description: "Kazakhstan: Identify right, territory, ownership, competent registration authority and applicable national or AIFC provisions; verify registration, licensing and enforcement rather than inferring protection from company registration."
 ---

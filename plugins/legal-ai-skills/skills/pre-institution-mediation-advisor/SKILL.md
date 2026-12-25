@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: pre-institution-mediation-advisor
 description: Assesses pre-institution and pre-litigation mediation requirements in India, especially section 12A of the Commercial Courts Act, 2015, the applicable rules, genuine urgent-interim-relief cases, limitation treatment, authorised mediation authorities, process steps, timelines, non-starter outcomes, and settlement effect. Use when a user asks whether mediation is mandatory before filing an Indian commercial suit, how to commence the process, whether urgency permits direct filing, or what certificate or record is needed afterward. Use current official sources because statutory provisions and commencement notifications may change.
 ---

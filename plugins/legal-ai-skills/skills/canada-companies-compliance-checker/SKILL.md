@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-companies-compliance-checker
 description: "Canadian: Distinguish federal and provincial incorporation, extra-provincial registration, securities jurisdiction and beneficial ownership reporting."
 ---

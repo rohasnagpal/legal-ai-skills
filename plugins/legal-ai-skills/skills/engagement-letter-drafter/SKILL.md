@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: engagement-letter-drafter
 description: Drafts a client engagement letter — scope of the retainer, fee arrangement, what is explicitly excluded, and the conflict-of-interest position. Use this whenever a user is starting a new client relationship or matter and needs the retainer documented — including phrasings like "draft an engagement letter for this new client", "prepare a retainer letter covering this matter only", "what should our fee letter say about scope creep", or "draft the conflicts and fee sections for this engagement". Ambiguous scope and undocumented conflict checks are two of the most common sources of later fee disputes and professional exposure, so this skill treats precision on both as load-bearing, not boilerplate. Fires for any new engagement or matter-specific retainer, in any practice area and firm structure.
 ---

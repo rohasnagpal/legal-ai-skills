@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: child-custody-planner
 description: Plans a custody, access and parenting position centred on the child's welfare — residence, decision-making, visitation schedules, interim arrangements, relocation and international movement — using the factors the governing law and court apply, and identifies the evidence that matters. Use when a user asks "how do I get custody", "what visitation is realistic", "can I move abroad with my child", "draft a parenting plan", or "how will the court decide who the child lives with". Child support is calculated by maintenance-calculator. Fires for any custody or access question in any jurisdiction once the governing law is identified.
 ---

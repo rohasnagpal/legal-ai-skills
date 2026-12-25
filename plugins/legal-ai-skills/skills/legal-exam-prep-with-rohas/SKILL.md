@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-exam-prep-with-rohas
 description: Prepares users for law exams through syllabus-based revision, adaptive quizzes, mock exams, issue-spotting problems, short-answer practice, answer-structure coaching, weak-area tracking, and targeted revision. Use when a user is preparing for a law school, professional, certification, bar, entrance, or other legal examination and wants a study plan, revision session, exam-style questions, mock test, scoring, or focused practice. Do not use for general topic teaching without an examination objective; use learn-law-with-rohas for that.
 ---

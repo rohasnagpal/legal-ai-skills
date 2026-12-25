@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-transaction-approvals-checker
 description: "Screen a transaction for potentially applicable UK competition, investment-screening, corporate and sector approvals, separating territorial and contractual questions. Use before signing/completion decisions."
 ---

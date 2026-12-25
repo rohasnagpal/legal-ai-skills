@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-property-law-reviewer
 description: "Kazakhstan: Identify property and land rights, location, intended use, ownership restrictions, registry, lease, security and conveyance requirements; verify national and local permissions separately."
 ---

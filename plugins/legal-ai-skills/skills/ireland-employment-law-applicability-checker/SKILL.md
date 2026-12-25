@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-employment-law-applicability-checker
 description: "Irish: Verify employment status, statutory/EU protections, collective context and WRC/Labour Court/court routes, including time limits and remedies."
 ---

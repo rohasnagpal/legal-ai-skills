@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-investigation-evidence-checker
 description: "UAE: Verify UAE restrictions on recordings, communications access, privacy, privilege and cross-border data handling; separate internal interviews from police/prosecution powers."
 ---

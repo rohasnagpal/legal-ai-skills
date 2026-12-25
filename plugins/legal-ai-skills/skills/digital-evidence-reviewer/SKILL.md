@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: digital-evidence-reviewer
 description: >-
   Review digital evidence for provenance, integrity, acquisition quality,

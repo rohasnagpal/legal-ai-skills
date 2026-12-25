@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: misrepresentation-deceit-analyst
 description: "Assess civil claims arising from misleading statements or omissions, reliance and loss without presuming fraud. Use for claimant or defendant civil-liability assessment; verify jurisdiction-specific law before conclusions."
 ---

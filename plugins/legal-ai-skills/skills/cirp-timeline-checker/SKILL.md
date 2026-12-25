@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cirp-timeline-checker
 description: Builds and audits a current Indian corporate insolvency resolution process calendar with legal sources, owners and delay consequences. Use after admission, during CIRP, before CoC decisions, for extensions or exclusions, or when checking regulatory filings and plan milestones.
 ---

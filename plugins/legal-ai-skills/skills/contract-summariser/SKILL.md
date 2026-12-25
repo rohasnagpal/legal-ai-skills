@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: contract-summariser
 description: Produces a short, factual, neutral summary of what a contract actually does — the parties, what is being exchanged, the key commercial terms, and the handful of provisions worth knowing before reading the whole document. Use this when a user wants the gist rather than a review — including phrasings like "what does this contract actually say", "summarise this NDA for me", "give me the two-minute version of this agreement", "what are we actually signing up to", "plain-English rundown of this lease", or "brief the team on what this MSA covers". Neutral by default — it does not take a side or grade risk; hand off to contract-reviewer for that, or to obligations-extractor for a complete deadline ledger. Fires for any commercial agreement type.
 ---

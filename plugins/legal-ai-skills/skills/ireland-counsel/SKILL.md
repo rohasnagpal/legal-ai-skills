@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-counsel
 description: "Ireland jurisdiction counsel. Confirm Republic of Ireland applicability; Northern Ireland belongs to the UK route. Identify Irish and applicable EU law, transposition, direct applicability and CJEU authority. Do not treat post-independence English law or UK reforms as automatically Irish law. Select local practice skills and verify law with the responsible specialist."
 ---

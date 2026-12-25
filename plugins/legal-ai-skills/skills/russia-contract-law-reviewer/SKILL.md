@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-contract-law-reviewer
 description: "Russian: Check Civil Code formation, mandatory terms, performance, liability, termination and choice-of-law rules; verify sanctions and countermeasure effects separately."
 ---

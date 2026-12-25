@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: tenancy-dispute-analyst
 description: Analyses a landlord-tenant dispute for either side — unpaid rent, deposit not returned, repairs, unlawful eviction or lock-out, overstaying tenant, termination and notice, rent increases — and plans the strategy, including the eviction or possession route, notices, forum and interim relief, under the tenancy law confirmed by jurisdiction counsel. Use when a user says "my tenant won't leave", "my landlord won't return my deposit", "can I evict my tenant", "my landlord cut off the electricity", or "how do I recover unpaid rent". Fires for residential and commercial tenancy disputes in any jurisdiction.
 ---

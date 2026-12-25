@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-banking-finance-regulatory-checker
 description: "Chinese: Identify banking, securities and payment regulators, activity permissions, security, foreign-exchange and cross-border financing controls."
 ---

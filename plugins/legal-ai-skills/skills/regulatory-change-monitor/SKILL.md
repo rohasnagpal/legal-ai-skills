@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: regulatory-change-monitor
 description: >-
   Monitor specified official regulatory sources, detect and classify changes,

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: deal-structure-analyst
 description: Compares realistic alternative structures for a transaction — asset purchase versus share purchase, merger versus acquisition, direct investment versus a holding-company route, debt versus equity, onshore versus offshore vehicle — and their legal, tax-flagged, liability, and control consequences, before any drafting begins. Use this whenever a user needs to choose between transaction structures rather than document one already chosen — including phrasings like "should this be an asset deal or a share deal", "compare structuring options for this acquisition", "what's the liability difference between these two routes", or "help us choose a structure before we draft anything". Distinct from restructuring-documenter (documents an already-agreed restructuring) and m-and-a-diligence-checker (diligence on a target, not a comparison of deal structures). Spans corporate, startup, and finance work. Fires whenever more than one realistic transaction structure exists and the choice between them has not yet been made.
 ---

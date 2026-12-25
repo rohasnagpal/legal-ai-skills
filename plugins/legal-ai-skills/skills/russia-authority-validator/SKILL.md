@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-authority-validator
 description: "Russian: Retrieve official Russian publication and applicable versions; distinguish codes, subordinate instruments and court explanations from individual decisions."
 ---

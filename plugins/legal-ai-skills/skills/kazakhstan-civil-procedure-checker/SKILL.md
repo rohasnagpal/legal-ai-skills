@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-civil-procedure-checker
 description: "Kazakhstan: Identify national court jurisdiction and procedural code or a properly established AIFC Court route; verify standing, service, fees, representation, evidence, interim relief, deadlines and enforcement."
 ---

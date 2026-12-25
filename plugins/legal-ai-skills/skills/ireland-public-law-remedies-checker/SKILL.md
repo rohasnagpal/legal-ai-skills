@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-public-law-remedies-checker
 description: "Irish: Distinguish Irish judicial review, statutory appeal, constitutional challenge and EU-law remedies; verify leave, standing, time limits and required notices."
 ---

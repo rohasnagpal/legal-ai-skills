@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: defamation-analyst
 description: "Assess civil defamation exposure or claims from identified statements, publication context, evidence, defences and remedies. Use for claimant or defendant civil-liability assessment; verify jurisdiction-specific law before conclusions."
 ---

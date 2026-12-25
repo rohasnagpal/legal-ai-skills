@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-criminal-procedure-checker
 description: "New Zealand: Verify New Zealand criminal procedure, offence category, bail, disclosure, youth forum and evidence; identify urgent custody safeguards."
 ---

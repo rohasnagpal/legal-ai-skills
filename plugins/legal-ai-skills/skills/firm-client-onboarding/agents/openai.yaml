@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client onboarding"
+  short_description: "Prepare and track firm client onboarding"
+  default_prompt: "Use $firm-client-onboarding to prepare client onboarding work and record review status."

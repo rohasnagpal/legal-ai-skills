@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: chronology-builder
 description: >-
   Build source-linked litigation chronologies from pleadings, correspondence,

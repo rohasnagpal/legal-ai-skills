@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-family-law-applicability-checker
 description: "Verify the competent family forum, including Western Australian arrangements, and distinguish parenting, property, divorce, child support and protection proceedings. Use for Australian family law applicability checker matters. A separating unmarried couple in Western Australia has children and property. Identify applicable law and forum."
 ---

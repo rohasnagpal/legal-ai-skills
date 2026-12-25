@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: personal-guarantor-insolvency-analyst
 description: Analyses insolvency proceedings against a personal guarantor to a corporate debtor under India's Insolvency and Bankruptcy Code — who can initiate, the interim moratorium and its effect, the resolution professional's report, the repayment plan, creditor meetings, bankruptcy as the fallback, and the guarantor's defences — for a creditor or for the guarantor. Use when a user says "the bank has filed insolvency against me as guarantor", "can we start proceedings against the promoter's personal guarantee", or "what happens in personal guarantor insolvency". India-specific. Fires for personal guarantor insolvency in India.
 ---

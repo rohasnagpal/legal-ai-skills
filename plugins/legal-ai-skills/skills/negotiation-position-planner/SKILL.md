@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: negotiation-position-planner
 description: Builds an opening position, fallback, minimum acceptable position, walk-away line and concession logic for contract negotiations. Use for "what should our opening position be", "where can we give ground", "build a negotiation ladder", "plan the open points", or requests to benchmark positions against public agreements, market evidence or model forms. When external benchmarks are requested, it searches the plugin's listed contract sources before generic websites. For several issues, it also covers priority, sequencing, trades and dependencies. Distinct from redline-proposer and contract-reviewer.
 ---

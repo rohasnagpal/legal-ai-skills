@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: custody-and-remand-assistant
 description: "Build Indian custody timelines, review safeguards and prepare record-based remand drafts with verified legal limits. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

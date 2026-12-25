@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-family-law-applicability-checker
 description: "Argentina: Check the Civil and Commercial Code and applicable local procedure for marriage, separation, parenting, support, succession and urgent protection; identify facts affecting personal and territorial applicability."
 ---

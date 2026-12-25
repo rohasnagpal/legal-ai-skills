@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-counsel
 description: "Russia jurisdiction counsel. Confirm the Russian Federation nexus, federal subject, competent forum and material dates. Separate Russian domestic law from foreign sanctions, export controls and countermeasures; request other counsel through the Managing Partner. Verify authoritative Russian text and translation status; identify disputed-territory applicability without assuming recognition. Select local practice skills and verify law with the responsible specialist."
 ---

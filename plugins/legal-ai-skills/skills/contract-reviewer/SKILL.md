@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: contract-reviewer
 description: Reviews an entire draft or executed commercial contract, or an expressly scoped set of related provisions, from one identified party's perspective and produces ranked risks, exact clause citations and negotiation recommendations. Covers general commercial contracts and, via specialist references, loans/facilities, leases/leave-and-licence agreements, and IP licences. Use for "review this MSA from the Buyer's side", "what should we push back on across this agreement", "review only the IP and confidentiality provisions", "review this facility agreement for the borrower", "review this commercial lease from the tenant's side", "review this trademark licence", or "conduct an exhaustive audit". Quick review is the default; focused and full-audit modes follow scope. Not for a neutral summary, obligation extraction, or version comparison. Distinct from investment-and-shareholder-agreement-reviewer, data-processing-agreement-reviewer, and government-contract-reviewer.
 ---

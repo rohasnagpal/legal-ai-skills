@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-companies-compliance-checker
 description: "New Zealand: Check Companies Office entity status, constitution, directors’ duties, share transactions and overseas-company or investment requirements."
 ---

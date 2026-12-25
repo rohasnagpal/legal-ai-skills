@@ -1,0 +1,213 @@
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store init
+{
+  "initialized": "/private/tmp/practice-host-acceptance/store/practice.sqlite3"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put enquiry E1 '{"prospect":"Example Client Ltd","contact":"Alex","counterparty":"Sample Vendor Ltd","request":"Supplier agreement review","owner":"Alex Reviewer","status":"pending engagement","conflict_check":"not run: no database","source":"synthetic user facts"}'
+{
+  "saved": "E1",
+  "kind": "enquiry"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put client C1 '{"name":"Example Client Ltd","contact":"Alex","enquiry_id":"E1","owner":"Alex Reviewer","status":"prospect; pending engagement","identity_check":"not completed","source":"synthetic user facts"}'
+{
+  "saved": "C1",
+  "kind": "client"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put matter M1 '{"client_id":"C1","enquiry_id":"E1","counterparty":"Sample Vendor Ltd","owner":"Alex Reviewer","status":"pending engagement","scope":"one supplier agreement, one revision; litigation excluded","source":"synthetic user facts"}'
+{
+  "saved": "M1",
+  "kind": "matter"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put deadline D1 '{"matter_id":"M1","due":"2027-01-15","owner":"Alex Reviewer","source":"synthetic client instruction 1","status":"open","description":"administrative deadline","legal_status":"unverified"}'
+{
+  "saved": "D1",
+  "kind": "deadline"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put invoice I1 '{"matter_id":"M1","client_id":"C1","currency":"GBP","lines":[{"description":"Proposed fixed fee: supplier agreement review","quantity":1,"unit_minor":50000}],"tax_minor":0,"tax_treatment":"pending; zero is a placeholder, not a tax determination","status":"synthetic draft; not issued"}'
+{
+  "saved": "I1",
+  "kind": "invoice"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put payment P1 '{"invoice_id":"I1","currency":"GBP","amount_minor":20000,"reference":"synthetic receipt R1","status":"synthetic exercise only; no actual receipt or payment evidenced"}'
+{
+  "saved": "P1",
+  "kind": "payment"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put library L1 '{"source":"synthetic reference supplied by user","jurisdiction":"England","verification_status":"unverified","url":null}'
+{
+  "saved": "L1",
+  "kind": "library"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put tool T1 '{"name":"email service","configuration_status":"not configured","test_status":"not tested"}'
+{
+  "saved": "T1",
+  "kind": "tool"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store put record R1 '{"description":"synthetic note","original_file":"not supplied","review_status":"unreviewed"}'
+{
+  "saved": "R1",
+  "kind": "record"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store due 2027-01-15
+{
+  "D1": {
+    "matter_id": "M1",
+    "due": "2027-01-15",
+    "owner": "Alex Reviewer",
+    "source": "synthetic client instruction 1",
+    "status": "open",
+    "description": "administrative deadline",
+    "legal_status": "unverified"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store invoice I1
+{
+  "id": "I1",
+  "currency": "GBP",
+  "total_minor": 50000,
+  "paid_minor": 20000,
+  "balance_minor": 30000,
+  "payment_status": "partially_paid"
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list enquiry
+{
+  "E1": {
+    "prospect": "Example Client Ltd",
+    "contact": "Alex",
+    "counterparty": "Sample Vendor Ltd",
+    "request": "Supplier agreement review",
+    "owner": "Alex Reviewer",
+    "status": "pending engagement",
+    "conflict_check": "not run: no database",
+    "source": "synthetic user facts"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list client
+{
+  "C1": {
+    "name": "Example Client Ltd",
+    "contact": "Alex",
+    "enquiry_id": "E1",
+    "owner": "Alex Reviewer",
+    "status": "prospect; pending engagement",
+    "identity_check": "not completed",
+    "source": "synthetic user facts"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list matter
+{
+  "M1": {
+    "client_id": "C1",
+    "enquiry_id": "E1",
+    "counterparty": "Sample Vendor Ltd",
+    "owner": "Alex Reviewer",
+    "status": "pending engagement",
+    "scope": "one supplier agreement, one revision; litigation excluded",
+    "source": "synthetic user facts"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list deadline
+{
+  "D1": {
+    "matter_id": "M1",
+    "due": "2027-01-15",
+    "owner": "Alex Reviewer",
+    "source": "synthetic client instruction 1",
+    "status": "open",
+    "description": "administrative deadline",
+    "legal_status": "unverified"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list invoice
+{
+  "I1": {
+    "matter_id": "M1",
+    "client_id": "C1",
+    "currency": "GBP",
+    "lines": [
+      {
+        "description": "Proposed fixed fee: supplier agreement review",
+        "quantity": 1,
+        "unit_minor": 50000
+      }
+    ],
+    "tax_minor": 0,
+    "tax_treatment": "pending; zero is a placeholder, not a tax determination",
+    "status": "synthetic draft; not issued"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list payment
+{
+  "P1": {
+    "invoice_id": "I1",
+    "currency": "GBP",
+    "amount_minor": 20000,
+    "reference": "synthetic receipt R1",
+    "status": "synthetic exercise only; no actual receipt or payment evidenced"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list library
+{
+  "L1": {
+    "source": "synthetic reference supplied by user",
+    "jurisdiction": "England",
+    "verification_status": "unverified",
+    "url": null
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list tool
+{
+  "T1": {
+    "name": "email service",
+    "configuration_status": "not configured",
+    "test_status": "not tested"
+  }
+}
+[exit 0]
+
+$ python3 plugins/legal-ai-skills/tools/practice-store.py --root /tmp/practice-host-acceptance/store list record
+{
+  "R1": {
+    "description": "synthetic note",
+    "original_file": "not supplied",
+    "review_status": "unreviewed"
+  }
+}
+[exit 0]

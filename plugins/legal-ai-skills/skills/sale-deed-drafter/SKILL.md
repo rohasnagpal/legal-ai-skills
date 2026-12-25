@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: sale-deed-drafter
 description: Drafts a sale deed or conveyance — the instrument that actually transfers ownership of real property, distinct from an agreement to sell — with a precise property description, accurate consideration and receipt recitals, title covenants only as actually instructed, and existing encumbrances addressed explicitly rather than glossed over. Use this whenever a user needs a conveyance drafted — including phrasings like "draft a sale deed for this property transfer", "prepare the conveyance following our agreement to sell", "draft a deed that releases the existing mortgage on transfer", or "convert this agreement to sell into a sale deed". Fires for any sale deed or conveyance instrument transferring real property, in any jurisdiction — though conveyancing formalities are intensely jurisdiction-specific and are treated as verification points throughout, not assumptions.
 ---

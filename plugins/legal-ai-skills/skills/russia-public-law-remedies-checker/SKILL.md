@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-public-law-remedies-checker
 description: "Russian: Distinguish administrative challenge, statutory appeal and constitutional review; verify standing, forum and deadlines."
 ---

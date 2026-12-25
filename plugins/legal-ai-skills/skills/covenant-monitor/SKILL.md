@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: covenant-monitor
 description: Builds a covenant compliance tracker for a loan or bond — financial covenants with their definitions and test dates, information and reporting covenants, positive and negative undertakings, and notification duties — tests compliance from supplied financial data, and flags headroom, breaches and approaching deadlines. Use when a user asks "are we in compliance with our loan covenants", "build a covenant calendar", "calculate our leverage ratio under the facility definitions", or "what reports do we owe the bank this quarter". Fires for any financing in any jurisdiction.
 ---

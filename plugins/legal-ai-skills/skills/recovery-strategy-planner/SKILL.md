@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: recovery-strategy-planner
 description: Compares and sequences lawful recovery routes for a defaulted financial exposure, collateral and obligor group. Use for demand, negotiation, litigation, security enforcement, guarantees, insolvency, asset preservation or settlement strategy.
 ---

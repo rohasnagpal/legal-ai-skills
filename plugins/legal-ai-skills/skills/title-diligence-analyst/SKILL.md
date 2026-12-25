@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: title-diligence-analyst
 description: Traces a property's chain of title from supplied documents, flags every break, gap, or unsupported transfer, checks succession transfers with extra scrutiny, and states comprehensively what remains unverified — documents not supplied, searches not conducted, defects that cannot be resolved from what was given. Use this whenever a user needs a title investigation worked through — including phrasings like "trace the chain of title on these documents", "are there any gaps in this title chain", "check this inheritance transfer for title risk", or "what haven't we verified yet in this property's title". India-specific. Works across the whole document set supplied — pair with encumbrance-analyst for a dedicated encumbrance-certificate review, which is a necessary complementary step this skill does not replace.
 ---

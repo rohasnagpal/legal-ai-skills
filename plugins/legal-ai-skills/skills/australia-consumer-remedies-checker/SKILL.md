@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-consumer-remedies-checker
 description: "Assess guarantees, misleading conduct, unfair terms and available remedies on the actual evidence and statutory definitions. Use for Australian consumer remedies checker matters. A Queensland buyer alleges defective goods and misleading claims. Check consumer remedies and forum."
 ---

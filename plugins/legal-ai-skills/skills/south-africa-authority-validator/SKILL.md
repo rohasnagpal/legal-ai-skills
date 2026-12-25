@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-authority-validator
 description: "South African: Verify Constitution, Acts, gazette commencement and court hierarchy; assess customary law and constitutional validity issues on evidence, including later treatment."
 ---

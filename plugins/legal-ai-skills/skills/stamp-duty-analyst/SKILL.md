@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: stamp-duty-analyst
 description: Calculates stamp duty and registration cost for a property transaction using only the rates the user actually supplies, showing the arithmetic and the valuation base used, and flagging every current rate, circle-rate value, or exemption eligibility as needing verification rather than asserted from memory. Use this whenever a user needs stamp duty or registration cost worked out — including phrasings like "calculate stamp duty on this sale deed", "what's the registration fee on this property transfer", "does this qualify for a stamp duty concession", or "work out the total stamp duty and registration cost using these rates". India-specific — stamp duty is a state subject with rates that vary by state and change over time. A quantification tool, not a legal validity assessment; pair with legal-ai-skills:sale-deed-drafter for the instrument itself.
 ---

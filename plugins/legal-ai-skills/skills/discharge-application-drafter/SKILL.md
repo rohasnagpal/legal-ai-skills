@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: discharge-application-drafter
 description: Drafts an application for discharge of an accused at the stage of framing of charge in an Indian criminal case, after testing whether the chargesheet or complaint material, taken at face value, discloses sufficient grounds to proceed — covering the applicable code by date, the court and stage, the ingredients analysis, and the grounds and prayer. Use when a user says "draft a discharge application", "the chargesheet does not make out the offence", or "can the accused be discharged before trial". India-specific. Fires for Indian criminal cases at the charge stage.
 ---

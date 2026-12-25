@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: fraud-pattern-analyst
 description: >-
   Identify, test, and prioritise fraud hypotheses and control failures in

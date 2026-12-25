@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-federal-civil-procedure-checker
 description: Checks procedural requirements for a specified US federal civil case, including jurisdiction, removal, service, pleadings, motions, discovery and deadlines. Use only with the court, procedural posture and trigger dates identified; it does not cover State-court procedure.
 ---

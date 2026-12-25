@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-transaction-approvals-checker
 description: "Screen Singapore transaction steps for competition, corporate, sector, investment-screening and contractual approvals or notifications. Use to establish actual applicability and completion dependencies."
 ---

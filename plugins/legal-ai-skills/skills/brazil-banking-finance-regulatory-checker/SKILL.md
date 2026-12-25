@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-banking-finance-regulatory-checker
 description: "Brazilian: Identify Banco Central and CVM permissions, lending rules, security, payment/foreign-exchange requirements and consumer overlays."
 ---

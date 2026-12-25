@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: breach-response-planner
 description: >-
   Coordinate legal and operational response to suspected personal-data breaches,

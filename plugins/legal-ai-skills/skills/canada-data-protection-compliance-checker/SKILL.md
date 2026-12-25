@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-data-protection-compliance-checker
 description: "Canadian: Determine federal private-sector, provincial substantially similar, health and public-sector privacy regimes separately, including Quebec language and transfer questions."
 ---

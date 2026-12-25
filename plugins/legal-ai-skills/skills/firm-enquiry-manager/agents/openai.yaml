@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enquiries"
+  short_description: "Prepare and track firm enquiries"
+  default_prompt: "Use $firm-enquiry-manager to prepare enquiries work and record review status."

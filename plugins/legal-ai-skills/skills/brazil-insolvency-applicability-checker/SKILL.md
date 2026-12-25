@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-insolvency-applicability-checker
 description: "Brazilian: Check judicial or extrajudicial reorganisation, bankruptcy eligibility, exclusions, priorities and cross-border procedure."
 ---

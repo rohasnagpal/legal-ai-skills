@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-counsel
 description: "Canada jurisdiction counsel. Confirm the province or territory and federal nexus; distinguish Quebec civil law from common-law private law elsewhere, English/French authoritative texts and Indigenous legal interests. Never infer provincial law from a federal source. Select local practice skills and verify law with the responsible specialist."
 ---

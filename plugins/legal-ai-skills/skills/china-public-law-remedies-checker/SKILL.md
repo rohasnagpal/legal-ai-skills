@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-public-law-remedies-checker
 description: "Chinese: Distinguish administrative reconsideration, administrative litigation and other supervision routes; verify prerequisites and review limits."
 ---

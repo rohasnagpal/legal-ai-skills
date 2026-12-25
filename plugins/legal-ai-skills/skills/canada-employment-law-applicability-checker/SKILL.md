@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-employment-law-applicability-checker
 description: "Canadian: Determine federally regulated employment versus provincial/territorial coverage; separate statutory minima, collective agreements, common-law or Quebec remedies."
 ---

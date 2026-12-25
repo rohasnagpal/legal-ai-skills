@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-data-protection-compliance-checker
 description: "New Zealand: Verify Privacy Act scope, agency duties, information privacy principles, overseas disclosures and notifiable breach conditions."
 ---

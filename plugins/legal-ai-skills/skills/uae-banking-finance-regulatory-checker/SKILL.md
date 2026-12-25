@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-banking-finance-regulatory-checker
 description: "UAE: Separate Central Bank, federal securities, DIFC DFSA and ADGM FSRA licensing; verify mainland/free-zone lending, security registration and enforcement."
 ---

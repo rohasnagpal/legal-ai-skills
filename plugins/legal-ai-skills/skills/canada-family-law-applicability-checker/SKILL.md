@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-family-law-applicability-checker
 description: "Canadian: Separate divorce jurisdiction from provincial parenting, support, property, protection and succession rules; identify marriage status and Quebec-specific issues."
 ---

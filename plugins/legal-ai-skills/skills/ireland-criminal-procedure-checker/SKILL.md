@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-criminal-procedure-checker
 description: "Irish: Identify Garda investigation and competent criminal court; verify detention authority, legal assistance, bail, disclosure and evidentiary challenges."
 ---

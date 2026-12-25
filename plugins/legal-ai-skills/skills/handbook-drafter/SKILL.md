@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: handbook-drafter
 description: Drafts coherent employee handbooks and workplace policies with clear ownership, procedures and legal review flags. Use to create, consolidate or update rules on conduct, leave, safety, equality, technology, grievances, discipline and workplace operations.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: client-intake
 description: Turns a messy client narrative — a call transcript, a rambling email, a set of meeting notes — into a structured matter summary, with every statement tagged as confirmed fact, secondhand account, inference, or assumption. Use this whenever a user has raw, unstructured client input and wants it organised before any legal analysis starts — including phrasings like "turn this call transcript into a matter summary", "structure what the client told us", "build a chronology from these notes", "what's actually established here versus what the client is assuming", or "prepare an intake note for the file". This is a structuring skill, not an analytical one — it does not spot issues, name causes of action, or assess risk; hand off to issue-spotter or legal-risk-assessor once the facts are organised. Fires on any first client contact or new-matter narrative, in any practice area.
 ---

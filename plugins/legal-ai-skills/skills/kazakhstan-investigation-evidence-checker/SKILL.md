@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-investigation-evidence-checker
 description: "Kazakhstan: Identify lawful access and evidence collection, privilege, employment, privacy, criminal and cross-border constraints; preserve source integrity without assuming national/AIFC authority to access private records."
 ---

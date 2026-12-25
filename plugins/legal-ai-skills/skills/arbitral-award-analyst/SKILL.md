@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: arbitral-award-analyst
 description: Reads an arbitral award and produces a neutral map of jurisdiction, issues, findings, reasoning, operative relief, interest, costs, compliance dates, corrections, and enforcement dependencies. Use when a user asks what an award decided, why a party won or lost, what must now be paid or done, whether the dispositive section matches the reasoning, or what practical enforcement issues appear. Distinct from award-challenge-analyst, which assesses set-aside or enforcement-resistance grounds rather than explaining the award itself.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-property-law-reviewer
 description: "Singapore title, conveyancing, tenancies, development, strata and property disputes. Use when asked: \"A foreign individual wants to buy Singapore residential property. Review eligibility and due diligence, without assuming approval.\" Local applicability and primary-source verification precede the specialist work."
 ---

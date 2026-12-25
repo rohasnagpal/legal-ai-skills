@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-data-protection-compliance-checker
 description: "Argentina: Check personal-data roles, territorial scope, current legislation and AAIP instruments, lawful processing, security, rights, transfers, notifications and any applicable local rules."
 ---

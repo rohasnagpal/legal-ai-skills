@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-ip-protection-checker
 description: "Brazilian: Check INPI registration, copyright, ownership, territorial effect, licensing and judicial/administrative enforcement."
 ---

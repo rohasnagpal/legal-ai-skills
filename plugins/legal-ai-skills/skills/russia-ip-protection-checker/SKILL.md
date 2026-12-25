@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-ip-protection-checker
 description: "Russian: Check territorial rights, Rospatent procedures, ownership, licensing and enforcement; verify any current special measures."
 ---

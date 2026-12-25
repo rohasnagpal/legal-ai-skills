@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-banking-finance-regulatory-checker
 description: "Irish: Identify Central Bank and EU authorisation, regulated credit/consumer protections, security registration and enforcement; distinguish passporting from domestic permissions."
 ---

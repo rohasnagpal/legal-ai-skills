@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-authority-validator
 description: "Chinese: Retrieve NPC legislation, State Council instruments, local rules and Supreme People’s Court interpretations; distinguish guiding cases from ordinary judgments."
 ---

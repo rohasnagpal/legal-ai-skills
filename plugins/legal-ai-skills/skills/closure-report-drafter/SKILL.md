@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: closure-report-drafter
 description: >-
   Close legal matters with a source-backed report, final client communication,

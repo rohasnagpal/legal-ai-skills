@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-public-law-remedies-checker
 description: "Singapore administrative decisions, constitutional issues, statutory appeals and public procurement. Use when asked: \"A Singapore agency refused a licence. Assess statutory appeal and judicial-review options.\" Local applicability and primary-source verification precede the specialist work."
 ---

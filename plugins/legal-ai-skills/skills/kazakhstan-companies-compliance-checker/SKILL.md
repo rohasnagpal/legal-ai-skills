@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-companies-compliance-checker
 description: "Kazakhstan: Identify proposed entity, founders, location and national versus AIFC route; verify formation, governance, capital, ownership records, foreign participation and sector restrictions without mixing registry requirements."
 ---

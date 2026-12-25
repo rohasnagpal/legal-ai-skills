@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-employment-law-applicability-checker
 description: "Argentina: Check employment classification, applicable national or local/public-sector regime, collective instruments, hiring, dismissal, safety and social-security duties; verify reforms and commencement rather than relying on an old summary."
 ---

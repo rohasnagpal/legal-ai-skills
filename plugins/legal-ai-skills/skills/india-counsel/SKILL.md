@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: india-counsel
 description: Applies the firm's India jurisdiction layer to an Indian legal matter. Use whenever Indian law, an Indian court or tribunal, an Indian regulator, or an India-specific legal skill is material. Confirms that Indian law applies; identifies Central, State and local rules and the competent forum; applies authoritative-source and effective-date verification; checks limitation, filing and procedure; and routes the appropriate India-specific skills. Do not use for a foreign or jurisdiction-unclear matter.
 ---

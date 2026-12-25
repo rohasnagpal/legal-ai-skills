@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: loan-default-analyst
 description: Analyses whether a borrower is in default under a loan or facility and what follows — the event of default clause, payment and non-payment defaults, covenant breaches, cross-default, material adverse change, grace and cure periods, notices required, acceleration, default interest, waivers and reservation of rights, and the lender's and borrower's options. Use when a user asks "is the borrower in default", "can the bank accelerate the loan", "we missed a covenant, what happens", "draft a reservation of rights letter", or "has the cross-default been triggered". Fires for any financing in any jurisdiction.
 ---

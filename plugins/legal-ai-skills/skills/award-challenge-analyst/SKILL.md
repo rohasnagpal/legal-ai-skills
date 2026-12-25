@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: award-challenge-analyst
 description: Assesses routes and grounds to set aside, annul, appeal, stay, or resist recognition or enforcement of an arbitral award, mapping each ground to the governing law, procedural record, evidence, waiver, prejudice, remedy, and deadline. Use when a user asks whether an award can be challenged, how to oppose enforcement, whether tribunal excess or due-process defects matter, or what must be filed urgently after receiving an award. Distinct from arbitral-award-analyst, which neutrally explains what the award decided.
 ---

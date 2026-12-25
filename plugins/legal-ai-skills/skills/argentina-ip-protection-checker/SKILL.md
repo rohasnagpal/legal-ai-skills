@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-ip-protection-checker
 description: "Argentina: Identify each IP right, territory, ownership, registration route and competent authority; verify industrial-property and copyright sources separately, licensing and enforcement."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: disclosure-request-drafter
 description: >-
   Drafts targeted requests for disclosure, discovery, inspection, production,

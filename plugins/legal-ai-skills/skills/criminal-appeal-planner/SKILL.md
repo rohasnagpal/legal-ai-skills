@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: criminal-appeal-planner
 description: Plans a criminal appeal or revision for the defence after conviction or an adverse order — the right of appeal and forum, time limits and condonation, suspension of sentence and bail pending appeal, grounds from the judgment and record, fresh evidence, and the relief sought. Use when a user says "my client has been convicted, can we appeal", "how long do we have to appeal", "can the sentence be suspended", or "what are the grounds of appeal against this judgment". Fires in any jurisdiction once the governing criminal procedure is identified.
 ---

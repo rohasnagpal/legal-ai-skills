@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: sanctions-screening-documenter
 description: >-
   Document sanctions screening of customers, counterparties, beneficial owners,

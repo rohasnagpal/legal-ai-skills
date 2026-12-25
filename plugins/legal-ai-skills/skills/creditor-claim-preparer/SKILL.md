@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: creditor-claim-preparer
 description: Prepares a creditor's proof of claim in an insolvency, liquidation or restructuring — class of creditor, principal, interest and charges computed to the cut-off date, security and its value, guarantees, set-off, supporting documents, and the prescribed form and deadline — and checks it against the verification standard. Use when a user says "file our claim in the insolvency", "prepare our proof of debt", "how much can we claim against the company in liquidation", or "what documents does the resolution professional need". Fires in any jurisdiction once the insolvency regime is identified.
 ---

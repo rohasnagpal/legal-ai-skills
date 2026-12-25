@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: whistleblower-report-analyst
 description: >-
   Triage a whistleblower report, preserve confidentiality, assess urgency and

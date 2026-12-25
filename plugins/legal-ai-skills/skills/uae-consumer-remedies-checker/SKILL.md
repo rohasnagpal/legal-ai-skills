@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-consumer-remedies-checker
 description: "UAE: Check federal consumer scope, competent emirate authority, online transactions, warranties, language and complaint procedure; verify any special-zone exclusions."
 ---

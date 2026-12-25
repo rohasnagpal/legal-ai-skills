@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legislative-history-analyst
 description: Traces how a statutory provision reached its current form — prior versions, amendments, and the reasons for each change — using only sourced material, and keeps an amending act's own stated purpose, a court's later characterisation of that purpose, and this analysis's own inference clearly distinguished as different categories of evidence. Use this whenever a user needs a provision's legislative history traced — including phrasings like "trace how this section reached its current form", "what did this amendment actually change and why", "does the legislative history support reading this provision narrowly", or "was this always the rule or was it added later". Fires for any statutory provision whose history needs tracing, in any jurisdiction — but says plainly when it cannot trace history without sources, rather than reconstructing one from memory.
 ---

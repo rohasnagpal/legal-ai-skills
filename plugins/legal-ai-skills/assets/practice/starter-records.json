@@ -1,0 +1,19 @@
+{
+  "enquiry": {"contact": "", "source": "", "parties": [], "jurisdiction": "", "urgency": "unverified", "status": "new", "owner": "", "next_action": ""},
+  "client": {"name": "", "authorised_contact": "", "conflict_status": "not_checked", "engagement_status": "not_signed"},
+  "matter": {"client_id": "", "represented_party": "", "owner": "", "scope": "", "jurisdiction": "", "status": "draft", "matter_file": "", "next_action": ""},
+  "onboarding": {"client_id": "", "identity_check": "pending", "conflicts": "pending", "engagement": "pending", "reviewer": ""},
+  "deadline": {"matter_id": "", "due": "REPLACE_WITH_ISO_DATE", "timezone": "", "owner": "", "source": "", "rule": "", "verification": "unverified", "status": "open"},
+  "invoice": {"client_id": "", "matter_id": "", "currency": "INR", "status": "draft", "lines": [{"description": "REPLACE", "quantity": 1, "unit_minor": 0}], "tax_minor": 0},
+  "payment": {"invoice_id": "", "currency": "INR", "amount_minor": 0, "reference": ""},
+  "library": {"title": "", "source": "", "jurisdiction": "", "version": "", "verification": "unverified", "location": ""},
+  "tool": {"name": "", "purpose": "", "availability": "not_checked", "last_check": "", "evidence": ""},
+  "record": {"matter_id": "", "location": "", "source": "", "version": "", "custodian": "", "review_status": "unreviewed", "hold": "unknown"},
+  "review": {"matter_id": "", "status": "draft", "findings": [], "reviewer": "", "evidence": []},
+  "proposal": {"scope": "", "deliverables": [], "exclusions": [], "currency": "", "fee_basis": "", "assumptions": [], "status": "draft"},
+  "campaign": {"objective": "", "audience": "", "channels": [], "budget": "unconfirmed", "metrics": [], "status": "draft"},
+  "content": {"channel": "", "audience": "", "draft": "", "sources": [], "reviewer": "", "status": "draft"},
+  "update": {"matter_id": "", "completed": [], "next_steps": [], "client_actions": [], "source_records": [], "status": "draft"},
+  "time": {"matter_id": "", "description": "", "minutes": 0, "rate_minor": 0, "currency": "", "approval": "pending"},
+  "expense": {"matter_id": "", "description": "", "amount_minor": 0, "currency": "", "receipt": "", "approval": "pending"}
+}

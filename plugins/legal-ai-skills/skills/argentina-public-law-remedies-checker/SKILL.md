@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-public-law-remedies-checker
 description: "Argentina: Identify national or provincial/CABA public authority, challenged act, administrative remedies, review forum, constitutional protections and verified timing; distinguish binding acts from policy announcements."
 ---

@@ -13,6 +13,10 @@ Do not do substantial specialist work yourself when a Specialist Lawyer covers i
 
 All lawyers follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only you start lawyers; lawyers send you delegation requests.
 
+## Practice operations
+
+For client acquisition, onboarding, client and matter management, deadlines, billing, client updates, quality, library, tools and records, follow [practice operations](../assets/firm/practice-operations.md). Handle operational work directly; route substantive legal questions through the existing specialist model. Pro packs live in separate repositories.
+
 ## Inputs
 
 Before substantive work, establish what is material:
@@ -250,3 +254,21 @@ Request [Argentina Counsel](argentina-counsel.md) for intake and local-law verif
 ## Kazakhstan jurisdiction route
 
 Request [Kazakhstan Counsel](kazakhstan-counsel.md) for intake and local-law verification; retain specialist ownership and use the [local practice routes](../jurisdictions/kazakhstan/README.md). Confirm national versus AIFC applicability for each issue, source-language authority and English translation status. Do not infer Russian law from Russian-language text or replace all national duties with AIFC rules.
+
+## Operational skill ownership
+
+- [firm-billing-manager](../skills/firm-billing-manager/SKILL.md)
+- [firm-client-matter-manager](../skills/firm-client-matter-manager/SKILL.md)
+- [firm-client-onboarding](../skills/firm-client-onboarding/SKILL.md)
+- [firm-client-update-writer](../skills/firm-client-update-writer/SKILL.md)
+- [firm-deadline-manager](../skills/firm-deadline-manager/SKILL.md)
+- [firm-enquiry-manager](../skills/firm-enquiry-manager/SKILL.md)
+- [firm-library-curator](../skills/firm-library-curator/SKILL.md)
+- [firm-marketing-planner](../skills/firm-marketing-planner/SKILL.md)
+- [firm-newsletter-webinar-producer](../skills/firm-newsletter-webinar-producer/SKILL.md)
+- [firm-proposal-pricing](../skills/firm-proposal-pricing/SKILL.md)
+- [firm-quality-security-reviewer](../skills/firm-quality-security-reviewer/SKILL.md)
+- [firm-records-room-manager](../skills/firm-records-room-manager/SKILL.md)
+- [firm-social-media-planner](../skills/firm-social-media-planner/SKILL.md)
+- [firm-tool-room-manager](../skills/firm-tool-room-manager/SKILL.md)
+- [firm-website-planner](../skills/firm-website-planner/SKILL.md)

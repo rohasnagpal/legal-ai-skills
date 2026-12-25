@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-consumer-remedies-checker
 description: "New Zealand: Assess Consumer Guarantees/Fair Trading scope, contracting-out conditions, product safety and Commerce Commission or Disputes Tribunal pathways."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: settlement-evaluator
 description: Tests a specific settlement offer against the realistic alternative of continuing to litigate — an expected-value comparison with the arithmetic shown, layered with what pure expected value misses — certainty, the client's actual risk tolerance, and hidden costs in the offer's own conditions. Use this whenever a user has a concrete offer to evaluate — including phrasings like "is this settlement offer better than continuing to litigate", "run the numbers on this offer against our litigation risk", "should we take this deal or fight on", or "what's this offer actually worth once you account for the conditions attached". Distinct from legal-risk-assessor, which compares general decision options — this is narrower and offer-specific — given this offer, on the table now, how does it compare. Fires whenever a concrete settlement offer needs to be weighed against continuing a dispute.
 ---

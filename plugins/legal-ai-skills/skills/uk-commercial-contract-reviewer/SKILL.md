@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-commercial-contract-reviewer
 description: "Review a UK commercial agreement with the correct England-and-Wales, Scottish, Northern Irish or applicable UK-wide legal layer. Use for party-specific risks, redlines and transaction consents."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-civil-procedure-checker
 description: "Argentina: Identify federal, national or provincial/CABA jurisdiction and applicable procedural code, mediation prerequisites, service, representation, interim relief, deadlines and enforcement; never infer provincial procedure from a federal code."
 ---

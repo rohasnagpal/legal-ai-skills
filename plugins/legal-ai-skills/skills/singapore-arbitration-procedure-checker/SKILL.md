@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-arbitration-procedure-checker
 description: "Singapore-seated arbitration, mediation, court support and award enforcement. Use when asked: \"The clause names SIAC but no seat. Assess the Singapore arbitration issues.\" Local applicability and primary-source verification precede the specialist work."
 ---

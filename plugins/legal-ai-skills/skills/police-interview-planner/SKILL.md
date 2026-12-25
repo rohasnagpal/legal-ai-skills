@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: police-interview-planner
 description: "Prepare neutral Indian police interview plans for complainants, witnesses and suspects with role-specific legal safeguards. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

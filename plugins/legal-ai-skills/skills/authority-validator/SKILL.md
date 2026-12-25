@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: authority-validator
 description: Tests whether each authority cited in a document actually supports the proposition it is cited for, remains good law, and is binding or merely persuasive in the forum the document is directed at — a substantive validity check, beyond confirming a citation exists and is quoted accurately. Use for "does this case actually support what we're citing it for", "is this authority still good law", "check whether these citations are binding on this court or just persuasive", or "stress-test the authorities in this opinion before we rely on them". Distinct from citation-integrity-checker (existence/accuracy only) and precedent-mapper (maps a body of authorities' relationships, not a specific document's citations for a specific use). Fires on any document whose citations need substantive validation before reliance.
 ---

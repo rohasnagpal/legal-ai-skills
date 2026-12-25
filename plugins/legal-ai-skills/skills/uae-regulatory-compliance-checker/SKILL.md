@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-regulatory-compliance-checker
 description: "UAE: Identify emirate/free-zone licensing body, federal AML/sanctions duties and sector supervision; distinguish commercial licence from permission for a regulated activity."
 ---

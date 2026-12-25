@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: sarfaesi-advisor
 description: Assesses and plans Indian secured-creditor enforcement under the SARFAESI Act and Security Interest Enforcement Rules. Use for applicability, section 13 demand, possession, section 14 assistance, valuation, auction, sale, borrower challenge or enforcement-defect review.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-counsel
 description: Applies the firm's United Kingdom jurisdiction layer to a UK legal matter. Use whenever the law, courts, tribunals or regulators of England and Wales, Scotland or Northern Ireland, or UK-wide law, are material. Confirms UK scope; identifies the correct legal jurisdiction, territorial extent, forum and hierarchy; verifies effective dates, procedure and deadlines; and routes suitable neutral or future UK-specific skills. Do not use for a foreign or jurisdiction-unclear matter.
 ---

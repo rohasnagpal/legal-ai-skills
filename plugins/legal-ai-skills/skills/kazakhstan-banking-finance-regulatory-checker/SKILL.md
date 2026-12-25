@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-banking-finance-regulatory-checker
 description: "Kazakhstan: Identify the actual regulator, activity, licence and national versus AFSA perimeter; verify banking, securities, payments, currency and security rules without treating AIFC registration as financial authorisation."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: sentencing-analyst
 description: Analyses lawful sentencing ranges, aggravating and mitigating factors, evidence and realistic scenarios. Use after conviction or plea, during negotiations, or when preparing sentencing submissions and post-sentence advice.
 ---

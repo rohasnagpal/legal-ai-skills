@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-arbitration-procedure-checker
 description: "New Zealand: Verify Arbitration Act applicability, seat, arbitration agreement, schedules, court support and award challenge/enforcement rules."
 ---

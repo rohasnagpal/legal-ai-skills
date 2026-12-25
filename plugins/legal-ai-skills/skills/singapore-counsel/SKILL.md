@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-counsel
 description: Applies the firm's Singapore jurisdiction layer across all practice areas, including corporate, contracts, civil disputes, arbitration, criminal, family, property, tax, insolvency, banking, employment, IP, compliance, privacy, consumer, public law, investigations and legal research. Use whenever Singapore law, courts, tribunals or regulators are material. Distinguishes governing law, forum, seat and enforcement, verifies local authorities and routes specialist skills. Not for foreign or jurisdiction-unclear matters.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: facility-agreement-drafter
 description: Drafts a loan or credit facility agreement — term loan, revolving, working capital or bridge facility, bilateral or club — from an agreed term sheet for the lender or borrower, covering commitment, purpose, conditions precedent, drawdown, interest and fees, repayment and prepayment, representations, undertakings, financial covenants, events of default, security and guarantee links, and boilerplate, with every open commercial point flagged rather than invented. Use when a user says "draft a facility agreement from this term sheet", "prepare a term loan agreement", or "turn these loan terms into a credit agreement". Facility review uses contract-reviewer. Fires in any jurisdiction.
 ---

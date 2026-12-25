@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-employment-law-applicability-checker
 description: "Verify employee or contractor status, applicable award or enterprise agreement, minimum standards and contractual entitlements. Use for Australian employment law applicability checker matters. A WA sole trader dismissed a worker who disputes unpaid wages. Determine national or state coverage and forum."
 ---

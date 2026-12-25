@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-authority-validator
 description: "Canadian: Verify English/French federal texts, Quebec civil-law concepts, provincial legislation and court hierarchy; record consolidation cutoff and incomplete later-treatment access."
 ---

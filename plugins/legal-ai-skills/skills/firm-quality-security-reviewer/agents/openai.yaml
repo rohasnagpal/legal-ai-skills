@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality and security"
+  short_description: "Prepare and track firm quality and security"
+  default_prompt: "Use $firm-quality-security-reviewer to prepare quality and security work and record review status."

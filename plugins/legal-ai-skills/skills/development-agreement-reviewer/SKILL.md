@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: development-agreement-reviewer
 description: Reviews a development agreement or joint development agreement for land, from the landowner's or the developer's side — the area or revenue-sharing mechanics, construction timeline and delay consequences, the power of attorney granted to the developer, and the security protecting the landowner's interest during construction. Use this whenever a user needs a land development or JDA arrangement reviewed — including phrasings like "review this joint development agreement from the landowner's side", "check the area-sharing terms in this development agreement", "what security do we have if the developer defaults", or "review the power of attorney clause in this JDA". Fires for any development agreement, joint development agreement, or similar land development arrangement, from either side.
 ---

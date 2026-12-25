@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-companies-compliance-checker
 description: "Brazilian: Check entity form, Civil Code or corporations framework, commercial registration, governance, capital and foreign-investment requirements."
 ---

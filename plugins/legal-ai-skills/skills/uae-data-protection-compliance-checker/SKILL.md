@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-data-protection-compliance-checker
 description: "UAE: Distinguish federal data protection, DIFC, ADGM and sector-specific regimes; verify territorial scope, exclusions and transfer conditions."
 ---

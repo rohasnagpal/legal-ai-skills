@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: police-complaint-intake
 description: "Structure an Indian police complaint, identify missing facts and territorial questions without treating allegations as proved. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

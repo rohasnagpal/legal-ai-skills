@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-contract-law-reviewer
 description: "UAE: Identify applicable civil/commercial code, mandatory rules, Arabic text and DIFC/ADGM contract regime where applicable; verify execution and authority."
 ---

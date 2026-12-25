@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: caucus-strategy-planner
 description: Plans what a party should disclose, hold back, or route through the mediator during a private mediation caucus — sorting information into what to tell the mediator only versus what to authorise for the other side, protecting the bottom line by default, and never assuming the mediation's confidentiality rules without confirming them. Use this whenever a user is preparing for a caucus session — including phrasings like "what should we tell the mediator in caucus", "help us plan what to disclose in this private session", "should we reveal our bottom line yet", or "what should we hold back for the next round". Fires for any mediation caucus or private-session preparation, at any stage of the process.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uk-employment-law-applicability-checker
 description: Determines which UK employment rules may apply to a worker, employer and workplace, distinguishing England and Wales, Scotland and Northern Ireland where law or procedure differs. Use before employment drafting or advice; do not assume worker status or territorial reach.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: privacy-policy-drafter
 description: >-
   Draft and audit external privacy policies, collection notices, employee

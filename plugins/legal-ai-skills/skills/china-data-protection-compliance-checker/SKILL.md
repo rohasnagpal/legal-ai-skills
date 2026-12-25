@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-data-protection-compliance-checker
 description: "Chinese: Check personal-information, cybersecurity and data-security regimes, localisation and applicable cross-border transfer mechanisms."
 ---

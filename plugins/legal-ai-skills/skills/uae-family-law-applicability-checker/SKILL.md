@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-family-law-applicability-checker
 description: "UAE: Establish religion only where legally relevant, nationality, domicile and applicable personal-status or civil family regime; distinguish Abu Dhabi and federal routes."
 ---

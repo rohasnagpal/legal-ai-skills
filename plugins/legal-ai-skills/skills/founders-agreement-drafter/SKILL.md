@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: founders-agreement-drafter
 description: Drafts a founders' agreement — equity split and roles, reverse vesting of founder equity, IP assignment, decision-making and deadlock provisions, and leaver mechanics — treating an undecided vesting schedule as the single most important open question rather than filling it in with a default. Use this whenever founders need their own arrangement documented — including phrasings like "draft a founders' agreement for our startup", "set up vesting on our founder shares", "draft the IP assignment and deadlock provisions between co-founders", or "what happens to a co-founder's equity if they leave". Fires for any agreement among startup founders governing their relationship to each other and to the company, in any jurisdiction.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: trial-readiness-checker
 description: Checks whether the defence is ready for a criminal trial or hearing — disclosure received, prosecution witnesses and order, defence witnesses and summons, documents and exhibits, admissions, expert evidence, legal points, applications pending, client preparation and logistics — and produces a readiness checklist with gaps and owners. Use when a user asks "are we ready for trial", "prepare a trial checklist", "what do we still need before the evidence stage", or "what's outstanding for next week's hearing". Fires for criminal trials in any jurisdiction.
 ---

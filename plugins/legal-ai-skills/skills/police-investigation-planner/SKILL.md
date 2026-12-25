@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: police-investigation-planner
 description: "Plan an Indian police investigation using competing hypotheses, evidence questions and lawful, prioritised tasks. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

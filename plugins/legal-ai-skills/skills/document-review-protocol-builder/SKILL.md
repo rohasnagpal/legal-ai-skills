@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: document-review-protocol-builder
 description: >-
   Designs defensible document-review protocols for litigation, arbitration,

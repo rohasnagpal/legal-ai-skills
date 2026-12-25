@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-insolvency-applicability-checker
 description: "Kazakhstan: Determine debtor eligibility and national rehabilitation/bankruptcy or applicable AIFC insolvency route; verify commencement, claims, stays, priorities, office-holder powers and cross-border issues."
 ---

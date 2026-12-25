@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: fema-analyst
 description: Analyses a cross-border transaction against India's foreign exchange control framework — transaction classification, residential status under FEMA, applicable route, pricing guideline and reporting requirements — flagging current sectoral caps and form requirements for verification rather than asserting them from memory. Use this whenever a user has a cross-border transaction and needs the FEMA position — including phrasings like "what's our FEMA position on this investment", "is this an automatic route or approval route transaction", "what FEMA filings does this share transfer trigger", "check the FEMA angle on this ECB", or "does this sector have foreign investment restrictions". India-specific. Fires for inbound or outbound investment, external commercial borrowing, trade transactions, and any transaction touching India's exchange control regime.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: search-and-seizure-documenter
 description: "Prepare Indian police search and seizure documentation and review authority, exhibit identification and custody gaps. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

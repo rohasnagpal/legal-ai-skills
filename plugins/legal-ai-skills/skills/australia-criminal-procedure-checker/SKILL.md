@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-criminal-procedure-checker
 description: "Identify Commonwealth or state or territory offences and the applicable investigation, arrest, bail, evidence and prosecution procedure. Use for Australian criminal procedure checker matters. My client was arrested in Queensland. Identify custody, bail and procedural questions."
 ---

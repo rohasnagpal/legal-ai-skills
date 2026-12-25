@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-arbitration-procedure-checker
 description: "Kazakhstan: Check domestic/international arbitration, agreement, seat, arbitrability, applicable legislation and court assistance; distinguish the AIFC Court from arbitration and verify enforcement routes."
 ---

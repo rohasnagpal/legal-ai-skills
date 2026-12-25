@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: policy-note-drafter
 description: >-
   Draft decision-ready policy notes, cabinet notes, executive briefs, and options

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-arbitration-procedure-checker
 description: "South African: Separate domestic and international arbitration frameworks, seat, public-body constraints and award enforcement."
 ---

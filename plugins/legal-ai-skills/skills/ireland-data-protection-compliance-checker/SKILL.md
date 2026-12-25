@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-data-protection-compliance-checker
 description: "Irish: Assess GDPR, Irish implementing law and ePrivacy rules, controller/processor duties, DPC competence, transfers and breach notifications."
 ---

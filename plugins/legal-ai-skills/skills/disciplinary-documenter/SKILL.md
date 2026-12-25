@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: disciplinary-documenter
 description: Builds a fair, auditable disciplinary record from allegation through decision and appeal. Use to prepare show-cause or charge notices, hearing materials, findings, sanctions, suspension records, or a complete workplace disciplinary file.
 ---

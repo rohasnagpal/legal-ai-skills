@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-property-law-reviewer
 description: "Verify title, encumbrances, easements, strata, searches, disclosure and settlement requirements from authorised records. Use for Australian property law reviewer matters. A foreign individual proposes to buy NSW residential property. Check title, approvals and contract risks."
 ---

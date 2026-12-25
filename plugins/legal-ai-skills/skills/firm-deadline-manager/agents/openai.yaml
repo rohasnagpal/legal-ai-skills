@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deadlines"
+  short_description: "Prepare and track firm deadlines"
+  default_prompt: "Use $firm-deadline-manager to prepare deadlines work and record review status."

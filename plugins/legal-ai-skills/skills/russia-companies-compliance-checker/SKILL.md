@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-companies-compliance-checker
 description: "Russian: Check entity form, registration, beneficial ownership, corporate approvals and foreign investment restrictions."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: investment-and-shareholder-agreement-reviewer
 description: Reviews venture and private-investment documents — term sheets, letters of intent, share subscription agreements, shareholders' agreements, investment agreements, joint-venture agreements, constitutional rights packages, and side letters — from one identified party's position (founder, investor, majority, minority, company, or JV partner). Covers control/governance, ownership and economics (liquidation preference, anti-dilution, pre-emption, future funding), transfers and exits (drag, tag, ROFR/ROFO), founder/leaver terms, deadlock and default, and consistency between a term sheet and the definitive documents implementing it. Use for "review this SHA from the founder's side", "check this SSA against our term sheet", "flag anything off-market in this term sheet", or "review this JV agreement for the minority partner". Distinct from founders-agreement-drafter and negotiation-position-planner. Fires for any term sheet or definitive investment/shareholder document, from either side.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-public-law-remedies-checker
 description: "Canadian: Identify federal versus provincial decision-maker and judicial-review court, statutory appeal and Charter issues; verify exhaustion and notice/service requirements."
 ---

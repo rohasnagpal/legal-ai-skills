@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-civil-procedure-checker
 description: "UAE: Distinguish federal, emirate-local, DIFC and ADGM courts, jurisdiction agreements, language, translation, service and cross-system enforcement."
 ---

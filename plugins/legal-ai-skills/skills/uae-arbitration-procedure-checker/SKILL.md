@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-arbitration-procedure-checker
 description: "UAE: Verify federal versus DIFC/ADGM arbitration regime, seat, arbitration agreement authority, institutional rules and enforcement court."
 ---

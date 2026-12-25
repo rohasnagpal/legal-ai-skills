@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-consumer-remedies-checker
 description: "Singapore consumer transactions, unfair practices, defective goods and dispute routes. Use when asked: \"A Singapore consumer received defective goods. Assess remedies and available claim routes.\" Local applicability and primary-source verification precede the specialist work."
 ---

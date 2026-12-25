@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-tax-applicability-checker
 description: "Verify income tax, GST, withholding, payroll tax, duties and land tax only as relevant, using legislation and responsible revenue authorities. Use for Australian tax applicability checker matters. An Australian company receives cross-border payments and buys Victorian land. Map tax and treaty questions."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: decree-execution-and-enforcement-drafter
 description: Plans and drafts Indian civil decree execution and enforcement applications, selecting a lawful mode against identified assets or obligations and accounting for limitation, stays, satisfaction, transfer and objections. Use after a decree or executable order exists. Do not use to relitigate the merits, assume assets exist, or enforce an arbitral award without first identifying the correct enforcement regime.
 ---

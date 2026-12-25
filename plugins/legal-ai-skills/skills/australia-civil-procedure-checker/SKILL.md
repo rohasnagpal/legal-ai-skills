@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-civil-procedure-checker
 description: "Verify limitation, pre-action requirements, originating process, service, disclosure, evidence and current practice directions for that forum. Use for Australian civil procedure checker matters. We have a Victorian civil claim with interstate service. Check forum, procedure and deadlines."
 ---

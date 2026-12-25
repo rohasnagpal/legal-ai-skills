@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-contract-law-reviewer
 description: "Argentina: Check the Civil and Commercial Code, special statutes, mandatory consumer rules, authority, good faith, remedies and applicable choice-of-law rules against the actual transaction."
 ---

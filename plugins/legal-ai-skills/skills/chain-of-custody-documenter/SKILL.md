@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: chain-of-custody-documenter
 description: >-
   Build and audit defensible chain-of-custody records for physical and digital

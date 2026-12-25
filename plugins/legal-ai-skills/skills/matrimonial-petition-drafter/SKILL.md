@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: matrimonial-petition-drafter
 description: Assesses and drafts Indian matrimonial petitions with the correct governing law, court, grounds, particulars and connected reliefs. Use for divorce, mutual consent, judicial separation, nullity, restitution or related interim applications.
 ---

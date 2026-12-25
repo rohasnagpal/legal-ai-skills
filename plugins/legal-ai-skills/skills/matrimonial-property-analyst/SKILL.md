@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: matrimonial-property-analyst
 description: Maps and analyses property in a marriage breakdown — what each spouse owns, what is joint, what is separate, gifts and inheritances, stridhan and other property recognised by personal law, the shared household, debts and contributions — and sets out the division or return position under the law confirmed by jurisdiction counsel. Use when a user asks "who gets the house", "how is property divided on divorce", "how do I recover my stridhan or jewellery", "is this inheritance mine alone", or "list our assets for the settlement". Fires for any marriage breakdown in any jurisdiction once the governing law is identified.
 ---

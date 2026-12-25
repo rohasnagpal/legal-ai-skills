@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: plaint-drafter
 description: Drafts an Indian civil or commercial plaint from verified facts, causes of action, jurisdiction, limitation, valuation, court-fee and relief instructions. Use for a new civil suit where the claimant's pleadings, documents and procedural prerequisites must be assembled. Do not use for arbitration claims, consumer complaints, writ petitions or a defence.
 ---

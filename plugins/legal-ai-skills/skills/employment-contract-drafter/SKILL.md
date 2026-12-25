@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: employment-contract-drafter
 description: Drafts jurisdiction-specific employment agreements and offer terms with coherent compensation, duties, IP, confidentiality, restraints and termination provisions. Use for new hires, promotions, transfers, remote work or restated employment terms.
 ---

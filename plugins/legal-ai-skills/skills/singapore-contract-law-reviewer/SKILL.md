@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-contract-law-reviewer
 description: "Singapore-governed commercial contracts, remedies and negotiation positions. Use when asked: \"Review this Singapore-law services agreement for the supplier.\" Local applicability and primary-source verification precede the specialist work."
 ---

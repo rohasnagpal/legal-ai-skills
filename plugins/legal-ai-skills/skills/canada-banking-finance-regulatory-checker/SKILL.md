@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-banking-finance-regulatory-checker
 description: "Canadian: Separate federal bank regulation from provincial credit, securities and security interests, including Quebec hypothecs and province-specific perfection."
 ---

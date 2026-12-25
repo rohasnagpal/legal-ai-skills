@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-counsel
 description: Applies the firm's United States jurisdiction layer to a US legal matter. Use whenever US federal, State, territorial or tribal law, a US court, or a US regulator is material. Confirms that US law applies; identifies the relevant sovereign, State, forum and controlling hierarchy; verifies effective dates, procedure and deadlines; and routes suitable neutral or future US-specific skills. Do not use for a foreign or jurisdiction-unclear matter.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-investigation-evidence-checker
 description: "Chinese: Check lawful collection, personal information, state secrets, privilege limits, employment procedure and cross-border evidence restrictions."
 ---

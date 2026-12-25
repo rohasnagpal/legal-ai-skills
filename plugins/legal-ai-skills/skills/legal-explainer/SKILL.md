@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-explainer
 description: Explains laws, legal concepts, judgments, clauses, rights, obligations, procedures, and legal positions in clear plain language without losing legal accuracy. Use when a user asks "what does this mean?", "explain this law simply", "explain this clause", "what does this judgment actually say", "explain this to a client", or wants a practical explanation of a legal issue. Adapt the explanation to the user's level and purpose. Do not use for a formal legal opinion, exhaustive research memorandum, litigation strategy, or structured teaching course with quizzes; use learn-law-with-rohas for the latter.
 ---

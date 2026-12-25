@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: activity-decision-logger
 description: "Maintain a matter activity and decision record with source provenance, actions, recorded reasons, uncertainty, revisions and approvals; review logging gaps without claiming hidden thought capture."
 ---

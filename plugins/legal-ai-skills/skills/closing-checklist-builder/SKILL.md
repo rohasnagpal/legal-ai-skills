@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: closing-checklist-builder
 description: Builds and runs a closing checklist for a financing or other transaction — conditions precedent, corporate approvals, security perfection steps, legal opinions, know-your-customer items, fee letters, signing and dating mechanics, deliverables by party, conditions subsequent and post-closing filings — with owners, status and evidence. Use when a user asks "prepare a CP checklist", "build the closing checklist for this loan", "what's outstanding before drawdown", or "track the post-closing deliverables". Fires for financing and corporate transactions in any jurisdiction.
 ---

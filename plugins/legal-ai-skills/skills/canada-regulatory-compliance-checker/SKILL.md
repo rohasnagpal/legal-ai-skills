@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-regulatory-compliance-checker
 description: "Canadian: Allocate licensing, AML, sanctions, competition and sector obligations between federal and provincial authorities; identify FINTRAC reporting and actual regulator."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-data-protection-compliance-checker
 description: "Russian: Check personal-data processing, localisation, cross-border transfer, security, notification and Roskomnadzor requirements."
 ---

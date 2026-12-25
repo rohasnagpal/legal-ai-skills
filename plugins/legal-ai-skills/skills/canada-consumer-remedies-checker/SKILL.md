@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-consumer-remedies-checker
 description: "Canadian: Check provincial/territorial consumer, distance-sale and product rules alongside federal competition claims; confirm protected buyer and class-action forum."
 ---

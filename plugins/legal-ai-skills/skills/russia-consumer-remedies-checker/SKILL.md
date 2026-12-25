@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-consumer-remedies-checker
 description: "Russian: Check consumer status, mandatory protections, product safety, complaint forum and remedies."
 ---

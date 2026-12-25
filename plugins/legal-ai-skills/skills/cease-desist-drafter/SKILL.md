@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cease-desist-drafter
 description: >-
   Draft proportionate, source-backed intellectual-property cease and desist

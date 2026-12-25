@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-tax-applicability-checker
 description: "Canadian: Separate federal income tax/GST-HST from provincial taxes, Quebec administration and treaty/residency questions; verify reassessment, objection and Tax Court routes."
 ---

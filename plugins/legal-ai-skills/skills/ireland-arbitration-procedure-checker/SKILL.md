@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-arbitration-procedure-checker
 description: "Irish: Verify Irish arbitration framework, seat, agreement, court support and recognition/enforcement; separate mediation obligations."
 ---

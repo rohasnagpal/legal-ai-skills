@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: costing-estimator
 description: >-
   Build transparent, stage-based legal cost estimates and budgets with staffing,

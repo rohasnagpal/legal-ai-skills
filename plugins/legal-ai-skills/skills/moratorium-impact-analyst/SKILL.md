@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: moratorium-impact-analyst
 description: Analyses the effect of an insolvency moratorium or automatic stay on a client's rights — pending suits, arbitrations and enforcement, security enforcement, termination of contracts, set-off, recovery of property, criminal proceedings, guarantor liability and essential supplies — and identifies what may continue, what is stayed and what needs the court's permission. Use when a user asks "can we continue our suit against a company in insolvency", "can we terminate the contract after the moratorium", "does the stay protect the guarantor", or "can the landlord take back the premises". Fires in any jurisdiction once the insolvency regime is identified.
 ---

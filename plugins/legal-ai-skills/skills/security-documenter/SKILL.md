@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: security-documenter
 description: Designs, drafts and closes security packages over transaction assets and rights. Use for mortgages, charges, pledges, assignments, account control, receivables security, debentures, perfection, registration, priority, release or satisfaction documentation.
 ---

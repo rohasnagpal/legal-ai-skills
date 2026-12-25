@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: forensic-referral-drafter
 description: "Draft Indian forensic laboratory referrals with exhibit reconciliation, neutral examination questions and custody limitations. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

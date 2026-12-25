@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: litigation-strategy-planner
 description: Builds the overall strategy for a civil or commercial litigation matter — combining claims and defences, evidence strengths and gaps, limitation position, forum and jurisdiction, interim-relief options, cost exposure, and sequenced procedural next steps into one coherent plan. Use for "what's our overall strategy on this case", "map out our litigation plan from here", "should we push for interim relief or go straight to trial", "what's our realistic path and cost to a result", or "pull together where this case stands and what we do next". Distinct from issue-spotter (spots what's legally live in facts) and legal-risk-assessor (compares general decision options, not a sequenced litigation plan). Draws on limitation-checker, forum-jurisdiction-analyst, pleadings-analyst, evidence-organizer, and interim-application-drafter as inputs.
 ---

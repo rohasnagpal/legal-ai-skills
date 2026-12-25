@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: notice-reply-drafter
 description: Drafts a reply to a legal notice received from another party — a demand notice, a cease and desist, a regulatory notice — dealing with each allegation in turn — admitted, denied with the client's own account, denied for insufficient knowledge, or qualified. Use this whenever a user has received a notice and needs to respond — including phrasings like "draft a reply to this demand notice", "respond to this cease and desist", "we've been sent a legal notice, help us reply", "deny these allegations and state our position", or "draft our response before the deadline in this notice". Side-specific — drafted for the recipient, against the party who sent the notice. The mirror image of demand-notice-drafter. Fires for any reply to a received legal notice, in any practice area.
 ---

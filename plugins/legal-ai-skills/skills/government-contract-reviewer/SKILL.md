@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: government-contract-reviewer
 description: >-
   Review contracts with governments, public bodies, state-owned entities, and

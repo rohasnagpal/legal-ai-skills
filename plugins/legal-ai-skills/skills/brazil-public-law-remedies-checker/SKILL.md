@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-public-law-remedies-checker
 description: "Brazilian: Distinguish administrative remedies, ordinary review, mandado de segurança and constitutional routes; verify standing and prerequisites."
 ---

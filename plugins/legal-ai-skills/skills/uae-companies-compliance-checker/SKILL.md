@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-companies-compliance-checker
 description: "UAE: Identify mainland/free-zone licensing authority, entity form, ownership and activity restrictions; distinguish DIFC/ADGM company regimes from federal rules."
 ---

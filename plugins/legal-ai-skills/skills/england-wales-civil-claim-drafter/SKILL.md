@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: england-wales-civil-claim-drafter
 description: Drafts a civil claim form and particulars framework for proceedings in England and Wales from verified facts, causes of action, forum, limitation and pre-action status. Use only after UK Counsel confirms England and Wales; do not claim filing readiness without current CPR, Practice Direction and court checks.
 ---

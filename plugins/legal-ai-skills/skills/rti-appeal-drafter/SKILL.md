@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: rti-appeal-drafter
 description: >-
   Analyse and draft first and second appeals under Section 19 of India's Right to

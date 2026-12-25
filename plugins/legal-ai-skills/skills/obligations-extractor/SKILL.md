@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: obligations-extractor
 description: Pulls every obligation, deadline, condition and notice requirement out of a contract into a structured ledger, without evaluating whether any of it is fair, onerous or negotiable. Use this whenever a user wants a list, table or calendar of what a contract actually requires — including phrasings like "list every obligation in this agreement", "what are our deadlines under this contract", "build a compliance calendar from this MSA", "pull out everything we have to deliver and by when", "extract the notice periods", "what do we owe them and what do they owe us", or "turn this contract into a checklist". Also use it as the narrower alternative when a user asks for obligations or dates specifically rather than a full risk review. Fires for any contract with ongoing performance duties — services, supply, licensing, loan, lease, employment, distribution, construction, joint venture.
 ---

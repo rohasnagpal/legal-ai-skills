@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: divorce-grounds-assessor
 description: Assesses whether a person can seek divorce or other matrimonial relief and by which route — mutual consent, contested divorce on specific grounds, judicial separation, restitution of conjugal rights, or nullity — testing each ground element by element against the facts and the governing family law confirmed by jurisdiction counsel. Use when a user asks "can I get a divorce", "what grounds do I have", "should we file by mutual consent or contested", "is my marriage void or voidable", or "what are my options if my spouse refuses divorce". Stops before drafting; hand off to matrimonial-petition-drafter or settlement-deed-drafter. Fires for any marriage in any jurisdiction once the governing family law is identified.
 ---

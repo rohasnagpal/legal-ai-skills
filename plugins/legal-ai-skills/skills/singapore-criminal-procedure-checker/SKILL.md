@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-criminal-procedure-checker
 description: "Singapore investigations, arrest, bail, charges, trial, sentencing and appeals. Use when asked: \"My client has been arrested in Singapore. Assess the procedural issues and urgent information needed.\" Local applicability and primary-source verification precede the specialist work."
 ---

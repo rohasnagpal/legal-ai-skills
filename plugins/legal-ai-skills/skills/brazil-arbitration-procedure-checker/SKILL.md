@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-arbitration-procedure-checker
 description: "Brazilian: Check arbitration agreement, arbitrability, seat, court support, challenge and foreign-award recognition; separate mediation."
 ---

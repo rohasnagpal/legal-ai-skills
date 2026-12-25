@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: rera-compliance-checker
 description: Checks RERA registration and disclosure obligations for a real estate project — registration threshold applicability, promoter disclosure duties, agreement-for-sale compliance, delay-consequence terms against the statutory framework, and escrow fund-utilization requirements — always confirming which state's RERA authority and rules apply first, since implementation is state-wise, not uniform. Use this whenever a user needs a project's RERA position checked — including phrasings like "does this project need RERA registration", "check our disclosure obligations under RERA", "does this agreement for sale comply with the prescribed form", or "are we meeting the escrow requirements for this project". India-specific. Fires for any real estate project or agreement for sale where RERA applicability is in question.
 ---

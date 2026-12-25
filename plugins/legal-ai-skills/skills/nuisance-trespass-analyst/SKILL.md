@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: nuisance-trespass-analyst
 description: "Assess land interference, nuisance and trespass claims or local equivalents, with possession, attribution, evidence and remedies. Use for claimant or defendant civil-liability assessment; verify jurisdiction-specific law before conclusions."
 ---

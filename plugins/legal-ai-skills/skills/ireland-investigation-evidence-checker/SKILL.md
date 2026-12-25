@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-investigation-evidence-checker
 description: "Irish: Assess Irish/EU data protection, workplace procedure, privilege and protected-disclosure rules; distinguish internal findings from Garda or regulator powers."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-criminal-procedure-checker
 description: "Kazakhstan: Check national criminal and criminal-procedure sources, offence date, arrest, defence, evidence, bail, trial and appeal; do not substitute an AIFC commercial procedure."
 ---

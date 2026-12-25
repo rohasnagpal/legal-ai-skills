@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-property-law-reviewer
 description: "Argentina: Identify property location, title and possession, provincial registry, cadastral and municipal requirements; check conveyance, lease, security, land-use and notarial formalities."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-research-planner
 description: Turns a broad legal question into a research plan — the specific sub-questions it breaks into, the source hierarchy to work through (primary legislation, binding authority, persuasive authority, secondary commentary), the jurisdictional boundaries, and a search strategy — before any substantive research is carried out. Use for "how should we research this question", "plan out our research before we start", "what sources should we actually be checking for this", or "scope this research question before we dive in". Distinct from issue-spotter (works from a fact pattern to spot live issues, not a research question to a methodology). Precedes precedent-mapper, statutory-interpreter, comparative-analyst, and legislative-history-analyst, which execute the tasks this skill scopes.
 ---

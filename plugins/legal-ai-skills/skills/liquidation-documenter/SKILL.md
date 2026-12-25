@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: liquidation-documenter
 description: Builds the complete documentary record for an Indian corporate liquidation under the IBC and current IBBI regulations. Use for commencement, claims, stakeholder lists, estate formation, secured-creditor elections, sales, distributions, reports, dissolution or handover.
 ---

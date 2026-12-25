@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: land-use-zoning-advisor
 description: Advises whether land or a building can lawfully be used or developed as intended — zoning or land-use classification, change or conversion of land use, building permissions and occupancy certificates, permitted floor area, heritage and environmental restrictions, unauthorised construction and regularisation — under the planning rules confirmed by jurisdiction counsel. Use when a user asks "can I build on this land", "is this agricultural land usable for a factory", "does this building have the right approvals", "can I run a business from this flat", or "what happens with unauthorised construction". Fires for land use and planning questions in any jurisdiction.
 ---

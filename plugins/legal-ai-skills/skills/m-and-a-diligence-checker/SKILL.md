@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: m-and-a-diligence-checker
 description: Plans and performs legal due diligence for acquisitions, investments, mergers, asset purchases, joint ventures, and exits, producing a tailored request list, completeness assessment, evidence-linked issue log, red-flag report, and deal-document recommendations. Use when a buyer, investor, seller, lender, or counsel needs diligence scoping, data-room review, gap tracking, risk ranking, or disclosure-schedule support. Use for transaction diligence, not a general recurring corporate compliance calendar.
 ---

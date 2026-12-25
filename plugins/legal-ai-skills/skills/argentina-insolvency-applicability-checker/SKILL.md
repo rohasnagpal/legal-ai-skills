@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-insolvency-applicability-checker
 description: "Argentina: Check the applicable insolvency/reorganisation framework, debtor eligibility, court, commencement, stays, creditor claims, priorities and current procedural rules."
 ---

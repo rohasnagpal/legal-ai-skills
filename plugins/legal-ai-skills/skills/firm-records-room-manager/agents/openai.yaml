@@ -1,0 +1,4 @@
+interface:
+  display_name: "Records room"
+  short_description: "Prepare and track firm records room"
+  default_prompt: "Use $firm-records-room-manager to prepare records room work and record review status."

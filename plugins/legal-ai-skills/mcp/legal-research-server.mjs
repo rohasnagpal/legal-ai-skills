@@ -4,7 +4,7 @@ import { RESEARCH_TOOLS, researchConnector } from "./regional-research-connector
 import readline from "node:readline";
 import { pathToFileURL } from "node:url";
 
-const VERSION = "4.8.0";
+const VERSION = "4.9.0";
 const REQUEST_TIMEOUT_MS = 30_000;
 const MAX_TEXT_CHARS = 20_000;
 const FEDERAL_REGISTER_BASE = "https://www.federalregister.gov/api/v1";

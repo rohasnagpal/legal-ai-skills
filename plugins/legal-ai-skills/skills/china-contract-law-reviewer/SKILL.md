@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-contract-law-reviewer
 description: "Chinese: Check Civil Code contract rules, mandatory protections, authority, liability and choice-of-law and forum issues."
 ---

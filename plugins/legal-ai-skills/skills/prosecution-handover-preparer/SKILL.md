@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: prosecution-handover-preparer
 description: "Prepare an Indian police prosecution handover pack with indexed witnesses, exhibits, legal questions and unresolved issues. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

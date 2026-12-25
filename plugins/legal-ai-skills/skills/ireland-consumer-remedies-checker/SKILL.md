@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-consumer-remedies-checker
 description: "Irish: Verify Irish/EU consumer contracts, unfair practices, digital goods/services and product-safety coverage; identify CCPC and court/redress routes."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-authority-validator
 description: "Argentina: Verify Spanish primary text, issuing authority, relevant version, federal/provincial hierarchy, judgment scope and later treatment; an official index or summary alone does not verify a proposition."
 ---

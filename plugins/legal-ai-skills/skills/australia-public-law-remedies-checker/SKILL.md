@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-public-law-remedies-checker
 description: "Separate merits review, judicial review, statutory appeal and complaints, verifying the competent tribunal or court, including Administrative Review Tribunal coverage where relevant. Use for Australian public law remedies checker matters. An Australian regulator refused our application. Identify merits review, judicial review and urgent filing issues."
 ---

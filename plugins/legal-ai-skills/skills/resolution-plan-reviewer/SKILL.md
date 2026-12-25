@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: resolution-plan-reviewer
 description: Reviews Indian corporate resolution plans for eligibility, statutory compliance, distributions, feasibility, approvals and implementation risk. Use for RP compliance checks, CoC evaluation, creditor analysis, plan comparison, addenda or NCLT approval preparation.
 ---

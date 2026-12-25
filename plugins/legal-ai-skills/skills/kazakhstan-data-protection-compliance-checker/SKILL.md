@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-data-protection-compliance-checker
 description: "Kazakhstan: Check national personal-data rules and any applicable AIFC data-protection regime, roles, processing, storage, security, rights, transfers and notifications; do not assume one regime excludes the other."
 ---

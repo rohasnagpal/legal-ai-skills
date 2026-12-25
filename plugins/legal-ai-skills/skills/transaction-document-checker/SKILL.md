@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: transaction-document-checker
 description: Checks a transaction closing set against the term sheet, definitive agreement, and conditions-precedent checklist — which documents are executed, which conditions precedent and approvals are satisfied, which filings and registrations remain, whose signature is missing, and what deliverable is outstanding. Use this whenever a user needs a closing checked or tracked — including phrasings like "check this closing set against our CP checklist", "are we ready to close", "what's still missing before signing", "confirm every condition precedent is satisfied", or "audit this bible against the definitive agreement". Distinct from m-and-a-diligence-checker, which scopes and runs diligence before a deal is agreed — this works after terms are agreed, tracking execution and closing mechanics through to completion. Fires for any transaction closing set, in any practice area (M&A, finance, real estate, corporate, JV).
 ---

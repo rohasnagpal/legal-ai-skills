@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: restructuring-documenter
 description: Creates the legal implementation plan and document trail for corporate restructurings, including entity simplification, share or asset transfers, mergers, demergers, conversions, capital changes, debt reorganisations, intragroup transfers, management changes, and wind-down steps. Use when a user needs an alternatives map, approval matrix, step plan, dependency schedule, document list, closing set, or post-closing record. Use for documenting an agreed or proposed restructuring, not insolvency advice or a standalone tax opinion.
 ---

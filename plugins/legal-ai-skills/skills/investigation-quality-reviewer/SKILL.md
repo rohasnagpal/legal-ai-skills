@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: investigation-quality-reviewer
 description: "Review an Indian police investigation for evidentiary gaps, alternative explanations, procedural defects and unsupported conclusions. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

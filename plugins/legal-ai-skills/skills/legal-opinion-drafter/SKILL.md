@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-opinion-drafter
 description: Drafts a structured written legal opinion — the question presented, the facts relied on, the analysis, the conclusion, and the assumptions and limitations it depends on. Includes a tax-opinion mode adding the risk-characterisation, exposure-if-challenged, and disclosure-obligation dimensions a tax position specifically requires. Use for "write an opinion on whether this clause is enforceable", "prepare a formal opinion for the lender on this security package", "write a tax opinion on this deduction, with the risk stated", or "I need something the board can rely on". Holds the highest discipline on separating document analysis from legal conclusion, never citing an authority not retrieved or supplied, and stating every assumption explicitly. Where substantive tax analysis is needed first (FEMA, GST, treaty, transfer pricing), take that as an input from the relevant tax skill. Fires for any formal opinion request, legal or tax.
 ---

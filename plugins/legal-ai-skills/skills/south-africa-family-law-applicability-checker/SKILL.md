@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-family-law-applicability-checker
 description: "South African: Establish civil, customary or other legally relevant relationship framework; separate divorce, property, maintenance, children and succession jurisdiction."
 ---

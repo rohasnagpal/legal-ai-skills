@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-civil-procedure-checker
 description: "Singapore civil jurisdiction, pre-action steps, claims, service, case management and enforcement. Use when asked: \"We need to bring a Singapore civil claim. Check forum, service and procedural steps.\" Local applicability and primary-source verification precede the specialist work."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-counsel
 description: Confirms Australian jurisdiction and coordinates local legal verification for the Managing Partner. Use for matters involving Commonwealth legislation, NSW, Victoria, Queensland, WA, SA, Tasmania, ACT or NT courts and regulators. Establish the applicable state or territory, federal nexus, forum and material dates, then select the mapped Australian practice skill. Handles intake and verification across all 17 specialties and privacy.
 ---

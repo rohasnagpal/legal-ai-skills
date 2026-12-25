@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: labour-compliance-checker
 description: Maps current Indian labour-law obligations, evidence and remediation for an establishment. Use for compliance audits, site openings, workforce changes, contractor reviews, labour-code transition checks, inspections, registrations, payroll or social-security assessments.
 ---

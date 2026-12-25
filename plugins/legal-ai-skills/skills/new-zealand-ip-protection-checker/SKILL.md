@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-ip-protection-checker
 description: "New Zealand: Check IPONZ registrations, copyright and moral rights, employee/commissioned ownership and Māori cultural interests where relevant; distinguish registry and court remedies."
 ---

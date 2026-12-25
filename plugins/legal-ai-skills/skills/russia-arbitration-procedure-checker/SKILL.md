@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-arbitration-procedure-checker
 description: "Russian: Distinguish private arbitration from state arbitrazh courts; verify seat, arbitrability, court support and current recognition restrictions."
 ---

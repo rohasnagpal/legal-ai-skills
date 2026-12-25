@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-companies-compliance-checker
 description: "South African: Verify Companies Act entity form, CIPC records, directors’ duties, beneficial ownership and transaction approvals; check takeover and competition rules where relevant."
 ---

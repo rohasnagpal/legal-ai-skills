@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-civil-procedure-checker
 description: "South African: Distinguish Magistrates’ Courts, High Court divisions and specialist/constitutional jurisdiction; verify rules, prescription, service and pre-action notices."
 ---

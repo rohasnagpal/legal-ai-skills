@@ -1,0 +1,4 @@
+interface:
+  display_name: "Library"
+  short_description: "Prepare and track firm library"
+  default_prompt: "Use $firm-library-curator to prepare library work and record review status."

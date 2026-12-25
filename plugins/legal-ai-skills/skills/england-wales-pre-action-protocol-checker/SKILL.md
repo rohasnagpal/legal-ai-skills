@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: england-wales-pre-action-protocol-checker
 description: Checks the applicable pre-action protocol or Practice Direction requirements before civil proceedings in England and Wales. Use when the claim type, parties, facts and contemplated forum are known; do not use for Scotland or Northern Ireland.
 ---

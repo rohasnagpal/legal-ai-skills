@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: appeal-grounds-drafter
 description: >-
   Draft and review grounds of appeal tied to challenged findings, preserved

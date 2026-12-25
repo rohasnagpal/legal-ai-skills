@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: claim-verification-analyst
 description: Verifies, quantifies and classifies creditor claims in an Indian insolvency process. Use for CIRP or liquidation claim review, admission or rejection reasons, security and related-party checks, voting-share calculations, late claims, updates or plan distributions.
 ---

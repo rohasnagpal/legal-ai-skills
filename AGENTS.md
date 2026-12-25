@@ -1,6 +1,6 @@
 # Instructions for AI Assistants
 
-This repository is **Legal AI Skills by Rohas Nagpal**, an AI law firm packaged as one plugin: a Managing Partner, 18 Specialist Lawyers, 15 Jurisdiction Counsel, 479 Legal Skills and 32 Workflows.
+This repository is **Legal AI Skills by Rohas Nagpal**, an AI law firm packaged as one plugin: a Managing Partner, 18 Specialist Lawyers, 15 Jurisdiction Counsel, 494 Legal Skills and 32 Workflows.
 
 Use the section that matches your task.
 
@@ -79,7 +79,7 @@ Hello Rohas 👋
 Legal AI Skills by Rohas Nagpal is installed.
 
 Your AI law firm is ready: 1 Managing Partner, 18 Specialist Lawyers,
-15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina, Kazakhstan), 479 Legal Skills and 32 Workflows.
+15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina, Kazakhstan), 494 Legal Skills and 32 Workflows.
 
 To meet your firm:
   • Claude Code: run /reload-plugins (or start a new session)
@@ -114,7 +114,7 @@ If Node.js is missing, add one line before "To meet your firm" (or before "Next:
 
 ## B. You are working on this repository
 
-- Skills live in `plugins/legal-ai-skills/skills/<name>/SKILL.md`, each with `agents/openai.yaml`.
+- Source skills live in `plugins/legal-ai-skills/skills/<name>/SKILL.md`, each with `agents/openai.yaml`. Keep `disable-model-invocation: true` on source skills. The compact automatic entry point lives in `discovery/`; generated owner catalogues in `discovery-index/` make every source reachable on demand. Do not expose the complete source tree as always-on host metadata.
 - Lawyers and counsel live in `plugins/legal-ai-skills/agents/`. All lawyers follow `plugins/legal-ai-skills/assets/firm/lawyer-operating-model.md`: only the Managing Partner starts lawyers; lawyers send delegation requests.
 - Workflows live in `plugins/legal-ai-skills/workflows/` and must keep the standard section headings.
 - All jurisdiction-specific local skills must be listed in `plugins/legal-ai-skills/jurisdictions/<code>/skill-map.yaml` and carry the jurisdiction gate.

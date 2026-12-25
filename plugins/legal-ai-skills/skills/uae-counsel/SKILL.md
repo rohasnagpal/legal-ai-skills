@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-counsel
 description: "UAE jurisdiction counsel. Identify the emirate, mainland or particular free zone, federal/local forum, DIFC or ADGM nexus and governing language. Do not treat all free zones as DIFC or ADGM. Determine the authoritative Arabic text and status of any English translation. Select local practice skills and verify law with the responsible specialist."
 ---

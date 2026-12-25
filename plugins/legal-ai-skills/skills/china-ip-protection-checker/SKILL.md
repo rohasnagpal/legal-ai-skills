@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-ip-protection-checker
 description: "Chinese: Check CNIPA registration routes, copyright, ownership, territorial effect and administrative versus judicial enforcement."
 ---

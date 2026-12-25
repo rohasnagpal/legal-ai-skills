@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: settlement-strategy-planner
 description: Builds a settlement negotiation strategy before any offer is on the table — BATNA and WATNA for both sides, an opening-to-walkaway negotiation range, litigation economics (cost and time to a result versus settling now), non-monetary terms worth trading, negotiating authority, and the sequencing of concessions. Use this whenever a user wants to prepare for settlement negotiations generally, not evaluate one specific offer — including phrasings like "what's our BATNA here", "build our settlement negotiating range", "what should we open with and where's our walkaway", "map out how we should sequence concessions in this negotiation", or "prepare our settlement strategy before talks start". Distinct from settlement-evaluator, which tests one specific offer already on the table against continuing to litigate — this builds the strategy before an offer exists. Fires ahead of any settlement negotiation, mediation, or conciliation, ahead of or independent of any concrete offer.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: quashing-petition-drafter
 description: Assesses and drafts Indian petitions to quash criminal proceedings, including maintainability, grounds, interim relief and annexures. Use for an FIR, complaint, charge sheet or consequential proceeding said to disclose no offence, face a legal bar or constitute abuse of process.
 ---

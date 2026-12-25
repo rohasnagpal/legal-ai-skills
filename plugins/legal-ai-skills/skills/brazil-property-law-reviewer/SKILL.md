@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-property-law-reviewer
 description: "Brazilian: Check title and property registry, encumbrances, urban/rural rules, environmental restrictions, leases and foreign rural acquisition."
 ---

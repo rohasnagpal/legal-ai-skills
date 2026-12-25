@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: operational-creditor-application-drafter
 description: Tests and drafts an Indian operational creditor demand and section 9 IBC application. Use for unpaid goods, services, employment or statutory operational debt where default, threshold, limitation, service and absence of a pre-existing dispute must be established.
 ---

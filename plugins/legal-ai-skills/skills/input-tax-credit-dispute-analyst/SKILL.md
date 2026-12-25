@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: input-tax-credit-dispute-analyst
 description: Analyses an Indian GST input tax credit dispute — denial, reversal or blocking of credit, mismatches with supplier returns, supplier non-payment or cancellation, ineligible or blocked credits, time limits for claiming credit, and fake-invoice allegations — and builds the taxpayer's position, reconciliation and response. Use when a user says "our ITC has been denied", "the department wants us to reverse input tax credit", "our supplier didn't file returns", or "is this credit blocked". India-specific. Fires for GST input tax credit disputes in India.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: case-diary-drafter
 description: "Draft Indian police case diary entries from actual investigation records, preserving event times, recording times and source references. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

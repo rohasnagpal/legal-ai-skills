@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: party-interest-analyst
 description: Separates each party's stated position from their actual underlying interests, for both sides of a dispute, tagging every interest as confirmed from direct instruction or inferred from conduct — and maps where positions conflict but interests might not, without pretending every conflict has a win-win answer. Use this whenever a user wants the interests behind a dispute mapped out — including phrasings like "what does the other side actually want, versus what they're asking for", "map our interests and theirs for this mediation", "where might we find common ground here", or "separate positions from interests on both sides". Fires ahead of or during any mediation where understanding both sides' real motivations matters, not just their stated demands.
 ---

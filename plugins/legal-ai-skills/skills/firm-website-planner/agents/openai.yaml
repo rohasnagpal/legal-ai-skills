@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website"
+  short_description: "Prepare and track firm website"
+  default_prompt: "Use $firm-website-planner to prepare website work and record review status."

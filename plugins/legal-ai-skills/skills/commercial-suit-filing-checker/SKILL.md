@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: commercial-suit-filing-checker
 description: Checks filing readiness for an Indian commercial suit, including commercial-dispute status, forum, pecuniary and territorial jurisdiction, limitation, pre-institution mediation, pleadings, statements, affidavits, court fees, service and local rules. Use only after Indian law, the State and court are confirmed.
 ---

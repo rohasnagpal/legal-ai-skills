@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: arbitration-pleading-drafter
 description: Drafts the merits pleadings in arbitration — statement of claim, statement of defence, counterclaim, and reply to counterclaim — with jurisdiction and admissibility objections, material facts, contractual and legal breaches, causation, quantum, and relief all tied to the evidentiary record. Use when a claimant needs its merits pleading, a respondent must answer a statement of claim and plead a counterclaim, or a claimant must reply to a counterclaim — including "draft our statement of claim", "draft our defence and counterclaim", "respond to this counterclaim", or "preserve our jurisdictional objection in the defence". Distinct from arbitration-notice-drafter (commences the case), interim-relief skills (temporary protection, not the merits), and award-challenge-analyst (challenges an award after it is issued, not a pleading before one).
 ---

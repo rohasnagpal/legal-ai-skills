@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-document-producer
 description: >-
   Produces polished legal deliverables from completed or supplied content by

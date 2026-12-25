@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: lease-reviewer
 description: Reviews a commercial or residential lease, tenancy agreement or leave-and-licence agreement for a landlord or tenant — classification as lease or licence, term and renewal, rent and escalation, deposit, use, repairs, alterations, assignment and subletting, break and termination, lock-in, eviction protection, registration and stamp duty — and flags terms overridden by tenancy statutes confirmed by jurisdiction counsel. Use when a user asks "review this lease", "is this a lease or a licence", "can my landlord evict me under this agreement", or "check this rental agreement before signing". Fires for property occupation agreements in any jurisdiction.
 ---

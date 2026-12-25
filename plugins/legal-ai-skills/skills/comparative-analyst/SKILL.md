@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: comparative-analyst
 description: Compares how a specific legal question is treated across specified jurisdictions or statutes, sourcing each jurisdiction's position only from current authoritative text retrieved this session or supplied by the user — an incomplete comparison with a gap stated plainly is always preferred over a complete-looking one filled from memory. Use this whenever a user wants a cross-jurisdictional or cross-statute comparison — including phrasings like "compare how these three jurisdictions treat this issue", "what's the difference between how statute A and statute B handle this", "which of these jurisdictions is more favourable for this structure", or "map the position across these specific countries". The jurisdictions or statutes to compare must be specified by the user, never chosen by the skill. Fires for any bounded comparative-law question, in any jurisdictions the user names.
 ---

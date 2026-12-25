@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-insolvency-applicability-checker
 description: "Assess restructuring, administration, liquidation or bankruptcy routes against eligibility and evidence, verifying current thresholds and notices. Use for Australian insolvency applicability checker matters. An Australian company and its director cannot pay debts. Compare corporate and personal options."
 ---

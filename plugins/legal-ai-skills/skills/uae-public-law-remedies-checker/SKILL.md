@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-public-law-remedies-checker
 description: "UAE: Identify federal/emirate public body, administrative challenge route, standing, immunity and required notices; distinguish DIFC/ADGM supervisory jurisdiction."
 ---

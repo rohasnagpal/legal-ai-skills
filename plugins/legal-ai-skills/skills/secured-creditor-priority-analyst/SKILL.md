@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: secured-creditor-priority-analyst
 description: Works out priority between creditors over a borrower's assets — the security each creditor holds, creation and perfection by registration or possession, ranking by time and type, intercreditor and subordination agreements, statutory and government dues, purchase-money and retention rights, and the distribution waterfall in enforcement or insolvency. Use when a user asks "who ranks first on this asset", "is our charge perfected", "how will the proceeds be distributed", or "does the intercreditor agreement put us behind the senior lender". Fires in any jurisdiction once the security and insolvency rules are identified.
 ---

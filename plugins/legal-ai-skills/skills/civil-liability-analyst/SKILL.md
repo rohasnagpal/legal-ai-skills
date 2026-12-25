@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: civil-liability-analyst
 description: "Assess non-contractual civil liability, candidate causes, elements, evidence, defences and remedies under the verified local regime. Use for claimant or defendant civil-liability assessment; verify jurisdiction-specific law before conclusions."
 ---

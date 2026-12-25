@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: written-submissions-drafter
 description: >-
   Draft issue-led written submissions, skeleton arguments, briefs, or closing

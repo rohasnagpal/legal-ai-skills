@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: arrest-procedure-checker
 description: "Review Indian police arrest authority, recorded reasons and safeguards without deciding whether a person should be arrested. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

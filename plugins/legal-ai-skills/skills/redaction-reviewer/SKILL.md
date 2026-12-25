@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: redaction-reviewer
 description: >-
   Reviews proposed or completed legal redactions for an identified disclosure,

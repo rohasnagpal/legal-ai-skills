@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: tax-litigation-strategy-planner
 description: Plans the route for a tax dispute from the taxpayer's side — reply, rectification, revision, settlement or amnesty schemes, appeal levels, writ or judicial review, pre-deposit and stay of demand, recovery protection, and the cost, time and precedent effect of each — and sets the sequence and deadlines. Use when a user asks "should we appeal or settle this tax demand", "how do we stop recovery while we appeal", "which appellate forum do we go to", or "is a writ better than an appeal here". Fires for tax disputes in any jurisdiction once the tax procedure is identified.
 ---

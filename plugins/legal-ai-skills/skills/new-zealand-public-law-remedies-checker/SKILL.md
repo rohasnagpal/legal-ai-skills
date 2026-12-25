@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-public-law-remedies-checker
 description: "New Zealand: Separate judicial review, statutory appeal, Ombudsman and information-access routes; assess natural justice, rights and Treaty/tikanga relevance to the particular power."
 ---

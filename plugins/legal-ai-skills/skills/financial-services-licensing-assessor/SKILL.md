@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: financial-services-licensing-assessor
 description: Assesses whether a business activity needs a financial-services licence, registration or authorisation — lending, deposit-taking, payments and wallets, money transfer, investment advice, brokerage, fund management, insurance distribution, crypto-asset services, or fintech partnerships — identifies the regulator, exemptions and partnership models, and lists the conditions of authorisation. Use when a user asks "do we need a licence to lend", "is our payments app regulated", "can we offer this through a bank partner without a licence", or "which regulator covers this product". Fires in any jurisdiction once the financial regulatory regime is identified.
 ---

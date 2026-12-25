@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-investigation-evidence-checker
 description: "Brazilian: Check lawful evidence collection, LGPD, employment procedure, privilege, anti-corruption reporting and chain of custody."
 ---

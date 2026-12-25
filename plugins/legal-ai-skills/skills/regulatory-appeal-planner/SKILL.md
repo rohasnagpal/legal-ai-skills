@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: regulatory-appeal-planner
 description: Plans an appeal against a regulator's decision, penalty or enforcement order — securities, competition, telecoms, energy, financial services, data protection, environment or other sector regulators — covering the appellate tribunal or court, limitation, pre-deposit and stay, standard of review, record and fresh evidence, grounds, and settlement or consent alternatives. Use when a user asks "how do we appeal this regulator's penalty", "which tribunal hears appeals from this order", "can we get the penalty stayed", or "should we settle with the regulator instead". Fires in any jurisdiction once the regulatory regime is identified.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: police-records-request-drafter
 description: "Draft Indian police requests to banks, telecom providers, platforms and custodians with verified authority, scope and minimisation. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

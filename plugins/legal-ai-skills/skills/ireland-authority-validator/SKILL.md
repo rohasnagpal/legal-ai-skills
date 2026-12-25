@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-authority-validator
 description: "Irish: Retrieve Irish legislation with amendment/commencement checks and Irish/CJEU judgments; distinguish domestic, EU and persuasive English authority and consolidation status."
 ---

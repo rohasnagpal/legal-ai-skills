@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-hold-planner
 description: >-
   Plans defensible preservation and legal-hold measures for anticipated or active

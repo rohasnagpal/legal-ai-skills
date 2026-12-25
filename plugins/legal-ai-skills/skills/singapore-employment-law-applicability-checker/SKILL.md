@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: singapore-employment-law-applicability-checker
 description: "Singapore employment coverage, contracts, dismissal, wages, work passes and workplace claims. Use when asked: \"A Singapore employee was dismissed and disputes overtime pay. Check coverage and claim procedures.\" Local applicability and primary-source verification precede the specialist work."
 ---

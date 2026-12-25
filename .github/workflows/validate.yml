@@ -21,6 +21,12 @@ jobs:
       - name: Validate skills, manifests, and README links
         run: ruby scripts/validate.rb
 
+      - name: Test progressive discovery catalogue
+        run: ruby scripts/test-discovery-catalogue.rb
+
+      - name: Test practice records
+        run: python3 scripts/test-practice-store.py
+
       - name: Test delegation evaluation scorer
         run: ruby scripts/test-delegation-scorer.rb
 
@@ -61,10 +67,17 @@ jobs:
       - name: Build plugin zips
         run: ./scripts/build-plugin-zips.sh
 
+      - name: Verify discovery and records files match the checkout
+        run: python3 scripts/test-plugin-archive.py dist/openai-submission/legal-ai-skills-*.zip
+
       - name: Verify jurisdiction modules are bundled in the single Legal AI Skills plugin
         run: |
           plugin_zip=$(find dist/openai-submission -name 'legal-ai-skills-*.zip' -print -quit)
           test -n "$plugin_zip"
+          unzip -Z1 "$plugin_zip" | grep -qx 'discovery/legal-firm-router/SKILL.md'
+          unzip -Z1 "$plugin_zip" | grep -qx 'discovery-index/index.md'
+          unzip -Z1 "$plugin_zip" | grep -qx 'tools/practice-store.py'
+          unzip -Z1 "$plugin_zip" | grep -qx '.claude-plugin/plugin.json'
           unzip -Z1 "$plugin_zip" | grep -qx 'agents/india-counsel.md'
           unzip -Z1 "$plugin_zip" | grep -qx 'agents/us-counsel.md'
           unzip -Z1 "$plugin_zip" | grep -qx 'agents/uk-counsel.md'

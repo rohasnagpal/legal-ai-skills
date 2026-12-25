@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-transaction-approvals-checker
 description: "Screen a proposed transaction for potentially applicable US merger-control, investment-screening, securities and sector approvals. Use to establish triggers and missing facts before a filing or completion decision."
 ---

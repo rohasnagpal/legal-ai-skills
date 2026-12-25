@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: administrative-action-challenge-analyst
 description: Analyses whether a government, regulator or public body's decision, order, notice or failure to act can be challenged — source and limits of the power, jurisdiction, procedural fairness and the right to be heard, reasons, irrelevant considerations, bad faith, irrationality, proportionality, legitimate expectation, delay, alternative remedies, standing and the remedies a court can grant — and recommends the route. Use when a user asks "can we challenge this government order", "was this licence cancellation lawful", "the authority didn't hear us before deciding", or "what are the judicial review grounds here". Fires in any jurisdiction once the public law framework is identified.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: clause-comparator
 description: Compares the same clause or provision across draft rounds, precedents, public agreements or a portfolio and reports what differs in wording and effect. Use for version-change requests and external clause benchmarking, including "what changed between drafts", "compare their indemnity with ours", "compare liability caps across these SaaS agreements", "what indemnity approach is most common in public SaaS agreements", "what is typical", "what is prevalent" or "is this market standard". External frequency claims require a disclosed multi-document sample, not one precedent. Distinct from contract-reviewer, which grades an agreement for risk; this stays neutral unless a side is given. Fires for any clause type in any commercial agreement.
 ---

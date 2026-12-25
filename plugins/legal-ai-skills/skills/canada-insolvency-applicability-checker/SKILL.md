@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-insolvency-applicability-checker
 description: "Canadian: Distinguish BIA bankruptcy/proposals, CCAA restructuring and provincial receivership/security questions; verify debtor eligibility, stays and court orders."
 ---

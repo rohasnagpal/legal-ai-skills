@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: tax-appeal-grounds-drafter
 description: Drafts grounds of appeal against an already-passed tax assessment or order — each ground tied to a specific part of the order, factual and legal grounds kept distinct, and procedural grounds such as limitation or natural justice raised prominently. Use this whenever a user wants to appeal a tax order — including phrasings like "draft grounds of appeal against this assessment order", "we want to challenge this GST demand order", "prepare an appeal against this disallowance", "draft the grounds for the tribunal", or "challenge this order for lack of a hearing". India-specific. Distinct from tax-assessment-reply-drafter, which responds before an order is passed — this challenges one that already has been. Fires for any appeal against an income tax, GST, or other tax assessment or order, at any appellate forum.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-arbitration-procedure-checker
 description: "Argentina: Distinguish domestic and international commercial arbitration; check seat, agreement, arbitrability, mandatory protections, court support, challenge and enforcement under the applicable instruments."
 ---

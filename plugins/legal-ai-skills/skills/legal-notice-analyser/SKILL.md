@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: legal-notice-analyser
 description: Analyses a legal notice received from another party — the allegations made, the legal basis asserted, the deadline and consequence of non-response, the evidence that would support or defeat each allegation, admissions to avoid in any reply, and an initial response strategy. Use this whenever a user has received a notice and wants it worked through before replying — including phrasings like "what is this notice actually alleging", "what's the legal basis for this demand", "what evidence do we need before we respond", "what should we be careful not to admit", or "assess this notice before we draft a reply". This is the analytical step before drafting — it does not produce the reply itself; hand off to notice-reply-drafter for that once the analysis is done. Fires for any received legal notice, demand, cease and desist, or regulatory notice, in any practice area.
 ---

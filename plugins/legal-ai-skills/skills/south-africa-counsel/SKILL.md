@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-counsel
 description: "South Africa jurisdiction counsel. Identify national, provincial and municipal rules, competent court/division and material dates. Consider constitutional rights, customary law and personal-law applicability on evidence; do not assume either from name or ethnicity. Select local practice skills and verify law with the responsible specialist."
 ---

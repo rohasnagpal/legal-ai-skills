@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: infringement-analyst
 description: >-
   Analyse alleged intellectual-property infringement element by element,

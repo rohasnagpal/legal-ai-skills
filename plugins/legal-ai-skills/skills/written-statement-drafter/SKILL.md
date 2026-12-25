@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: written-statement-drafter
 description: Drafts an Indian civil or commercial written statement with paragraph-specific admissions and denials, preliminary objections, affirmative defences, limitation analysis, and any properly supported set-off or counterclaim. Use for a defendant responding to a plaint. Do not use for arbitration defences, consumer replies or criminal pleadings.
 ---

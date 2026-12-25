@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-family-law-applicability-checker
 description: "New Zealand: Separate dissolution, parenting, relationship property, family violence and succession; verify Family Court jurisdiction and cross-border child issues."
 ---

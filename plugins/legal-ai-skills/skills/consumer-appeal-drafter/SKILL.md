@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: consumer-appeal-drafter
 description: Drafts an appeal or revision against an order of a consumer forum or commission, for the complainant or the opposite party — right of appeal and forum, limitation and condonation, any statutory pre-deposit, stay of execution, grounds tied to the order and record, and relief. Use when a user says "appeal the district consumer commission's order", "we lost the consumer case, can we appeal", "draft an appeal against this consumer award", or "how do we stay execution of the consumer order". Fires in any jurisdiction with consumer forums.
 ---

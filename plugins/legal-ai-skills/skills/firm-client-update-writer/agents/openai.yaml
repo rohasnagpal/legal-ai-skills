@@ -1,0 +1,4 @@
+interface:
+  display_name: "Client updates"
+  short_description: "Prepare and track firm client updates"
+  default_prompt: "Use $firm-client-update-writer to prepare client updates work and record review status."

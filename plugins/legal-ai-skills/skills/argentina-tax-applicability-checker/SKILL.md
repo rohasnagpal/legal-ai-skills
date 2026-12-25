@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: argentina-tax-applicability-checker
 description: "Argentina: Identify national, provincial/CABA and municipal taxes, responsible entities, nexus and relevant period; verify ARCA and local revenue instruments, treaty and withholding questions without inventing rates."
 ---

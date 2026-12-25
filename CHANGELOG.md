@@ -1,5 +1,28 @@
 # Changelog
 
+## 4.9.0 — 2026-12-25
+
+### Added
+
+- Fifteen practice operations skills, owned by the Managing Partner: website, marketing, social media, newsletters and webinars, enquiries, proposals and pricing, client onboarding, clients and matters, deadlines, billing, client updates, quality and security, library, tool room and records room.
+- A local practice records tool (`tools/practice-store.py`) with revision history, sourced deadlines, invoices and payment balances. It makes no network calls.
+- One compact entry point, `legal-firm-router`, with generated owner catalogues in `discovery-index/` that link every bundled skill. "Hello Rohas" and "Should I sue?" route directly to their own skills.
+
+### Changed
+
+- The 512 source skill files are now read on demand instead of being offered to the AI automatically, so that Codex no longer exceeds its skills budget. They remain bundled.
+- The README is now a short installation and overview page.
+- Release archives include the router, catalogues, tools and Claude plugin manifest. CI checks archive contents, catalogue coverage and the records tool.
+
+### Catalogue
+
+- 18 Specialist Lawyers, 15 Jurisdiction Counsel, 494 Legal Skills and 32 Workflows.
+
+### Limits
+
+- Practice operations skills prepare drafts and local records. Sending, publishing, scheduled reminders and payment collection need separately configured services.
+- Automatic routing was exercised in Codex on sampled requests before the final router wording. It has not yet been verified in a signed-in Claude Code session.
+
 ## 4.8.0 — 2026-12-07
 
 ### Added

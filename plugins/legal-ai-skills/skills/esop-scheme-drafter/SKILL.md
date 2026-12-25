@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: esop-scheme-drafter
 description: Drafts an employee stock option scheme document and individual grant letter template — eligibility, vesting, exercise mechanics, and leaver treatment — using only the parameters actually instructed and flagging tax-advantaged scheme qualification and regulatory approval requirements for verification rather than asserting them. Use this whenever a user wants an ESOP scheme or grant letters drafted — including phrasings like "draft our ESOP scheme document", "prepare a grant letter for this new hire's options", "draft the vesting and leaver terms for our option pool", or "set up our stock option plan documentation". Fires for any employee stock option scheme or individual grant, in any jurisdiction.
 ---

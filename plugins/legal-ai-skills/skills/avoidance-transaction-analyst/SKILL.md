@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: avoidance-transaction-analyst
 description: Analyses Indian insolvency transactions for preference, undervalue, extortionate credit and fraudulent or wrongful trading exposure. Use for RP or liquidator reviews, transaction audits, applications, defences, recoveries or resolution-plan diligence.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: forum-jurisdiction-analyst
 description: Analyses which forum and which jurisdiction's law could apply to a dispute, and what actually turns on the choice — substantive law, procedure, remedies, enforcement of judgment — checking any contractual forum-selection or arbitration clause first, and never asserting a jurisdictional rule or a forum's procedural practice from memory. Use this whenever a user needs a forum or jurisdiction question worked through — including phrasings like "which forum should we sue in", "does this jurisdiction clause actually bind us", "what changes if we litigate here versus there", or "can the defendant challenge jurisdiction on these facts". Fires for any dispute where the choice of forum or governing law is itself a live question, before or during litigation.
 ---

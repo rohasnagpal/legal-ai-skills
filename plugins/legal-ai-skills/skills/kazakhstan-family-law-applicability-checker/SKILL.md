@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-family-law-applicability-checker
 description: "Kazakhstan: Check national family and succession law, parties, residence, children, assets, protective relief and competent court; do not apply an AIFC commercial regime to family status."
 ---

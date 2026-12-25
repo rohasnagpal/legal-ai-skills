@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-regulatory-compliance-checker
 description: "Kazakhstan: Map activities, territory and legal entity to the competent national/local or AIFC regulator; verify licences, binding acts, reporting and sector restrictions. Do not extend AFSA permissions beyond their scope."
 ---

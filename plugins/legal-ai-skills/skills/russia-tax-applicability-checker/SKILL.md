@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: russia-tax-applicability-checker
 description: "Russian: Check taxpayer status, residence, source, tax period, federal/regional/local taxes, treaty status and current restrictions."
 ---

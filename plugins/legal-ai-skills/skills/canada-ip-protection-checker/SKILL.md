@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-ip-protection-checker
 description: "Canadian: Distinguish federal patent, trademark and copyright rights from provincial contractual remedies and Quebec moral-rights/assignment terminology; verify CIPO records."
 ---

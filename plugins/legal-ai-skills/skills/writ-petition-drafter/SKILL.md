@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: writ-petition-drafter
 description: Drafts a writ petition before an Indian High Court or the Supreme Court — choosing the writ (certiorari, mandamus, prohibition, quo warranto, habeas corpus), confirming maintainability against the State or an authority, territorial jurisdiction, the alternative-remedy question, delay, the fundamental or legal right infringed, grounds, interim relief and prayers, with the synopsis, list of dates and annexures. Use when a user says "draft a writ petition", "challenge this order in the High Court", "file a mandamus to compel the authority", or "draft a habeas corpus petition". India-specific. Fires for writ petitions in India; public interest petitions use pil-drafter.
 ---

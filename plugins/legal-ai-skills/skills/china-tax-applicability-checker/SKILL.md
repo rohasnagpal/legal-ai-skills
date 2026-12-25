@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-tax-applicability-checker
 description: "Chinese: Check taxpayer, residence, source, tax period, VAT and income taxes, local implementation and treaty applicability."
 ---

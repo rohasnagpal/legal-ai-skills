@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: regulatory-filing-preparer
 description: >-
   Prepare periodic and event-driven regulatory returns, reports, notifications,

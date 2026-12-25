@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-private-company-governance-reviewer
 description: "Review governance, ownership evidence and transaction authority for a US private company under its identified State and entity law. Use for private-company diligence; SEC reporting is a separate task."
 ---

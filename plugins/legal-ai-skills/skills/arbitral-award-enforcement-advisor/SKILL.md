@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: arbitral-award-enforcement-advisor
 description: Advises on recognition, challenge resistance and enforcement of an arbitral award in India, distinguishing domestic, India-seated international commercial and foreign awards. Use when the award, seat, debtor assets, challenge status and relevant dates are available.
 ---

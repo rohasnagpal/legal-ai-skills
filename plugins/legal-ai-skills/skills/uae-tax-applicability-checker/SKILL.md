@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: uae-tax-applicability-checker
 description: "UAE: Verify federal corporate tax, VAT and excise scope, residence, free-zone treatment and FTA dispute channels; do not equate free-zone status with exemption."
 ---

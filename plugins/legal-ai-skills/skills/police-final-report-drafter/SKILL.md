@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: police-final-report-drafter
 description: "Draft Indian police chargesheets or closure reports from the full investigation record with contrary evidence and procedural gaps visible. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

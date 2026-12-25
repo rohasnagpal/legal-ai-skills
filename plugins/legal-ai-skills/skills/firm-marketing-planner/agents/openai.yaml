@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing"
+  short_description: "Prepare and track firm marketing"
+  default_prompt: "Use $firm-marketing-planner to prepare marketing work and record review status."

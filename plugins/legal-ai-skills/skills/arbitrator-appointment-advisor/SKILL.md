@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: arbitrator-appointment-advisor
 description: Maps the contractual, institutional, and statutory process for constituting an arbitral tribunal and assesses arbitrator qualifications, eligibility, independence, impartiality, disclosures, challenges, vacancies, and replacement. Use when a user asks how to appoint an arbitrator, whether a nomination mechanism is valid, whether a candidate has a conflict, what happens when the other side refuses to appoint, or how to challenge or replace an arbitrator. Use for appointment mechanics and candidate risk, not for drafting the merits of the dispute.
 ---

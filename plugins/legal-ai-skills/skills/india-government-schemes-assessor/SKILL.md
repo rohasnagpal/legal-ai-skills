@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: india-government-schemes-assessor
 description: "Discover and assess Indian central, State and UT government schemes, subsidies and incentives; prepare applications, compliance plans and rejection/recovery analysis."
 ---

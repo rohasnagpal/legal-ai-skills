@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-employment-law-applicability-checker
 description: "New Zealand: Distinguish employee/contractor status, good-faith duties, personal grievance and bargaining questions; identify mediation, Authority or Court routes."
 ---

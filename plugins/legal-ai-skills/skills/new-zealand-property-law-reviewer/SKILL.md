@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-property-law-reviewer
 description: "New Zealand: Verify land title, Māori land status, unit titles, tenancy, planning and overseas investment consent where applicable."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-companies-compliance-checker
 description: "Chinese: Check Company Law entity form, registration, capital duties, governance and foreign-investment access and approval rules."
 ---

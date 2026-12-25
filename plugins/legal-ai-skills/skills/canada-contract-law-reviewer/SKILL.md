@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: canada-contract-law-reviewer
 description: "Canadian: Identify Quebec civil-law versus common-law contract rules, consumer coverage, language requirements and province-specific mandatory protections."
 ---

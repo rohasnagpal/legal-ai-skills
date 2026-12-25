@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-contract-law-reviewer
 description: "South African: Assess common-law requirements, constitutional/public-policy constraints, consumer and credit applicability, penalties and enforceability."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cybercrime-complaint-triage
 description: "Triage Indian cybercrime complaints, prioritise lawful preservation and build an initial transaction and digital-evidence inventory. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-counsel
 description: "China jurisdiction counsel. Confirm whether the matter concerns mainland PRC, Hong Kong, Macao or Taiwan; this module covers mainland PRC only. Identify province, municipality, special-zone rules and material dates. Route separate legal systems through the Managing Partner without importing mainland law. Verify authoritative Chinese text and translation status. Select local practice skills and verify law with the responsible specialist."
 ---

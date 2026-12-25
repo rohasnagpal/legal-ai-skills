@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-companies-compliance-checker
 description: "Irish: Verify Companies Act entity form, CRO filings, directors’ duties, beneficial ownership and transaction approvals; consider EU and competition overlays."
 ---

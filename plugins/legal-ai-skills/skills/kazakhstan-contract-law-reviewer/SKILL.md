@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: kazakhstan-contract-law-reviewer
 description: "Kazakhstan: Verify the national Civil Code or applicable AIFC contract framework, authority, mandatory protections, terms, remedies, governing law and forum; do not assume English-law principles govern a national contract."
 ---

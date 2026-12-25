@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: succession-advisor
 description: Maps Indian testamentary or intestate succession, heirs, estate shares and required process from verified family and asset facts. Use after a death to assess inheritance, wills, nominations, probate, succession certificates, administration or estate disputes.
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: contract-drafter
 description: Drafts a complete contract from a term sheet, negotiated heads or plain instructions — parties, recitals, definitions, operative clauses, schedules and boilerplate — in a specified posture and matched to a supplied or requested precedent. Covers any commercial agreement type directly, and via specialist references, MOUs/letters of intent/heads of terms/term sheets (binding vs non-binding architecture) and SaaS terms of service/customer agreements. Use for "draft a services agreement", "turn this term sheet into a contract", "prepare an NDA", "draft an SPA from our template", "draft an MOU for this joint venture", "draft our SaaS terms of service", or requests to draft using public agreements, model forms or market examples. When external precedents are requested, it searches the plugin's listed contract sources before generic websites. Distinct from contract-reviewer, which analyses an existing agreement. Fires for any commercial agreement type.
 ---

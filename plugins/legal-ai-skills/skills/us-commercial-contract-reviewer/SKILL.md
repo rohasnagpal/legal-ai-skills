@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-commercial-contract-reviewer
 description: "Review a US commercial agreement from the represented party\u2019s perspective using the identified governing State, transaction type and mandatory-law context. Use for risk analysis, redlines and deal consents."
 ---

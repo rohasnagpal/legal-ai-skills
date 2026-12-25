@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: transaction-tracer
 description: >-
   Reconstruct flows of funds across bank accounts, ledgers, entities,

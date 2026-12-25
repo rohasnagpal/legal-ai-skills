@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-contract-law-reviewer
 description: "Irish: Verify Irish contract law, statutory consumer protections and applicable EU instruments; assess choice of law and forum separately."
 ---

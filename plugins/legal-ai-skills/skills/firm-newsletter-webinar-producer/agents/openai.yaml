@@ -1,0 +1,4 @@
+interface:
+  display_name: "Newsletter and webinars"
+  short_description: "Prepare and track firm newsletter and webinars"
+  default_prompt: "Use $firm-newsletter-webinar-producer to prepare newsletter and webinars work and record review status."

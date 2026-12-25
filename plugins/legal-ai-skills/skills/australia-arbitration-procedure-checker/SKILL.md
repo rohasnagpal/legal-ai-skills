@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: australia-arbitration-procedure-checker
 description: "Determine whether the International Arbitration Act or relevant state or territory commercial arbitration legislation applies, verifying scope and exclusions. Use for Australian arbitration procedure checker matters. The clause names an Australian arbitration institution but omits the seat. Assess applicable arbitration law."
 ---

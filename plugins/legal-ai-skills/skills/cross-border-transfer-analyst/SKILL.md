@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: cross-border-transfer-analyst
 description: >-
   Analyse cross-border personal-data transfers, remote access, hosting, support,

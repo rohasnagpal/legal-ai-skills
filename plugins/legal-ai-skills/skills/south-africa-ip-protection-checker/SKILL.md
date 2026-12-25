@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: south-africa-ip-protection-checker
 description: "South African: Check CIPC registration, copyright ownership, passing-off and infringement remedies; identify territorial rights and evidential basis for enforcement."
 ---

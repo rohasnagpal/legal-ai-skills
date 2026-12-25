@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: compensation-quantifier
 description: Builds a compensation or damages claim head by head, using only the figures actually supplied, showing the arithmetic and flagging any head that is claimed without a supporting figure. Use this whenever a user wants a claim quantified rather than assessed on the merits — including phrasings like "work out what we can claim for this defective product", "quantify the compensation head by head", "add up the loss including refund, replacement cost and mental agony", "build the damages claim from these receipts", or "what does this claim total if we include litigation costs". This is a quantification tool, not a merits assessment — it does not decide whether the underlying claim succeeds; pair it with deficiency-analyst or product-liability-analyst for that. Fires for any compensation or damages claim, consumer or otherwise, wherever loss needs to be built up head by head from supplied figures.
 ---

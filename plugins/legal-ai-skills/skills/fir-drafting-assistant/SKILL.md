@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: fir-drafting-assistant
 description: "Prepare an Indian police FIR narrative draft from the actual complaint, keeping allegations, quotations and missing particulars distinct. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

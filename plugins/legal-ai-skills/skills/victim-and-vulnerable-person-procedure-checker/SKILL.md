@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: victim-and-vulnerable-person-procedure-checker
 description: "Check Indian police procedures for victims and vulnerable people, including safeguarding, accommodations and sensitive communications. Use for police-side work in India; confirm jurisdiction, lawful authority and source records before substantive drafting or analysis."
 ---

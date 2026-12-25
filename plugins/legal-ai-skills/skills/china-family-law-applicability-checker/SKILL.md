@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: china-family-law-applicability-checker
 description: "Chinese: Check marriage, divorce, parenting, maintenance, succession and cross-border recognition under applicable Civil Code and procedural rules."
 ---

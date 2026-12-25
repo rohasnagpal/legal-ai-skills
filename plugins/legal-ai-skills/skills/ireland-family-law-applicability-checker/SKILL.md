@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: ireland-family-law-applicability-checker
 description: "Irish: Separate divorce, judicial separation, civil partnership/cohabitation, guardianship, maintenance and succession; verify Irish/EU jurisdiction and recognition."
 ---

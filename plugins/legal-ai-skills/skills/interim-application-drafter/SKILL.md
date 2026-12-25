@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: interim-application-drafter
 description: >-
   Draft evidence-backed applications for interim injunctions, stays,

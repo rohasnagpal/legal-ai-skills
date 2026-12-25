@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-privacy-law-applicability-checker
 description: Maps potentially applicable US federal, State and sectoral privacy and data-security laws to an identified entity, data set and processing activity. Use before compliance or incident analysis; do not describe one State's rule as a national standard.
 ---

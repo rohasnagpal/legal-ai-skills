@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: us-state-law-research-planner
 description: Builds an official-source-first research plan for a specified US State, issue, court and material date. Use when State statutes, regulations, cases, local rules or historical law must be found and verified; do not use until the relevant State is known.
 ---

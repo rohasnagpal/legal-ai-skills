@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: conflict-checker
 description: >-
   Run structured, confidentiality-preserving legal conflict checks across

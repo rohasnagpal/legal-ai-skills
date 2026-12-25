@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: new-zealand-insolvency-applicability-checker
 description: "New Zealand: Distinguish corporate liquidation, voluntary administration, receivership and individual insolvency; verify statutory demands, voidable transactions and security priorities."
 ---

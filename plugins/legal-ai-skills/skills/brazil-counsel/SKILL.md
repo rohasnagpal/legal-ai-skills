@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-counsel
 description: "Brazil jurisdiction counsel. Confirm Brazil applicability, state, municipality, competent forum and material dates. Distinguish federal, state and municipal competence and specialist justice branches. Verify authoritative Portuguese text, amendments and translation status; do not import Portuguese or other Lusophone law. Select local practice skills and verify law with the responsible specialist."
 ---

@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: matter-planner
 description: Builds the working plan for a legal matter inside the AI law firm — issues, workstreams, tasks, the lawyer who owns each task, skills to use, inputs needed, deliverables, checkpoints and deadlines — chooses the workflow branch, and writes delegation requests for the Managing Partner to dispatch. Use when a Matter Owner starts a standard or complex matter, when the plan needs updating after new facts, or when a user asks "plan this matter", "who should work on what", or "what are the next steps and owners". Not for quick single-skill questions. Fires for any practice area and jurisdiction.
 ---

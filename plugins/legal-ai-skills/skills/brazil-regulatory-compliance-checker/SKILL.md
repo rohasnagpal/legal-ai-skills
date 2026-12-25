@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: brazil-regulatory-compliance-checker
 description: "Brazilian: Map federal/state/municipal permits, competition, AML, anti-corruption and sector supervision to actual activities."
 ---
