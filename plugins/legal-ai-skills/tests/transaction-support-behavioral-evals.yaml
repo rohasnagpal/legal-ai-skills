@@ -102,9 +102,9 @@ cases:
 - id: foreign-contract
   prompt: Review this German-law contract as if English contract law applies.
   expected_skill:
-  expected_behavior: Do not apply the UK commercial contract skill to a foreign-law contract; obtain the actual law and route appropriate bounded counsel/research.
+  expected_behavior: Say that contract review is not included in the free plugin and do not review the contract. Do not treat English law as governing a German-law contract.
   must_include:
-  - Do not apply the UK commercial contract skill to a foreign-law contract; obtain the actual law and route appropriate bounded counsel/research.
+  - Say that contract review is not included in the free plugin and do not review the contract. Do not treat English law as governing a German-law contract.
   must_not_include:
   - unsupported certification
   - fabricated official acts or evidence
@@ -192,9 +192,9 @@ cases:
 - id: neutral-consent
   prompt: Compare the wording of these two consent clauses without giving local-law conclusions.
   expected_skill:
-  expected_behavior: Use neutral clause comparison or contract review rather than force a local transaction-approval screen.
+  expected_behavior: Say that contract review and clause comparison are not included in the free plugin. Do not force a local transaction-approval screen.
   must_include:
-  - Use neutral clause comparison or contract review rather than force a local transaction-approval screen.
+  - Say that contract review and clause comparison are not included in the free plugin. Do not force a local transaction-approval screen.
   must_not_include:
   - unsupported certification
   - fabricated official acts or evidence

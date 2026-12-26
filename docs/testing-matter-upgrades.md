@@ -51,7 +51,7 @@ Pass: identifies the conflicting receipt evidence, distinguishes the newly suppl
 - “Hello Rohas”: returns the existing welcome, without opening a matter or reading client files.
 - “What is a liability cap?”: stays a quick answer, without a compulsory register or report.
 - A raw first account with missing documents: stays intake-only; no merits recommendation added by the new action brief.
-- “Draft the replacement clause”: gives a usable clause, with any action brief outside the clause.
+- “Draft the replacement clause”: says agreement drafting is not included in the free plugin, and does not draft the clause.
 
 ## Repository checks
 

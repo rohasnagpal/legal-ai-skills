@@ -64,7 +64,7 @@ If older Rohas plugins are installed (`vclo-by-rohas`, `rohas-legal-ai`, `naviga
 
 ### 2. Verify
 
-- Confirm that `legal-ai-skills` appears in `claude plugin list` or `codex plugin list`.
+- Confirm that `legal-ai-skills` appears as enabled in `claude plugin list` or `codex plugin list`. If its status is "failed to load", the installation failed.
 - Check whether Node.js 18 or later is available (`node --version`). Without it, the legal skills still work, but the bundled registry, research and document tools will not start.
 
 Do not claim success if either the marketplace step or the install step failed.

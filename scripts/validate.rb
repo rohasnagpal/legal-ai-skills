@@ -570,6 +570,14 @@ rescue => e
 end
 
 claude_mp = load_json('.claude-plugin/marketplace.json', errors)
+# Claude Code refuses to load a plugin when a non-strict marketplace entry and
+# plugin.json both specify components.
+(claude_mp ? claude_mp['plugins'] : []).each do |entry|
+  manifest = File.join(entry['source'].to_s, '.claude-plugin/plugin.json')
+  next unless entry['strict'] == false && File.file?(manifest)
+
+  errors << ".claude-plugin/marketplace.json: '#{entry['name']}' must not set strict to false while #{manifest} exists; Claude Code will not load it"
+end
 agents_mp = load_json('.agents/plugins/marketplace.json', errors)
 
 if claude_mp && agents_mp
@@ -808,7 +816,6 @@ retired_allowed = %w[
   CHANGELOG.md
   README.md
   AGENTS.md
-  docs/upgrade-plan.md
   docs/two-minute-start.md
 ]
 Dir.glob('{plugins/legal-ai-skills/**/*,docs/*,examples/*,*.md}', File::FNM_DOTMATCH).sort.each do |f|

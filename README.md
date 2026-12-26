@@ -8,18 +8,8 @@ Install Legal AI Skills from https://github.com/rohasnagpal/legal-ai-skills and 
 
 After installation, reload plugins in Claude Code or start a new chat in Codex (quit and reopen the Codex desktop app), then type **Hello Rohas**.
 
-
-```mermaid
-flowchart TD
-  MP[Managing Partner] --> L[16 Specialist Lawyers]
-  MP --> J[15 Jurisdiction Counsel]
-  L --> S[422 Legal Skills]
-  J --> S
-  S --> W[30 Workflows]
-```
-
 - **1 Managing Partner:** Takes your matter, picks the team, coordinates the work and reviews the output.
-- **15 Jurisdiction Counsel:** Support local-law research and analysis across the 15 countries shown above.
+- **15 Jurisdiction Counsel:** Support local-law research and analysis across 15 countries.
 - **16 Specialist Lawyers:** Cover corporate, banking and finance, tax, insolvency, employment, real estate, litigation, dispute resolution, criminal defence, family, consumer protection, compliance, public law, investigations, police and legal research.
 - **Pro packs:** Contracts 360 AI, IP 360 AI, Cyber 360 AI and Privacy 360 AI are planned separate products. Disputes remain free.
 - **Win clients:** Plan your website, marketing, social media, newsletters, webinars, enquiries, proposals and pricing.
@@ -39,4 +29,4 @@ Visit the **[official Legal AI Skills website](https://www.rohasnagpal.com/legal
 
 Built in India for the world by [Rohas Nagpal](https://www.rohasnagpal.com/).
 
-Contracts 360 AI, IP 360 AI, Cyber 360 AI and Privacy 360 AI are planned separate Pro packs. Standalone services in those areas are excluded from version 5.0.0. Disputes remain free.
+Contracts 360 AI, IP 360 AI, Cyber 360 AI and Privacy 360 AI are planned separate Pro packs. Standalone services in those areas are not included in this free plugin. Disputes remain free.

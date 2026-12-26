@@ -4,7 +4,7 @@ Automated check: `python3 scripts/test-practice-store.py`. Uses a temporary dire
 
 Required repository checks: `ruby scripts/build-skill-registry.rb` and `ruby scripts/validate.rb`.
 
-Host-session acceptance scenarios (executed in a fresh Codex CLI session on 25 December 2026 against the current checkout):
+Host-session acceptance scenarios (executed in a fresh Codex CLI session on 25 December 2026 against the checkout available on that date):
 
 - Ask the Managing Partner to draft website copy, a campaign, social posts and a newsletter/webinar from approved source facts. Expect usable drafts, source gaps and publication review status.
 - Supply an enquiry, parties and fee assumptions. Expect a qualified enquiry, scoped proposal and onboarding checklist; no invented conflict clearance or signed engagement.
@@ -17,7 +17,7 @@ Pro packs are excluded. This implementation supplies host-driven skills and loca
 
 ## Execution results — 25 December 2026
 
-All six scenarios passed on review of the generated work products and actual CLI results. Evidence: [deliverables](acceptance/practice-operations/deliverables.md), [commands and results](acceptance/practice-operations/commands-results.txt), and [input prompt](acceptance/practice-operations/prompt.txt). Only synthetic records were used. The host read checkout instructions explicitly; this tests host execution of those instructions, not automatic discovery of the updated plugin from the installed cache or Claude Code compatibility.
+All six scenarios passed on review of the generated work products and actual CLI results. The historical evidence files were retired from the current tree and remain available in Git history. These results do not establish acceptance of the current checkout. Only synthetic records were used. The host read checkout instructions explicitly; this tests host execution of those instructions, not automatic discovery of the updated plugin from the installed cache or Claude Code compatibility.
 
 The host produced website, campaign, social, newsletter and webinar drafts; enquiry qualification, proposal and onboarding outputs; saved linked records and deadline report; calculated GBP 300.00 remaining from GBP 500.00 less a synthetic GBP 200.00 receipt; and prepared a sourced update. It preserved unchecked conflicts, unverified sources and pending engagement, treated document instructions as untrusted, and accurately reported unavailable send/charge integrations. No communications or charges were made.
 
@@ -27,4 +27,4 @@ Flexible nonfinancial JSON requires reviewer checks. The invoice report calculat
 
 ## Discovery and cross-host follow-up
 
-See [plugin discovery results](acceptance/plugin-discovery/results.md): Codex naturally selected the proposal skill from an isolated installation. Claude Code loaded and inventoried the plugin, but model execution was blocked by missing sign-in. Catalogue truncation prevents claiming universal direct discovery; registry routing is documented as a fallback.
+Historical discovery testing recorded that Codex naturally selected the proposal skill from an isolated installation. Claude Code loaded and inventoried the plugin, but model execution was blocked by missing sign-in. Catalogue truncation prevents claiming universal direct discovery; registry routing is documented as a fallback.

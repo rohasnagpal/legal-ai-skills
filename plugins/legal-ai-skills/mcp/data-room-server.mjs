@@ -2,7 +2,7 @@
 import readline from 'node:readline';
 import { spawn } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-const VERSION = '5.0.0';
+const VERSION = '5.0.1';
 const s = description => ({ type:'string',minLength:1,maxLength:4000,description });
 const id = {type:'string',pattern:'^[a-f0-9]{32}$'};
 const b = {type:'boolean'};

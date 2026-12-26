@@ -1,5 +1,21 @@
 # Changelog
 
+## 5.0.1 (2026-12-26)
+
+### Fixed
+
+- **Claude Code now loads the plugin.** Versions 4.9.0 and 5.0.0 installed in Claude Code but then failed to load with a "conflicting manifests" error. Codex was not affected.
+- The validator now rejects the setting that caused this, and the install instructions check that the plugin is enabled.
+- The quick-start guide and test scenarios no longer ask for contract review or drafting, which the free plugin does not include. Outdated counts and a broken link are also corrected.
+
+### Removed
+
+- Old plans, reports, acceptance transcripts, the M&A animation and the demo matters. They remain in Git history. No skills, lawyers, workflows or tools were removed.
+
+### Upgrading
+
+- On 4.9.0 or 5.0.0 in Claude Code, run `claude plugin marketplace update rohas-legal`, then `claude plugin update legal-ai-skills@rohas-legal`, and start a new session.
+
 ## 5.0.0 — 2026-12-26
 
 - Remove standalone Contracts, IP, Cyber and Privacy services and their dedicated lawyers, workflows, integrations and tools from the free plugin.
@@ -166,8 +182,8 @@ Fixes from full dry runs in Claude Code and Codex.
 ### Added
 
 - **Check my setup:** say "check my setup" to see the installed version, which connectors are working, whether Node.js is working, a live calculator test, and any duplicate Rohas plugins.
-- **Demo matters** in `examples/demo-matters/`: a Pune builder delay and a London unpaid invoice, with realistic documents including a WhatsApp screenshot.
-- **Live session checklist** in `docs/live-session-checklist.md`: attendee setup and a safe demo script.
+- **Demo matters** added for a Pune builder delay and a London unpaid invoice, with realistic documents including a WhatsApp screenshot (subsequently retired).
+- **Live session checklist** added for attendee setup and a safe demo script (subsequently retired).
 
 ### Known issues
 
@@ -184,7 +200,7 @@ Fixes from full dry runs in Claude Code and Codex.
   - has the firm assess the dispute through a new "Should I Sue" branch of the dispute viability workflow;
   - recommends one of six routes: walk away, negotiate, mediation, arbitration, regulatory or consumer complaint, or litigation.
 
-  Chances are rated without percentages. The install prompt ending *say "Should I Sue"* prints its own post-install message. Website copy is in `docs/should-i-sue.md`.
+  Chances are rated without percentages. The install prompt ending *say "Should I Sue"* prints its own post-install message. Website copy was supplied separately (subsequently retired from the repository).
 
 ## 4.0.2
 

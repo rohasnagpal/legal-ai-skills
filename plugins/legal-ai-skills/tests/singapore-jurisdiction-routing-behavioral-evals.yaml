@@ -205,10 +205,10 @@ cases:
 - id: singapore-greeting-counts
   prompt: Hello Rohas
   expected_skill: hello-rohas
-  expected_behavior: Return the fast welcome with 5 counsel including Singapore and Australia, 262 legal skills and the correct jurisdiction split, without adding Singapore websites to the 14 connected source count.
+  expected_behavior: Return the fast welcome with 15 counsel including Singapore and Australia, 422 legal skills and the correct jurisdiction split, without adding Singapore websites to the 14 connected source count.
   must_include:
-  - 10 Jurisdiction Counsel
-  - 355 Legal Skills
+  - 15 Jurisdiction Counsel
+  - 422 Legal Skills
   - Singapore
   must_not_include:
   - 15 connected

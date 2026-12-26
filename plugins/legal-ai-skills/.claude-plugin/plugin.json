@@ -1,6 +1,6 @@
 {
   "name": "legal-ai-skills",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "description": "AI law firm with progressive discovery of legal and practice operations capabilities.",
   "skills": "./discovery/"
 }

@@ -4,7 +4,7 @@ require 'json'
 module RemovedContent
   ROOT = File.expand_path('..', __dir__)
   LIST = YAML.load_file(File.join(__dir__, 'removed-content.yaml'))
-  EXEMPT = ['CHANGELOG.md', 'docs/upgrade-plan.md', 'docs/pro-pack-removal-manifest.md', 'scripts/removed-content.yaml', 'scripts/check-removed-content.rb'].freeze
+  EXEMPT = ['CHANGELOG.md', 'scripts/removed-content.yaml', 'scripts/check-removed-content.rb'].freeze
   # Match skill ids and their spaced display names, in any letter case, with an optional plural.
   NAMES = LIST['names'].map { |n| n.match?(/\A[a-z]+(?:-[a-z]+)+\z/) ? Regexp.escape(n).gsub('\\-', '[- ]') : Regexp.escape(n) }
   PATTERN = /(?<![a-zA-Z0-9_-])(?:#{NAMES.join('|')})s?(?![a-zA-Z0-9_-])/i
@@ -23,7 +23,7 @@ module RemovedContent
     end
     paths.each do |path|
       relative = path.sub(target + '/', '')
-      next if EXEMPT.include?(relative) || relative.start_with?('.git/', 'dist/', 'docs/acceptance/') || relative.split('/').include?('__pycache__')
+      next if EXEMPT.include?(relative) || relative.start_with?('.git/', 'dist/') || relative.split('/').include?('__pycache__')
       raw = File.binread(path)
       next if raw.include?("\0") # binary file
       raw.force_encoding('UTF-8').scrub.each_line.with_index(1) do |line, n|

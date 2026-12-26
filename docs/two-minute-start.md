@@ -28,7 +28,7 @@ For regular GovInfo use, get a free api.data.gov key and set `GOVINFO_API_KEY` b
 
 **Coming from vCLO?** Uninstall the older Rohas plugins first (`vclo-by-rohas`, `rohas-legal-ai`, `navigator`, `privacy`), so skills and connectors don't load twice.
 
-**Updating later?** Paste `Update Legal AI Skills from https://github.com/rohasnagpal/legal-ai-skills` into Claude Code or Codex, or see [Updating to a New Version](../README.md#updating-to-a-new-version).
+**Updating later?** Paste `Update Legal AI Skills from https://github.com/rohasnagpal/legal-ai-skills` into Claude Code or Codex, or follow the [update steps](../AGENTS.md#updating-an-existing-installation).
 
 ## 2. Meet your firm
 
@@ -38,7 +38,7 @@ Start a new session (in Claude Code you can run `/reload-plugins` instead; in th
 Hello Rohas
 ```
 
-You'll see your firm: the Managing Partner, 16 Specialist Lawyers, India, US, UK, Singapore and Australia Counsel, the skill and workflow counts, and which research sources are connected in this session.
+You'll see your firm: the Managing Partner, 16 Specialist Lawyers, 15 Jurisdiction Counsel, the skill and workflow counts, and which research sources are connected in this session.
 
 ## 3. Bring a matter
 
@@ -52,6 +52,6 @@ Tell the firm:
 
 Example:
 
-> We represent the customer under Indian law. Review this SaaS agreement, rank the five most important risks, draft replacement wording and prepare fallback negotiation positions. The agreement and security schedule are attached.
+> We represent the supplier under Indian law. Our customer has not paid three invoices and says the work was defective. Assess our claim, list the evidence gaps and draft a demand notice. The agreement, invoices and emails are attached.
 
 The Managing Partner checks the jurisdiction with the relevant counsel, appoints a Specialist Lawyer as Matter Owner, brings in other lawyers where needed, reviews the result and returns one work product, with gaps and verification status marked. Simple questions go straight to the one skill that answers them.

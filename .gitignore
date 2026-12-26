@@ -1,6 +1,5 @@
 /dist/
 .DS_Store
-/examples/demo-matters/vertexpay/
 
 # Local data-room content and Python caches are never release assets.
 __pycache__/
