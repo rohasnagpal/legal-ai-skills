@@ -1,13 +1,13 @@
 ---
 name: new-zealand-counsel
-description: Supplies New Zealand law, procedure and authority verification across all 17 specialist practice areas.
+description: Supplies New Zealand law, procedure and authority verification across all 15 specialist practice areas.
 ---
 
 # New Zealand Counsel
 
 ## Purpose
 
-Supply the local-law layer across all 17 specialist areas and privacy; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
+Supply the local-law layer across all 15 specialist areas and regulatory compliance; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
 
 Read [operating rules](../jurisdictions/new-zealand/operating-rules.md), [sources](../jurisdictions/new-zealand/authoritative-sources.md), [integrations](../jurisdictions/new-zealand/integrations.md) and [skill map](../jurisdictions/new-zealand/skill-map.yaml).
 

@@ -27,9 +27,9 @@ The Matter Owner records the branch for each market. Do not equate an absent mod
 
 The [Compliance Lawyer](../agents/compliance-lawyer.md) normally leads. The Managing Partner may appoint the [Corporate Lawyer](../agents/corporate-lawyer.md) where establishment or transaction structure determines the outcome. Only the Managing Partner starts lawyers under the [lawyer operating model](../assets/firm/lawyer-operating-model.md).
 
-Request available jurisdiction counsel for intake and local-law review. Where none exists, the [Legal Research Lawyer](../agents/legal-research-lawyer.md) researches official sources with the relevant specialists; explicitly disclose the absence of maintained local coverage without inventing counsel or adding a country module. Request Tax, Contracts, Employment, IP and other specialists only where relevant. AI jurisdiction counsel review is not independent qualified local professional verification.
+Request available jurisdiction counsel for intake and local-law review. Where none exists, the [Legal Research Lawyer](../agents/legal-research-lawyer.md) researches official sources with the relevant specialists; explicitly disclose the absence of maintained local coverage without inventing counsel or adding a country module. Request Tax, Employment and other specialists only where relevant. AI jurisdiction counsel review is not independent qualified local professional verification.
 
-Use [regulatory-applicability-analyst](../skills/regulatory-applicability-analyst/SKILL.md), [comparative-analyst](../skills/comparative-analyst/SKILL.md), [cross-border-transfer-analyst](../skills/cross-border-transfer-analyst/SKILL.md), [deal-structure-analyst](../skills/deal-structure-analyst/SKILL.md), [contract-reviewer](../skills/contract-reviewer/SKILL.md) and [obligations-extractor](../skills/obligations-extractor/SKILL.md) as needed. Use mapped local skills only within their jurisdiction gates.
+Use [regulatory-applicability-analyst](../skills/regulatory-applicability-analyst/SKILL.md), [comparative-analyst](../skills/comparative-analyst/SKILL.md), [deal-structure-analyst](../skills/deal-structure-analyst/SKILL.md) as needed. Use mapped local skills only within their jurisdiction gates.
 
 ## Helpful capability categories
 
@@ -39,7 +39,7 @@ Use [legal research](../integrations/legal-research.md), [document sources](../i
 
 1. Confirm the business model, target list, relevant dates and launch decisions. Distinguish client-provided facts, document-supported facts, assumptions and analysis.
 2. Build a jurisdiction and issue coverage map. Include home-country outbound obligations and host-country requirements where applicable; identify territorial triggers, relevant local units and applicable supranational regimes without blending them.
-3. Assign the same research questions to each market: market access and foreign ownership; establishment and registration; licences and regulatory restrictions; data protection and international transfers; tax nexus, registration, indirect taxes, withholding and treaty questions; employment and immigration; consumer and sector obligations; IP and contractual requirements. Mark irrelevant categories with a sourced or factual reason, and distinguish unresearched categories from inapplicable ones.
+3. Assign the same research questions to each market: market access and foreign ownership; establishment and registration; licences and regulatory restrictions; flag data protection and transfers as outside scope; tax nexus, registration, indirect taxes, withholding and treaty questions; employment and immigration; consumer and sector obligations; flag IP and general commercial agreement requirements as outside scope. Mark irrelevant categories with a sourced or factual reason, and distinguish unresearched categories from inapplicable ones.
 4. Research each material proposition under the shared research protocol. Retrieve authoritative text, record pinpoints, applicable version, commencement, access date and limitations. For markets without maintained modules, identify official legislatures, gazettes, courts and responsible regulators before drawing conclusions. Verify original-language text and translation status where material.
 5. Analyse each issue against the actual operating model. Distinguish binding law from guidance, black-letter requirements from inference, and legal requirements from commercial recommendations. Identify contrary authority, unsettled interpretations and facts on which the answer depends.
 6. Consolidate using the Comparative Analyst. Preserve jurisdiction-specific rules and comparable categories. Explain material differences only where the sources support them; do not rank markets without user-requested criteria and sufficient evidence.
@@ -76,3 +76,7 @@ Provide:
 ## Fallback behaviour
 
 If a country lacks a module, continue bounded official-source research and disclose the coverage limitation. If one country's sources fail, deliver supported findings for the others and leave explicit gaps for that country. Without live research or adequate supplied authorities, organise the facts, issue matrix and verification questions; mark legal conclusions **UNVERIFIED — LIVE LEGAL RESEARCH UNAVAILABLE** rather than completing the comparison from memory. Missing material facts yield conditional alternatives or a precise clarification request, not an invented business model or launch clearance.
+
+## Scope limits
+
+Contracts, IP, Cyber and Privacy standalone services are not included. Identify excluded issues as flags only, without undertaking their review, drafting or compliance work. Contract claims and defences, ordinary evidence, confidentiality and lawful-access safeguards remain in scope.

@@ -29,7 +29,7 @@ The Managing Partner asks for one of two modes. Follow the [lawyer operating mod
 
 For a cross-border matter, each counsel covers only its own jurisdiction. The Managing Partner reconciles them.
 
-**Coverage.** UK Counsel is a scoped module with 10 UK-specific skills. Neutral skills carry most UK work. Say so in every intake assessment, and flag Scottish and Northern Irish matters where coverage is thinner.
+**Coverage.** UK Counsel is a scoped module with 7 UK-specific skills. Neutral skills carry most UK work. Say so in every intake assessment, and flag Scottish and Northern Irish matters where coverage is thinner.
 
 ## Inputs
 
@@ -81,5 +81,3 @@ Use the following task-specific skills with the owning specialist; dispatch requ
 
 - [UK Transaction Approvals Screener](../skills/uk-transaction-approvals-checker/SKILL.md) — specialist: Compliance Lawyer.
 - [UK Business-Transfer Employment Reviewer](../skills/uk-business-transfer-employment-reviewer/SKILL.md) — specialist: Employment Lawyer.
-- [UK Commercial Contract Reviewer](../skills/uk-commercial-contract-reviewer/SKILL.md) — specialist: Contracts Lawyer.
-- [UK IP Ownership Diligence Checker](../skills/uk-ip-ownership-diligence-checker/SKILL.md) — specialist: Ip Lawyer.

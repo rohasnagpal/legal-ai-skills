@@ -2,7 +2,7 @@
 
 ## Current scope
 
-Twelve new local skills supplement the existing general applicability and neutral practice skills: four each for the US, UK and Singapore. Current mapped coverage is 10 US skills, 10 UK skills and 22 Singapore skills. The firm has 479 Legal Skills, 32 Workflows, 18 Specialist Lawyers and 15 Jurisdiction Counsel. This expansion adds no agents or live filing permissions.
+Eight local skills supplement the existing general applicability and neutral practice skills: two each for the US and UK, and four for Singapore. Current mapped coverage is 7 US skills, 7 UK skills and 19 Singapore skills. The firm has 422 Legal Skills, 30 Workflows, 16 Specialist Lawyers and 15 Jurisdiction Counsel. This expansion adds no agents or live filing permissions.
 
 ## Structural verification
 

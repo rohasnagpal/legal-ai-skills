@@ -20,7 +20,7 @@ The Matter Owner chooses the branch and records it in the matter record.
 
 The [Real Estate Lawyer](../agents/real-estate-lawyer.md) is Matter Owner. The relevant Jurisdiction Counsel confirms local title, registration and stamp rules. Request the [Banking & Finance Lawyer](../agents/banking-finance-lawyer.md) where the purchase is financed, and the [Tax Lawyer](../agents/tax-lawyer.md) for tax on the transaction.
 
-Core skills: `legal-ai-skills:title-diligence-analyst`, `legal-ai-skills:encumbrance-analyst`, `legal-ai-skills:stamp-duty-analyst`, `legal-ai-skills:rera-compliance-checker`, [land-use-zoning-advisor](../skills/land-use-zoning-advisor/SKILL.md), [builder-buyer-agreement-reviewer](../skills/builder-buyer-agreement-reviewer/SKILL.md), [sale-deed-drafter](../skills/sale-deed-drafter/SKILL.md) and [contract-reviewer](../skills/contract-reviewer/SKILL.md).
+Core skills: `legal-ai-skills:title-diligence-analyst`, `legal-ai-skills:encumbrance-analyst`, `legal-ai-skills:stamp-duty-analyst`, `legal-ai-skills:rera-compliance-checker`, [land-use-zoning-advisor](../skills/land-use-zoning-advisor/SKILL.md), [sale-deed-drafter](../skills/sale-deed-drafter/SKILL.md).
 
 ## Helpful capability categories
 
@@ -32,14 +32,13 @@ Use [document sources](../integrations/document-sources.md) and official land, r
 2. **Title** (title-diligence-analyst or local equivalent): chain of title and gaps. Output: title findings.
 3. **Encumbrances** (encumbrance-analyst): charges, litigation and dues. Output: encumbrance findings.
 4. **Approvals and use** (land-use-zoning-advisor, rera-compliance-checker where applicable). Output: approvals checklist.
-5. **Agreement** (builder-buyer-agreement-reviewer or contract-reviewer). Output: issues and changes.
-6. **Costs** (stamp-duty-analyst): stamp duty and registration. Output: cost computation.
-7. **Report** (Real Estate Lawyer): red flags, conditions precedent, and drafts such as the sale deed.
+5. **Costs** (stamp-duty-analyst): stamp duty and registration. Output: cost computation.
+6. **Report** (Real Estate Lawyer): red flags, conditions precedent, and drafts such as the sale deed.
 
 ## Review checkpoints
 
 1. After step 1: scope and lookback agreed.
-2. After steps 2–4: red flags reported to the client before the agreement is negotiated.
+2. After steps 2–4: red flags reported to the client before the client commits to the purchase.
 3. Before delivery: conditions precedent cover every red flag.
 
 ## Verification
@@ -52,8 +51,12 @@ Escalate to the client or a qualified lawyer: broken title, fraud indicators, pe
 
 ## Deliverable
 
-Diligence report with title, encumbrance and approvals findings, red flags, cost computation, agreement changes, conditions precedent, draft documents, gaps and verification status.
+Diligence report with title, encumbrance and approvals findings, red flags, cost computation, conditions precedent, draft documents, gaps and verification status.
 
 ## Fallback behaviour
 
 Without official record access, rely on supplied certified copies and mark searches as outstanding. Never describe title as clear beyond the documents and searches actually reviewed.
+
+## Scope limits
+
+Contracts, IP, Cyber and Privacy standalone services are not included. Identify excluded issues as flags only, without undertaking their review, drafting or compliance work. Contract claims and defences, ordinary evidence, confidentiality and lawful-access safeguards remain in scope.

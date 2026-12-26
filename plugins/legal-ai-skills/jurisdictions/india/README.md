@@ -1,6 +1,6 @@
 # India Counsel
 
-India Counsel is included in the single Legal AI Skills installation. It supplies the Indian-law layer while the firm's Specialist Lawyers retain responsibility for their practice areas. It owns 64 India-specific skills.
+India Counsel is included in the single Legal AI Skills installation. It supplies the Indian-law layer while the firm's Specialist Lawyers retain responsibility for their practice areas. It owns 60 India-specific skills.
 
 Before Indian law is applied, [India Counsel](../../skills/india-counsel/SKILL.md) confirms that Indian law governs, identifies the relevant State and forum, checks the authority hierarchy and applicable legal version, and applies limitation, filing, procedural and verification rules.
 
@@ -43,7 +43,6 @@ Before Indian law is applied, [India Counsel](../../skills/india-counsel/SKILL.m
 
 ### Finance and recovery
 
-- [loan-agreement-reviewer](../../skills/loan-agreement-reviewer/SKILL.md) — Indian loan and facility agreements
 - [sarfaesi-advisor](../../skills/sarfaesi-advisor/SKILL.md) — SARFAESI enforcement
 
 ### Insolvency
@@ -56,11 +55,6 @@ Before Indian law is applied, [India Counsel](../../skills/india-counsel/SKILL.m
 - [resolution-plan-reviewer](../../skills/resolution-plan-reviewer/SKILL.md) — resolution-plan review
 - [coc-decision-analyst](../../skills/coc-decision-analyst/SKILL.md) — committee of creditors decisions
 - [personal-guarantor-insolvency-analyst](../../skills/personal-guarantor-insolvency-analyst/SKILL.md) — insolvency of personal guarantors
-
-### Intellectual property and privacy
-
-- [trademark-opposition-drafter](../../skills/trademark-opposition-drafter/SKILL.md) — trademark opposition and rectification materials
-- [dpdp-compliance-checker](../../skills/dpdp-compliance-checker/SKILL.md) — operative DPDP duties and implementation evidence
 
 ### Property
 
@@ -104,7 +98,6 @@ The [Police and Law Enforcement Lawyer](../../agents/police-law-enforcement-lawy
 - [Victim and Vulnerable Person Procedure Checker](../../skills/victim-and-vulnerable-person-procedure-checker/SKILL.md) — Check Indian police procedures for victims and vulnerable people, including safeguarding, accommodations and sensitive communications.
 - [Forensic Referral Drafter](../../skills/forensic-referral-drafter/SKILL.md) — Draft Indian forensic laboratory referrals with exhibit reconciliation, neutral examination questions and custody limitations.
 - [Police Records Request Drafter](../../skills/police-records-request-drafter/SKILL.md) — Draft Indian police requests to banks, telecom providers, platforms and custodians with verified authority, scope and minimisation.
-- [Cybercrime Complaint Triage](../../skills/cybercrime-complaint-triage/SKILL.md) — Triage Indian cybercrime complaints, prioritise lawful preservation and build an initial transaction and digital-evidence inventory.
 - [Police Final Report Drafter](../../skills/police-final-report-drafter/SKILL.md) — Draft Indian police chargesheets or closure reports from the full investigation record with contrary evidence and procedural gaps visible.
 - [Prosecution Handover Preparer](../../skills/prosecution-handover-preparer/SKILL.md) — Prepare an Indian police prosecution handover pack with indexed witnesses, exhibits, legal questions and unresolved issues.
 - [Investigation Quality Reviewer](../../skills/investigation-quality-reviewer/SKILL.md) — Review an Indian police investigation for evidentiary gaps, alternative explanations, procedural defects and unsupported conclusions.

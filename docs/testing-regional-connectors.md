@@ -21,7 +21,6 @@ Use one bounded ACRA query against an identified official dataset, one Find Case
 Configure keys through the host environment and confirm `get_regional_connector_status` reports configuration presence without exposing credentials. Then test each service independently:
 
 - Congress: known bill, actions and dated text-version links; verify a proposed bill is not labelled enacted.
-- USPTO: known public application and trademark serial; keep ODP and TSDR credentials separate.
 - FCA Register: known FRN, permission and restriction records; verify actual provider success/error codes from the signed-in documentation.
 - FCA Handbook: verified current provision contract; check returned source date and rejection of historical assumptions.
 - ACRA Marketplace: each subscribed operation, exact UEN/document identifier and actual provider error codes; explicit approval before consuming credits.
@@ -37,4 +36,4 @@ Repository validation, all 49 bundled Node tests, six delegation scorer tests (1
 
 Actual adapter calls successfully retrieved one ACRA open-data record, a bounded Find Case Law judgment extract with a content hash, and a bounded Singapore eLitigation public judgment extract. The initial Singapore extraction failed on the site's nested container; the parser was corrected, regression-tested and the actual request then passed. No case facts or personal data from these checks were saved in the repository.
 
-ACRA's separate metadata endpoint and the USPTO specification endpoint returned HTTP 403 in this environment. The public USPTO Swagger webpage returned an HTML application rather than a machine-readable specification. No access controls were bypassed. Account-dependent services were tested with mocks only; no paid request or taxpayer lookup was executed. SSO automated retrieval was not exercised outside its permitted time window.
+ACRA's separate metadata endpoint returned HTTP 403 in this environment. No access controls were bypassed. Account-dependent services were tested with mocks only; no paid request or taxpayer lookup was executed. SSO automated retrieval was not exercised outside its permitted time window.

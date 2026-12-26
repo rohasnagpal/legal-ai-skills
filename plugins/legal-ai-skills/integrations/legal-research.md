@@ -130,4 +130,4 @@ Use [Kazakhstan Counsel](../agents/kazakhstan-counsel.md) and the [official-sour
 
 ## Additional US, UK and Singapore adapters
 
-Congress.gov, PACER, RECAP record/status retrieval, USPTO ODP/TSDR and FCA Handbook support extend this server. Account setup, paid-action boundaries, source contracts and live-verification limits are documented in [regional connectors](regional-connectors.md). The company-registry server adds ACRA, IRAS GST and FCA Register tools. These optional sources are not automatically added to the connected-source count.
+Congress.gov, PACER, RECAP record/status retrieval and FCA Handbook support extend this server. Account setup, paid-action boundaries, source contracts and live-verification limits are documented in [regional connectors](regional-connectors.md). The company-registry server adds ACRA, IRAS GST and FCA Register tools. These optional sources are not automatically added to the connected-source count.

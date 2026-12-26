@@ -1,41 +1,36 @@
+---
 version: 1
 jurisdiction: ireland
 agent: ireland-counsel
-skill_count: 18
+skill_count: 15
 skills:
   corporate:
-    - ireland-companies-compliance-checker
-  contracts:
-    - ireland-contract-law-reviewer
+  - ireland-companies-compliance-checker
   litigation:
-    - ireland-civil-procedure-checker
+  - ireland-civil-procedure-checker
   dispute_resolution:
-    - ireland-arbitration-procedure-checker
+  - ireland-arbitration-procedure-checker
   criminal:
-    - ireland-criminal-procedure-checker
+  - ireland-criminal-procedure-checker
   family:
-    - ireland-family-law-applicability-checker
+  - ireland-family-law-applicability-checker
   property:
-    - ireland-property-law-reviewer
+  - ireland-property-law-reviewer
   insolvency:
-    - ireland-insolvency-applicability-checker
+  - ireland-insolvency-applicability-checker
   banking_finance:
-    - ireland-banking-finance-regulatory-checker
+  - ireland-banking-finance-regulatory-checker
   employment:
-    - ireland-employment-law-applicability-checker
-  ip:
-    - ireland-ip-protection-checker
+  - ireland-employment-law-applicability-checker
   compliance:
-    - ireland-regulatory-compliance-checker
-  privacy:
-    - ireland-data-protection-compliance-checker
+  - ireland-regulatory-compliance-checker
   consumer:
-    - ireland-consumer-remedies-checker
+  - ireland-consumer-remedies-checker
   public_law:
-    - ireland-public-law-remedies-checker
+  - ireland-public-law-remedies-checker
   investigations:
-    - ireland-investigation-evidence-checker
+  - ireland-investigation-evidence-checker
   research:
-    - ireland-authority-validator
+  - ireland-authority-validator
   tax:
-    - ireland-tax-applicability-checker
+  - ireland-tax-applicability-checker

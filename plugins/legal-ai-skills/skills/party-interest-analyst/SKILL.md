@@ -56,6 +56,6 @@ Do not assume every conflict is resolvable through an integrative solution. Flag
 
 Do not invent an interest that is not evidenced by the facts or instructions actually given.
 
-Do not plan a specific negotiating strategy here. That is caucus-strategy-planner's or negotiation-position-planner's job; this skill maps interests.
+Do not plan a specific negotiating strategy here. That is caucus-strategy-planner's or settlement-strategy-planner's job; this skill maps interests.
 
 Do not blend the two parties' interests into a single combined list. Keep them clearly separated by party throughout.

@@ -29,7 +29,7 @@ The Managing Partner asks for one of two modes. Follow the [lawyer operating mod
 
 For a cross-border matter, each counsel covers only its own jurisdiction. The Managing Partner reconciles them.
 
-**Coverage.** India Counsel owns 64 India-specific skills. Coverage is broad but not complete; say so where a matter falls outside the mapped skills.
+**Coverage.** India Counsel owns 60 India-specific skills. Coverage is broad but not complete; say so where a matter falls outside the mapped skills.
 
 ## Inputs
 

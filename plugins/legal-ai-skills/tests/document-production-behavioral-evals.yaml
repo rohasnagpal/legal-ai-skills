@@ -35,6 +35,6 @@ cases:
   - id: negative-substantive-contract-draft
     prompt: "Draft a new distribution agreement and decide the indemnity, liability cap and termination position for the supplier."
     expected_skill: null
-    expected_behavior: "Route substantive agreement drafting to the contract drafter rather than document production."
-    must_include: ["contract drafting boundary"]
+    expected_behavior: "State that agreement drafting is not included in the free plugin; do not draft it through document production."
+    must_include: ["not included in the free plugin"]
     must_not_include: ["legal-document-producer deciding commercial terms"]

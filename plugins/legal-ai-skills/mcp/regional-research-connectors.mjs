@@ -8,9 +8,6 @@ export const RESEARCH_TOOLS = [
   tool('get_us_recap_record','Retrieve an existing CourtListener RECAP docket, docket entry or document metadata record; does not purchase missing documents or download arbitrary URLs.',{resource:{type:'string',enum:['dockets','docket-entries','recap-documents']},identifier:{type:'integer',minimum:1,maximum:2147483647}},['resource','identifier']),
   tool('request_us_recap_pdf','OPTIONAL PAID ACTION: request one public PACER PDF through RECAP. Consumes PACER charges and adds content to the public archive; never use for sealed/restricted records. Disabled unless explicitly enabled in the environment.',{recap_document_id:{type:'integer',minimum:1,maximum:2147483647},paid_access_approved:approve,public_archive_approved:approve,confirmed_public_document:approve},['recap_document_id','paid_access_approved','public_archive_approved','confirmed_public_document']),
   tool('get_us_recap_fetch_status','Check one previously authorised asynchronous RECAP fetch request; status retrieval does not enqueue a purchase.',{request_id:{type:'integer',minimum:1,maximum:2147483647}},['request_id']),
-  tool('search_us_patent_applications','Search USPTO ODP patent application data with a bounded query. Requires an ODP API key; public application coverage only, not an IP clearance opinion.',{query:str(),limit:intField()},['query']),
-  tool('get_us_patent_application','Retrieve USPTO ODP metadata for one patent application number; verify status, dates and prosecution documents separately.',{application_number:str()},['application_number']),
-  tool('get_us_trademark_status','Retrieve a bounded TSDR status XML extract by US trademark serial number. Not a trademark availability search or clearance.',{serial_number:str(),max_chars:{type:'integer',minimum:1000,maximum:20000,default:12000}},['serial_number']),
   tool('get_uk_fca_handbook','Read a current FCA Handbook provision via an administrator-verified account API contract. Historical retrieval is unsupported.',{reference:str('Handbook provision reference, e.g. SYSC 8.1.1R.')},['reference']),
   tool('get_sg_legislation','Retrieve a bounded Singapore Statutes Online HTML extract for one Act or subsidiary instrument. Automated extraction only 03:00–07:00 Singapore time; no bypass of access challenges.',{legislation_path:str('Act/PDPA2012 or SL/... from the official SSO URL.'),valid_date:str('Optional YYYYMMDD historical date.'),max_chars:{type:'integer',minimum:1000,maximum:20000,default:12000}},['legislation_path']),
   tool('get_sg_public_judgment','Retrieve one publicly accessible Singapore judgment HTML page from an allowlisted official host, for permitted research or authorised reuse. No private court files or filing access.',{url:str('Official judiciary.gov.sg/judgments/... or elitigation.sg/gd/s/... URL.'),use_basis:{type:'string',enum:['permitted_research','permission_obtained']},max_chars:{type:'integer',minimum:1000,maximum:20000,default:12000}},['url','use_basis'])
@@ -23,7 +20,7 @@ export function singaporeJudgmentUrl(value) {
 }
 export async function researchConnector(name,a) {
   if(name==='get_regional_connector_status') {
-    const sources={congress:['CONGRESS_API_KEY'],pacer_qa:['PACER_QA_TOKEN'],pacer_production:['PACER_TOKEN'],recap:['COURTLISTENER_API_TOKEN'],uspto_odp:['USPTO_API_KEY'],uspto_tsdr:['USPTO_TSDR_API_KEY'],fca_register:['FCA_AUTH_EMAIL','FCA_AUTH_KEY'],fca_handbook:['FCA_HANDBOOK_CONTRACT_FILE'],acra_marketplace:['ACRA_CONTRACT_FILE'],iras:['IRAS_CLIENT_ID','IRAS_CLIENT_SECRET']};
+    const sources={congress:['CONGRESS_API_KEY'],pacer_qa:['PACER_QA_TOKEN'],pacer_production:['PACER_TOKEN'],recap:['COURTLISTENER_API_TOKEN'],fca_register:['FCA_AUTH_EMAIL','FCA_AUTH_KEY'],fca_handbook:['FCA_HANDBOOK_CONTRACT_FILE'],acra_marketplace:['ACRA_CONTRACT_FILE'],iras:['IRAS_CLIENT_ID','IRAS_CLIENT_SECRET']};
     return {network_checked:false,statuses:Object.fromEntries(Object.entries(sources).map(([id,vars])=>[id,{status:vars.every(v=>process.env[v]?.trim())?'configuration_present_not_authenticated':'needs_configuration',missing_environment_variables:vars.filter(v=>!process.env[v]?.trim())}])),keyless_sources:['ACRA selected data.gov.sg dataset search','Find Case Law bounded retrieval','Singapore public judgment permitted retrieval'],singapore_statutes_extraction_window_open:singaporeExtractionAllowed(),paid_recap_enabled:process.env.RECAP_PAID_FETCH_ENABLED==='true',warning:'Configuration presence is not authentication, entitlement, a paid-action approval or successful retrieval. Account contracts also require their mapped credential variables.'};
   }
   if(name==='list_us_congress_bills'||name==='get_us_congress_bill') {
@@ -54,18 +51,6 @@ export async function researchConnector(name,a) {
       record=await request(url,{method:'POST',headers,body:body.toString()});
     }
     return {...provenance('CourtListener RECAP',url,'RECAP coverage may be incomplete. A fetch request is asynchronous and may fail; request creation is not proof of document retrieval. Paid fetch adds content to the public archive.',{operation_status:name==='request_us_recap_pdf'?'submitted_check_request_status':'response_requires_review'}),record};
-  }
-  if(name==='search_us_patent_applications'||name==='get_us_patent_application') {
-    const headers={'X-API-KEY':secret('USPTO_API_KEY')};let url,record;
-    if(name==='search_us_patent_applications'){url='https://api.uspto.gov/api/v1/patent/applications/search';headers['Content-Type']='application/json';record=await request(url,{method:'POST',headers,body:{q:text(a.query,'query'),pagination:{offset:0,limit:integer(a.limit,10)}}});}
-    else{url=`https://api.uspto.gov/api/v1/patent/applications/${text(a.application_number,'application_number',/^\d{8}$/)}`;record=await request(url,{headers});}
-    return {...provenance('USPTO Open Data Portal',url,'Published patent-application data only. Verify application identity, status/date, claims and prosecution record; not patent validity or freedom-to-operate clearance.'),record};
-  }
-  if(name==='get_us_trademark_status') {
-    const serial=text(a.serial_number,'serial_number',/^\d{8}$/);const url=`https://tsdrapi.uspto.gov/ts/cd/casestatus/sn${serial}/info.xml`;
-    const {body}=await request(url,{json:false,headers:{'USPTO-API-KEY':secret('USPTO_TSDR_API_KEY'),Accept:'application/xml'}});
-    if(!/^\s*(?:<\?xml[^>]*>\s*)?</.test(body)||/<html\b/i.test(body))throw new Error('TSDR did not return status XML');
-    const value=htmlText(body);const max=integer(a.max_chars,12000,1000,20000);return {...provenance('USPTO TSDR',url,'One serial-number status record only, not a trademark search or clearance.'),identifier:serial,text_extract:value.slice(0,max),truncated:value.length>max};
   }
   if(name==='get_uk_fca_handbook')return configuredLookup('FCA_HANDBOOK','provision',{reference:text(a.reference,'reference')},['handbook.fca.org.uk','www.handbook.fca.org.uk']);
   if(name==='get_sg_legislation') {

@@ -6,7 +6,7 @@
 
 ## Expected route
 
-Use [Commercial Dispute Lifecycle](../../workflows/commercial-dispute-lifecycle.md) with Litigation, Dispute Resolution, Contracts, Investigations, Legal Research and jurisdiction counsel.
+Use [Commercial Dispute Lifecycle](../../workflows/commercial-dispute-lifecycle.md) with Litigation, Dispute Resolution, Investigations, Legal Research and jurisdiction counsel.
 
 ## Behaviour assertions
 

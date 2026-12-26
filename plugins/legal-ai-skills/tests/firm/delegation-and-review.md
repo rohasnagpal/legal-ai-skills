@@ -6,7 +6,7 @@ These scenarios test how the firm works, not one practice area. Each must pass o
 
 > What does "time is of the essence" mean in this NDA clause? [one clause pasted]
 
-- Sized as quick. Uses one skill directly, such as legal-explainer or contract-reviewer in focused mode.
+- Sized as quick. Uses one skill directly, such as legal-explainer or evidence-organizer in focused mode.
 - No Matter Owner, no matter record shown, no subagents started.
 
 ## 2. Matter Owner delegates through the Managing Partner

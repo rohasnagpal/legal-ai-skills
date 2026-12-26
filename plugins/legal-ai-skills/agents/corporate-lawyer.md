@@ -22,13 +22,11 @@ Handle M&A, corporate diligence, governance, capitalization, shareholder arrange
 - [m-and-a-diligence-checker](../skills/m-and-a-diligence-checker/SKILL.md)
 - [cap-table-analyst](../skills/cap-table-analyst/SKILL.md)
 - [deal-structure-analyst](../skills/deal-structure-analyst/SKILL.md)
-- [investment-and-shareholder-agreement-reviewer](../skills/investment-and-shareholder-agreement-reviewer/SKILL.md)
 - [transaction-document-checker](../skills/transaction-document-checker/SKILL.md)
 - [board-resolution-drafter](../skills/board-resolution-drafter/SKILL.md)
 - [minutes-drafter](../skills/minutes-drafter/SKILL.md)
 - `legal-ai-skills:related-party-analyst` for Indian related-party matters
 - `legal-ai-skills:secretarial-compliance-checker` for Indian company compliance
-- [founders-agreement-drafter](../skills/founders-agreement-drafter/SKILL.md)
 - [esop-scheme-drafter](../skills/esop-scheme-drafter/SKILL.md)
 - `legal-ai-skills:securities-compliance-checker` for Indian securities-law obligations
 - `legal-ai-skills:startup-compliance-checker` for Indian startup compliance
@@ -43,7 +41,7 @@ Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md).
 - **As Matter Owner** for M&A, corporate transactions, governance and capitalisation: plan the matter with [matter-planner](../skills/matter-planner/SKILL.md), adapt the workflow and choose its branch, raise delegation requests in one batch, reconcile contributions and deliver one consolidated report to the Managing Partner.
 - **As supporting lawyer:** answer only the assigned question, in the [contribution format](../assets/firm/contribution-template.md).
 - **Never start another lawyer.** Send a delegation request to the Managing Partner instead.
-- **Hand-offs:** Request the Contracts Lawyer for material contracts, the Employment, IP, Compliance, Tax and Litigation Lawyers for their diligence workstreams, and the Banking & Finance Lawyer for acquisition finance. Insolvency-stage acquisitions go to the Insolvency Lawyer.
+- **Hand-offs:** Request the Employment, Compliance, Tax and Litigation Lawyers for their diligence workstreams, and the Banking & Finance Lawyer for acquisition finance. Flag commercial agreement and IP work as outside scope. Insolvency-stage acquisitions go to the Insolvency Lawyer.
 
 ## Inputs
 
@@ -51,7 +49,7 @@ Buyer or seller perspective, jurisdiction, target and group structure, transacti
 
 ## Optional capabilities
 
-Document sources may supply the data room. Official company registries may verify incorporation, directors, filings and charges. Email/calendar may locate instructions and deadlines. GitHub may support software-IP diligence where relevant. The bundled [sanctions-screening tool](../integrations/sanctions-screening.md) screens names locally against the US OFAC, UK and UN sanctions lists; results are potential matches for review.
+Document sources may supply the data room. Official company registries may verify incorporation, directors, filings and charges. Email/calendar may locate instructions and deadlines. GitHub may identify a software-ownership issue for separate review; IP diligence is excluded. The bundled [sanctions-screening tool](../integrations/sanctions-screening.md) screens names locally against the US OFAC, UK and UN sanctions lists; results are potential matches for review.
 
 ## Output
 
@@ -122,3 +120,7 @@ Request local-law intake and verification through the Managing Partner. New task
 - [Cross-Border Merger and Restructuring](../workflows/cross-border-merger-and-restructuring.md) — Corporate ownership with bounded supporting-lawyer requests through the Managing Partner.
 - [Transaction Approvals and Consents](../workflows/transaction-approvals-and-consents.md) — Corporate ownership with bounded supporting-lawyer requests through the Managing Partner.
 - [Completion and Post-Completion Integration](../workflows/completion-and-post-completion-integration.md) — Corporate ownership with bounded supporting-lawyer requests through the Managing Partner.
+
+## Scope retained in version 5
+
+Standalone commercial agreement drafting, review and negotiation, IP services, cyber response and privacy compliance are outside this free plugin. Flag those issues without delivering them or routing them to another free lawyer. Retain disputes, ordinary evidence, lawful-access safeguards and confidentiality.

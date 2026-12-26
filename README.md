@@ -8,17 +8,24 @@ Install Legal AI Skills from https://github.com/rohasnagpal/legal-ai-skills and 
 
 After installation, reload plugins in Claude Code or start a new chat in Codex (quit and reopen the Codex desktop app), then type **Hello Rohas**.
 
-![Legal AI firm: Managing Partner, country counsel, specialist lawyers, pro packs, client development, firm operations and shared resources](docs/images/legal-ai-firm.png)
+
+```mermaid
+flowchart TD
+  MP[Managing Partner] --> L[16 Specialist Lawyers]
+  MP --> J[15 Jurisdiction Counsel]
+  L --> S[422 Legal Skills]
+  J --> S
+  S --> W[30 Workflows]
+```
 
 - **1 Managing Partner:** Takes your matter, picks the team, coordinates the work and reviews the output.
 - **15 Jurisdiction Counsel:** Support local-law research and analysis across the 15 countries shown above.
-- **18 Specialist Lawyers:** Cover corporate, contracts, banking and finance, tax, insolvency, IP, employment, real estate, litigation, dispute resolution, criminal defence, family, consumer protection, compliance, public law, investigations, police and legal research.
-- **Pro packs:** Contracts 360 AI, Disputes 360 AI, IP 360 AI and Cyber 360 AI bring related capabilities together for focused matters.
+- **16 Specialist Lawyers:** Cover corporate, banking and finance, tax, insolvency, employment, real estate, litigation, dispute resolution, criminal defence, family, consumer protection, compliance, public law, investigations, police and legal research.
+- **Pro packs:** Contracts 360 AI, IP 360 AI, Cyber 360 AI and Privacy 360 AI are planned separate products. Disputes remain free.
 - **Win clients:** Plan your website, marketing, social media, newsletters, webinars, enquiries, proposals and pricing.
 - **Run the firm:** Organise client onboarding, matters, deadlines, billing, client updates, quality and security.
-- **Shared by everyone:** **494 Legal Skills and 32 Workflows**, plus a library, tool room and records room support the team's work.
+- **Shared by everyone:** **422 Legal Skills and 30 Workflows**, plus a library, tool room and records room support the team's work.
 
-*The illustration shows an earlier count of 479 skills; the current total is 494.*
 
 ## Learn to build and deploy Legal AI
 
@@ -31,3 +38,5 @@ My paid **[Certified Legal AI Specialist course](https://www.rohasnagpal.com/leg
 Visit the **[official Legal AI Skills website](https://www.rohasnagpal.com/legal-ai-skills.php)** for the firm's capabilities, examples and installation guidance.
 
 Built in India for the world by [Rohas Nagpal](https://www.rohasnagpal.com/).
+
+Contracts 360 AI, IP 360 AI, Cyber 360 AI and Privacy 360 AI are planned separate Pro packs. Standalone services in those areas are excluded from version 5.0.0. Disputes remain free.

@@ -1,41 +1,36 @@
+---
 version: 1
 jurisdiction: uae
 agent: uae-counsel
-skill_count: 18
+skill_count: 15
 skills:
   corporate:
-    - uae-companies-compliance-checker
-  contracts:
-    - uae-contract-law-reviewer
+  - uae-companies-compliance-checker
   litigation:
-    - uae-civil-procedure-checker
+  - uae-civil-procedure-checker
   dispute_resolution:
-    - uae-arbitration-procedure-checker
+  - uae-arbitration-procedure-checker
   criminal:
-    - uae-criminal-procedure-checker
+  - uae-criminal-procedure-checker
   family:
-    - uae-family-law-applicability-checker
+  - uae-family-law-applicability-checker
   property:
-    - uae-property-law-reviewer
+  - uae-property-law-reviewer
   insolvency:
-    - uae-insolvency-applicability-checker
+  - uae-insolvency-applicability-checker
   banking_finance:
-    - uae-banking-finance-regulatory-checker
+  - uae-banking-finance-regulatory-checker
   employment:
-    - uae-employment-law-applicability-checker
-  ip:
-    - uae-ip-protection-checker
+  - uae-employment-law-applicability-checker
   compliance:
-    - uae-regulatory-compliance-checker
-  privacy:
-    - uae-data-protection-compliance-checker
+  - uae-regulatory-compliance-checker
   consumer:
-    - uae-consumer-remedies-checker
+  - uae-consumer-remedies-checker
   public_law:
-    - uae-public-law-remedies-checker
+  - uae-public-law-remedies-checker
   investigations:
-    - uae-investigation-evidence-checker
+  - uae-investigation-evidence-checker
   research:
-    - uae-authority-validator
+  - uae-authority-validator
   tax:
-    - uae-tax-applicability-checker
+  - uae-tax-applicability-checker

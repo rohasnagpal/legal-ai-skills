@@ -27,7 +27,7 @@ Do not fill local-law gaps with generic global rules. Create jurisdictional supp
 2. **Design the architecture.** Use a core handbook plus location or workforce supplements. Establish hierarchy, definitions, owners, version control and review dates.
 3. **Draft core conduct rules.** Cover equality, harassment, retaliation, conflicts, gifts, confidentiality, records, safety, substance use, attendance and lawful instructions with concrete reporting routes.
 4. **Draft working terms.** Cover hours, breaks, overtime approval, time records, pay practices, expenses, remote work, travel, leave and accommodations without reducing statutory rights.
-5. **Draft information rules.** Address acceptable use, monitoring, cybersecurity, personal devices, AI tools, privacy, records retention and incident reporting. State the lawful basis and limits of monitoring.
+5. **Draft information rules.** Cover acceptable use, personal devices, use of AI tools, internal incident reporting, confidentiality, records rules and the lawful limits of workplace monitoring as ordinary conduct rules. Flag technical security, privacy compliance and standalone cybersecurity policies for separate review.
 6. **Draft people processes.** Explain complaints, whistleblowing, grievances, performance, discipline, investigations, appeals and anti-retaliation. Cross-reference specialist harassment procedures where required.
 7. **Test implementation.** Verify the named channels exist, managers can apply the steps, timelines are realistic and policies do not contradict one another.
 8. **Plan rollout.** Prepare consultation, translation, accessibility, training, acknowledgement, publication and change-notice steps.
@@ -49,3 +49,7 @@ Produce:
 - Protect complaint confidentiality while avoiding promises of absolute secrecy.
 - Preserve statutory, collective, whistleblower and accommodation rights.
 - Require local legal, HR, privacy, payroll and employee-relations review before launch.
+
+## Scope retained in version 5
+
+Standalone commercial agreement drafting, review and negotiation, IP services, cyber response and privacy compliance are outside this free plugin. Flag those issues without delivering them or routing them to another free lawyer. Retain disputes, ordinary evidence, lawful-access safeguards and confidentiality.

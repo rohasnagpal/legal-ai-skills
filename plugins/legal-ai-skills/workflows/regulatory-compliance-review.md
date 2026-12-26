@@ -20,9 +20,9 @@ The Matter Owner chooses the branch and records it in the matter record.
 
 ## Matter Owner and team
 
-The [Compliance Lawyer](../agents/compliance-lawyer.md) leads with the [Legal Research Lawyer](../agents/legal-research-lawyer.md). Other agents participate only for material employment, contract, corporate, IP, dispute or investigation issues.
+The [Compliance Lawyer](../agents/compliance-lawyer.md) leads with the [Legal Research Lawyer](../agents/legal-research-lawyer.md). Other agents participate only for material employment, corporate, dispute or investigation issues.
 
-Use [regulatory-applicability-analyst](../skills/regulatory-applicability-analyst/SKILL.md), [compliance-obligations-mapper](../skills/compliance-obligations-mapper/SKILL.md), [regulatory-change-monitor](../skills/regulatory-change-monitor/SKILL.md), [licence-application-drafter](../skills/licence-application-drafter/SKILL.md), [regulatory-filing-preparer](../skills/regulatory-filing-preparer/SKILL.md) and the relevant existing privacy or sector skill.
+Use [regulatory-applicability-analyst](../skills/regulatory-applicability-analyst/SKILL.md), [compliance-obligations-mapper](../skills/compliance-obligations-mapper/SKILL.md), [regulatory-change-monitor](../skills/regulatory-change-monitor/SKILL.md), [licence-application-drafter](../skills/licence-application-drafter/SKILL.md), [regulatory-filing-preparer](../skills/regulatory-filing-preparer/SKILL.md) and the relevant retained sector skill; flag privacy issues as outside scope.
 
 ## Helpful capability categories
 
@@ -62,3 +62,7 @@ Provide an executive assessment, applicability map, obligation-control-evidence 
 ## Fallback behaviour
 
 Without subagents, perform the same workstreams sequentially. Without connected sources, request exported policies and evidence. If live official sources are unavailable, do not state that the law is current; identify provisions requiring verification and continue with supported document analysis.
+
+## Scope limits
+
+Contracts, IP, Cyber and Privacy standalone services are not included. Identify excluded issues as flags only, without undertaking their review, drafting or compliance work. Contract claims and defences, ordinary evidence, confidentiality and lawful-access safeguards remain in scope.

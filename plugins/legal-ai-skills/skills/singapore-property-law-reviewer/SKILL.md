@@ -22,7 +22,7 @@ Property address/title, tenure, HDB/private/commercial status, citizenship and p
 
 1. Classify the interest and property regime; verify title, tenure, ownership and encumbrances through authorised official records rather than a marketing listing.
 2. Check eligibility and permissions for the actual buyer, property and use, including any HDB, foreign ownership, land-use, strata or development restrictions.
-3. Review sale, lease or development terms, deposits, completion, defects, termination, security and remedies with the relevant neutral skills.
+3. Check title, conveyance, completion and remedies for property disputes. General sale, lease and development agreement review is excluded.
 4. Check planning/use approvals, management and common-property obligations, stamp duties and financing dependencies with Singapore sources and the tax/banking specialists.
 5. Build a completion or dispute checklist with searches, requisitions, consents, notices and deadlines; disclose unavailable land/registry checks and do not claim conveyancing completion.
 

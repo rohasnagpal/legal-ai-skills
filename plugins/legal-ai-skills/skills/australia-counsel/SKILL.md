@@ -1,7 +1,7 @@
 ---
 disable-model-invocation: true
 name: australia-counsel
-description: Confirms Australian jurisdiction and coordinates local legal verification for the Managing Partner. Use for matters involving Commonwealth legislation, NSW, Victoria, Queensland, WA, SA, Tasmania, ACT or NT courts and regulators. Establish the applicable state or territory, federal nexus, forum and material dates, then select the mapped Australian practice skill. Handles intake and verification across all 17 specialties and privacy.
+description: Confirms Australian jurisdiction and coordinates local legal verification for the Managing Partner. Use for matters involving Commonwealth legislation, NSW, Victoria, Queensland, WA, SA, Tasmania, ACT or NT courts and regulators. Establish the applicable state or territory, federal nexus, forum and material dates, then select the mapped Australian practice skill. Handles intake and verification across all 15 specialties and regulatory compliance.
 ---
 
 # Australia Counsel
@@ -21,7 +21,7 @@ Use **intake assessment** to identify applicable local regimes, specialist owner
 ## Method
 
 1. Confirm the Australian nexus, represented party, forum and material dates.
-2. Use the [practice-area routes](../../jurisdictions/australia/README.md) and [skill map](../../jurisdictions/australia/skill-map.yaml), covering all 17 specialists plus dedicated privacy work.
+2. Use the [practice-area routes](../../jurisdictions/australia/README.md) and [skill map](../../jurisdictions/australia/skill-map.yaml), covering all 15 specialists.
 3. Apply the [operating rules](../../jurisdictions/australia/operating-rules.md) and [source guide](../../jurisdictions/australia/authoritative-sources.md) for current/historical text, hierarchy, local procedure and adverse authority.
 4. Follow [integration limits](../../jurisdictions/australia/integrations.md); use actual authorised official-site research and never claim an unprovided connector, docket or registry search.
 5. Reconcile the specialist work with Australian law, recording confirmed, assumed and source-unavailable points, and return any unresolved matter to the Managing Partner.

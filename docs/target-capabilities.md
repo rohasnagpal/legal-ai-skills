@@ -6,18 +6,18 @@ This document records the product scope supplied by the user in the capability-m
 
 - **Managing Partner:** takes the matter, selects the team and reviews the work.
 - **15 country counsel:** India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan.
-- **18 specialist lawyers:** Corporate, Contracts, Banking & finance, Tax, Insolvency, IP, Employment, Real estate, Litigation, Dispute resolution, Criminal defence, Family, Consumer protection, Compliance, Public law, Investigations, Police and Legal research.
+- **16 specialist lawyers:** Corporate, Banking & finance, Tax, Insolvency, Employment, Real estate, Litigation, Dispute resolution, Criminal defence, Family, Consumer protection, Compliance, Public law, Investigations, Police and Legal research.
 
 Existing foundation: corresponding agent definitions are present in `plugins/legal-ai-skills/agents/`. The operating model governs delegation. File presence establishes configuration, not end-to-end runtime verification.
 
 ## Pro packs
 
 - Contracts 360 AI
-- Disputes 360 AI
 - IP 360 AI
 - Cyber 360 AI
+- Privacy 360 AI
 
-These are target product packages. Define each pack's scope, entry point, deliverables, underlying skills and workflows, review gates and completion criteria before advertising it as available. Existing contract, dispute, IP and breach-response capabilities can support these packages; dedicated pack implementation has not been verified.
+These are target product packages. Define each pack's scope, entry point, deliverables, underlying skills and workflows, review gates and completion criteria before advertising it as available. Removed material is preserved in historical Git versions for building separate packs; dedicated pack implementation has not been verified.
 
 ## Win clients
 
@@ -47,8 +47,8 @@ These outcomes interpret the image's labels. Existing matter templates, continui
 
 ## Shared by everyone
 
-- **494 skills:** existing advertised catalogue; use the registry and validator to establish the current count.
-- **32 workflows:** existing advertised catalogue; use the validator to establish the current count.
+- **422 skills:** existing advertised catalogue; use the registry and validator to establish the current count.
+- **30 workflows:** existing advertised catalogue; use the validator to establish the current count.
 - **Library:** shared reference material with source, jurisdiction, version and verification status.
 - **Tool room:** discoverable tools with clear availability, setup requirements and execution results.
 - **Records room:** organised matter records, evidence, drafts and approved outputs with provenance and appropriate access.
@@ -58,9 +58,11 @@ The repository contains assets, integrations and matter-record templates that pr
 ## Delivery sequence and acceptance
 
 1. Verify core matter handling: intake → jurisdiction → team → work → review → final deliverable, including a saved matter record.
-2. Define and implement the four Pro packs using the existing legal capabilities.
+2. Define and implement the four planned Pro packs using the existing legal capabilities.
 3. Implement client and matter records, onboarding, deadlines and client updates.
 4. Add proposals, billing and payment tracking with explicit integration boundaries.
 5. Add the client-acquisition capabilities and shared resource interfaces.
 
 For each capability, specify the entry prompt or interface, required inputs, saved records, output, responsible reviewer, integrations and a representative acceptance scenario. Mark it available only after that scenario has been demonstrated. Sequence is a proposed implementation order, not a priority supplied in the image.
+
+Contracts 360 AI, IP 360 AI, Cyber 360 AI and Privacy 360 AI are planned separate Pro packs. Standalone services in those areas are excluded from version 5.0.0. Disputes remain free.

@@ -1,41 +1,36 @@
+---
 version: 1
 jurisdiction: south-africa
 agent: south-africa-counsel
-skill_count: 18
+skill_count: 15
 skills:
   corporate:
-    - south-africa-companies-compliance-checker
-  contracts:
-    - south-africa-contract-law-reviewer
+  - south-africa-companies-compliance-checker
   litigation:
-    - south-africa-civil-procedure-checker
+  - south-africa-civil-procedure-checker
   dispute_resolution:
-    - south-africa-arbitration-procedure-checker
+  - south-africa-arbitration-procedure-checker
   criminal:
-    - south-africa-criminal-procedure-checker
+  - south-africa-criminal-procedure-checker
   family:
-    - south-africa-family-law-applicability-checker
+  - south-africa-family-law-applicability-checker
   property:
-    - south-africa-property-law-reviewer
+  - south-africa-property-law-reviewer
   insolvency:
-    - south-africa-insolvency-applicability-checker
+  - south-africa-insolvency-applicability-checker
   banking_finance:
-    - south-africa-banking-finance-regulatory-checker
+  - south-africa-banking-finance-regulatory-checker
   employment:
-    - south-africa-employment-law-applicability-checker
-  ip:
-    - south-africa-ip-protection-checker
+  - south-africa-employment-law-applicability-checker
   compliance:
-    - south-africa-regulatory-compliance-checker
-  privacy:
-    - south-africa-data-protection-compliance-checker
+  - south-africa-regulatory-compliance-checker
   consumer:
-    - south-africa-consumer-remedies-checker
+  - south-africa-consumer-remedies-checker
   public_law:
-    - south-africa-public-law-remedies-checker
+  - south-africa-public-law-remedies-checker
   investigations:
-    - south-africa-investigation-evidence-checker
+  - south-africa-investigation-evidence-checker
   research:
-    - south-africa-authority-validator
+  - south-africa-authority-validator
   tax:
-    - south-africa-tax-applicability-checker
+  - south-africa-tax-applicability-checker

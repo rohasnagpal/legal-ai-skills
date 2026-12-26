@@ -30,7 +30,7 @@ Create security that matches the obligations, asset, owner, jurisdiction and int
 5. **Control collateral risk.** Address custody, possession, account control, voting, distributions, collections, insurance, preservation, substitutions and permitted dealings before default.
 6. **Draft enforcement.** Define crystallisation, notice, powers, receiver or attorney provisions, application of proceeds and surplus subject to mandatory law and intercreditor limits.
 7. **Perfect and register.** Build an asset-by-asset schedule for delivery, notice, consent, control, filing, stamping, notarisation, company charge, central registry, land or specialist registry steps.
-8. **Fix priority.** Reconcile searches, prior liens, purchase-money or statutory claims, contractual turnover, subordination and intercreditor voting and enforcement standstills.
+8. **Fix priority.** Reconcile searches, prior liens and statutory claims for perfection and registration. Flag priority disputes and intercreditor negotiation for separate advice.
 9. **Close and maintain.** Track conditions precedent and subsequent, originals, opinions, renewals, modifications, additional assets and periodic searches.
 10. **Release correctly.** Tie release, partial release and satisfaction documents to payment, replacement security, authority and registry updates.
 
@@ -45,3 +45,8 @@ Produce a security-structure memo, draft instruments and asset schedules, perfec
 - Flag voidable preference, undervalue, financial assistance, corporate benefit and insolvency-hardening risks.
 - Protect personal, account and commercially sensitive data in registry and notice materials.
 - Require asset-class and local-law specialists to confirm creation, perfection, tax and enforcement.
+
+## Scope retained in version 5
+
+Standalone commercial agreement drafting, review and negotiation, IP services, cyber response and privacy compliance are outside this free plugin. Flag those issues without delivering them or routing them to another free lawyer. Retain disputes, ordinary evidence, lawful-access safeguards and confidentiality.
+Security work is limited to creating, perfecting, registering, maintaining and releasing security. Facility agreements, general intercreditor negotiation and commercial agreement review are excluded.

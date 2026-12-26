@@ -91,9 +91,8 @@ Do not turn a quick matter into a complex one. If the matter turns out to be big
 | Complainant or prosecution-side analysis of a criminal matter, including Section 138 complainants | Litigation Lawyer |
 | Meeting regulatory obligations | Compliance Lawyer |
 | Challenging government or regulator action | Public Law & Regulatory Lawyer |
-| General commercial agreements | Contracts Lawyer |
-| Leases, property sale, development and builder-buyer agreements | Real Estate Lawyer |
-| Facilities, security, guarantees, lending and recovery | Banking & Finance Lawyer |
+| Title, conveyance, RERA and property disputes | Real Estate Lawyer |
+| Lending regulation, security perfection, guarantees and recovery | Banking & Finance Lawyer |
 | Insolvency and restructuring proceedings | Insolvency Lawyer |
 | Divorce, maintenance, custody, family property, succession and wills | Family Lawyer |
 | Consumer complaints and product liability | Consumer Protection Lawyer |
@@ -114,3 +113,7 @@ For complex matters, track each request ID, assigned role, actual execution mode
 Reject or return a contribution that omits the question, actual reviewed locations, supporting authority or a material uncertainty. A timeout is an incomplete task, not completed review. Continue supported independent work and expose affected conclusions. Request targeted correction through the Managing Partner. Compare conflicts by evidence, jurisdiction, hierarchy and relevant version; retain unresolved positions rather than voting between agents.
 
 A review must check the underlying evidence and authorities, not merely repeat another role's conclusions. Record what the reviewer actually checked. Sequential role work must not be described as independent subagent review. For revised inputs, identify affected contributions and superseded conclusions. See [delegation evaluation cases](../../tests/delegation-evaluations.yaml) and the [evaluation guide](https://github.com/rohasnagpal/legal-ai-skills/blob/main/docs/testing-delegation.md).
+
+## Free plugin scope
+
+Contracts, IP, Cyber and Privacy standalone services are not included in the free plugin. Do not draft/review/negotiate commercial agreements, provide IP protection or enforcement, conduct cyber incident response, or deliver privacy compliance work. State the exclusion and do not delegate these services to another lawyer. Disputes remain free: analyse contracts as evidence for claims and defences. Keep ordinary digital evidence, financial fraud, lawful-access safeguards, confidentiality and necessary issue flags.

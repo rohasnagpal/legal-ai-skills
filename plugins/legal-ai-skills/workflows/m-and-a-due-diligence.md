@@ -25,9 +25,9 @@ The Matter Owner chooses the branch and records it in the matter record.
 
 ## Matter Owner and team
 
-The [Corporate Lawyer](../agents/corporate-lawyer.md) leads. Use the [Contracts Lawyer](../agents/contracts-lawyer.md), [Employment Lawyer](../agents/employment-lawyer.md), [IP Lawyer](../agents/ip-lawyer.md), [Litigation Lawyer](../agents/litigation-lawyer.md), [Compliance Lawyer](../agents/compliance-lawyer.md) and [Legal Research Lawyer](../agents/legal-research-lawyer.md) where the scope requires them.
+The [Corporate Lawyer](../agents/corporate-lawyer.md) leads. Use the [Employment Lawyer](../agents/employment-lawyer.md), [Litigation Lawyer](../agents/litigation-lawyer.md), [Compliance Lawyer](../agents/compliance-lawyer.md) and [Legal Research Lawyer](../agents/legal-research-lawyer.md) where the scope requires them.
 
-Core skills are [m-and-a-diligence-checker](../skills/m-and-a-diligence-checker/SKILL.md), [cap-table-analyst](../skills/cap-table-analyst/SKILL.md), [contract-reviewer](../skills/contract-reviewer/SKILL.md), [ip-portfolio-analyst](../skills/ip-portfolio-analyst/SKILL.md), [litigation-strategy-planner](../skills/litigation-strategy-planner/SKILL.md) and [regulatory-applicability-analyst](../skills/regulatory-applicability-analyst/SKILL.md). For an Indian target, invoke `legal-ai-skills:india-counsel` and use `legal-ai-skills:labour-compliance-checker` where employment compliance is in scope. Select additional skills only for issues actually in scope.
+Core skills are [m-and-a-diligence-checker](../skills/m-and-a-diligence-checker/SKILL.md), [cap-table-analyst](../skills/cap-table-analyst/SKILL.md), [litigation-strategy-planner](../skills/litigation-strategy-planner/SKILL.md) and [regulatory-applicability-analyst](../skills/regulatory-applicability-analyst/SKILL.md). For an Indian target, invoke `legal-ai-skills:india-counsel` and use `legal-ai-skills:labour-compliance-checker` where employment compliance is in scope. Select additional skills only for issues actually in scope.
 
 ## Helpful capability categories
 
@@ -35,7 +35,7 @@ Core skills are [m-and-a-diligence-checker](../skills/m-and-a-diligence-checker/
 - [local data-room ingestion and retrieval](../integrations/data-room.md), when the user authorises persistent storage: inventory, immutable versions, cited chunks, access scope and extraction gaps;
 - [company registries](../integrations/company-registries.md) for official entity and filing checks;
 - [email and calendar](../integrations/email-and-calendar.md) for authorised instructions and deadlines;
-- [GitHub](../integrations/github.md) for software ownership and licence diligence;
+- [GitHub](../integrations/github.md) to flag software ownership questions requiring separate review;
 - [legal research](../integrations/legal-research.md) for material legal propositions.
 
 ## Execution sequence
@@ -46,12 +46,12 @@ Core skills are [m-and-a-diligence-checker](../skills/m-and-a-diligence-checker/
    - Use targeted, permission-scoped `search_data_room` queries and exact chunk reads; retain the real PDF page or native paragraph/row/slide locator. Record what was actually retrieved and reviewed, separately from what was indexed. Search silence, deferred files and failed/OCR extraction are gaps, not proof of absence.
    - Set a review baseline and use current manifests/versions. If a document changes, identify affected findings and re-review them; do not silently answer from a superseded readable version. Give each supporting lawyer only its authorised evidence scope; sharing a host principal does not establish agent isolation.
 4. Corporate workstream: structure, capitalization, governance, filings, approvals, related parties and closing authority.
-5. Contracts workstream: material agreements, change of control, assignment, termination, exclusivity, indemnity, liability and consent requirements. Run the CUAD contract sweep in m-and-a-diligence-checker across the agreed material-contracts scope and produce the material-contracts matrix and consents schedule.
+5. Transfer checks: identify consent, assignment and change-of-control requirements only, with source locators and a consents schedule. Do not provide general commercial agreement review.
 6. Employment workstream: key personnel, terms, disputes, benefits, restrictive covenants and compliance.
-7. IP workstream: ownership, assignments, licences, registrations, repositories and open-source issues where relevant.
-8. Litigation and compliance workstreams: disputes, investigations, orders, licences, regulatory exposure and data/privacy issues.
+7. Flag IP, privacy and cyber issues as outside scope for separate review; do not conduct those workstreams.
+8. Litigation and compliance workstreams: disputes, investigations, orders, licences, regulatory exposure within the retained scope.
 9. Legal Research workstream: verify only material legal propositions requiring external authority.
-10. Select the task-specific US/UK/Singapore transaction skills from the jurisdiction maps for governance, contracts, IP, employment, approval screens or registry reconciliation where the issue is actually in scope. Existing general applicability skills remain the route when the task or local nexus is unclear.
+10. Select the task-specific US/UK/Singapore transaction skills from the jurisdiction maps for governance, employment, approval screens or registry reconciliation where the issue is actually in scope. Existing general applicability skills remain the route when the task or local nexus is unclear.
 11. Feed proposed structure questions into [Cross-Border Merger and Restructuring](cross-border-merger-and-restructuring.md), approval/consent findings into [Transaction Approvals and Consents](transaction-approvals-and-consents.md), and accepted conditions/actions into [Completion and Post-Completion Integration](completion-and-post-completion-integration.md). These are hand-offs for the requested phase, not a requirement to run every workflow or a declaration that a deal is feasible or complete.
 
 Steps 4–8 may run in parallel where supported. Each workstream must use the same document inventory, scope, severity definitions and finding schema.
@@ -64,7 +64,7 @@ The Corporate Lawyer as Matter Owner accepts and reconciles cross-functional con
 - severity: Critical, High, Medium, Low or Information gap;
 - evidence with document, page, clause or registry locator;
 - legal and business impact;
-- recommended pre-signing, closing, drafting, indemnity, price, remediation or post-closing action;
+- recommended approval, consent, closing, remediation or post-closing action;
 - owner, status and verification state.
 
 Critical means a potentially transaction-blocking or fundamentally value-altering issue on the available evidence. High means material exposure requiring a transaction response. Do not upgrade a finding solely because evidence is missing; use Information gap unless the supported consequence independently warrants another rating.

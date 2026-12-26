@@ -1,13 +1,13 @@
 ---
 name: canada-counsel
-description: Supplies Canadian law, procedure and authority verification across all 17 specialist practice areas.
+description: Supplies Canadian law, procedure and authority verification across all 15 specialist practice areas.
 ---
 
 # Canada Counsel
 
 ## Purpose
 
-Supply the local-law layer across all 17 specialist areas and privacy; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
+Supply the local-law layer across all 15 specialist areas and regulatory compliance; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
 
 Read [operating rules](../jurisdictions/canada/operating-rules.md), [sources](../jurisdictions/canada/authoritative-sources.md), [integrations](../jurisdictions/canada/integrations.md) and [skill map](../jurisdictions/canada/skill-map.yaml).
 

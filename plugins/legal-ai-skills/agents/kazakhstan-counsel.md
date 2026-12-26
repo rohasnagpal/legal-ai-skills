@@ -1,13 +1,13 @@
 ---
 name: kazakhstan-counsel
-description: Supplies Kazakhstani law, procedure and authority verification across all 17 specialist practice areas.
+description: Supplies Kazakhstani law, procedure and authority verification across all 15 specialist practice areas.
 ---
 
 # Kazakhstan Counsel
 
 ## Purpose
 
-Supply the local-law layer across all 17 specialist areas and privacy; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
+Supply the local-law layer across all 15 specialist areas and regulatory compliance; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
 
 Read [operating rules](../jurisdictions/kazakhstan/operating-rules.md), [sources](../jurisdictions/kazakhstan/authoritative-sources.md), [integrations](../jurisdictions/kazakhstan/integrations.md) and [skill map](../jurisdictions/kazakhstan/skill-map.yaml).
 

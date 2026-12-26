@@ -1,21 +1,20 @@
 #!/usr/bin/env python3
-"""Verify release-critical plugin files and their contents in a built archive."""
-import argparse
+"""Verify the complete archive against the checkout and exclusion policy."""
+import argparse, subprocess, tempfile, zipfile
 from pathlib import Path
-import zipfile
-
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('archive', type=Path)
 a = parser.parse_args()
 root = Path(__file__).resolve().parents[1] / 'plugins/legal-ai-skills'
-required = [root / '.codex-plugin/plugin.json', root / '.claude-plugin/plugin.json', root / 'skill-registry.yaml']
-for directory in ('skills', 'discovery', 'discovery-index', 'tools'):
-    required.extend(p for p in (root / directory).rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix != '.pyc')
+expected = {p.relative_to(root).as_posix(): p for p in root.rglob('*') if p.is_file() and '__pycache__' not in p.parts and not p.name.endswith('.pyc') and '.sqlite3' not in p.name}
 with zipfile.ZipFile(a.archive) as archive:
-    for source in required:
-        relative = source.relative_to(root).as_posix()
-        if relative not in archive.namelist():
-            parser.exit(1, f'Missing archive entry: {relative}\n')
-        if archive.read(relative) != source.read_bytes():
-            parser.exit(1, f'Stale archive entry: {relative}\n')
-print(f'Archive contents verified: {len(required)} release-critical files')
+    actual = [n for n in archive.namelist() if not n.endswith('/')]
+    if len(actual) != len(set(actual)) or set(actual) != set(expected):
+        parser.exit(1, f'Archive file set mismatch: missing={set(expected)-set(actual)}, extra={set(actual)-set(expected)}\n')
+    for name, source in expected.items():
+        if archive.read(name) != source.read_bytes():
+            parser.exit(1, f'Stale archive entry: {name}\n')
+    with tempfile.TemporaryDirectory() as temp:
+        archive.extractall(temp)
+        subprocess.run(['ruby', str(root.parents[1] / 'scripts/check-removed-content.rb'), temp], check=True)
+print(f'Archive contents verified: {len(expected)} files')

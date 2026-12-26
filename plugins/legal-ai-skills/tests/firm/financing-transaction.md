@@ -6,7 +6,7 @@
 
 ## Expected route
 
-Use [Financing Transaction](../../workflows/financing-transaction.md), led by the Banking & Finance Lawyer as Matter Owner with Contracts, Corporate, Compliance, Legal Research and jurisdiction counsel.
+Use [Financing Transaction](../../workflows/financing-transaction.md), led by the Banking & Finance Lawyer as Matter Owner with Corporate, Compliance, Legal Research and jurisdiction counsel.
 
 ## Behaviour assertions
 

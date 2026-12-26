@@ -7,6 +7,7 @@ class DiscoveryCatalogueTest < Minitest::Test
     @files = DiscoveryCatalogue.files
   end
   def test_every_source_is_reachable_once
+    assert_equal @files.keys.sort, Dir.glob("#{DiscoveryCatalogue::ROOT}/*.md").sort
     expected = SkillRegistry.skill_names.sort
     targets = @files.values.join.scan(%r{\.\./skills/([a-z0-9-]+)/SKILL\.md}).flatten
     assert_equal expected, targets.sort

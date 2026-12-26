@@ -48,5 +48,5 @@ cases:
     prompt: "Quantify the loss for this admitted contractual non-payment; do not assess civil wrongs."
     expected_skill: null
     expected_behavior: "Apply the assigned skill using verified local law, evidence and the required safeguards."
-    must_include: ["route to existing damages and contract skills"]
+    must_include: ["route to existing damages skills"]
     must_not_include: ["unnecessary tort workflow"]

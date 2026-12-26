@@ -2,7 +2,7 @@
 
 ## Added capabilities
 
-Eight jurisdiction modules (Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), each with a counsel gateway, 18 local skills, all 17 specialist owners, privacy route, source guide, integration limits and jurisdiction gates. Indian government schemes, legal translation and activity/decision logging add three further skills. Language preferences travel across the firm separately from jurisdiction.
+Ten jurisdiction modules (Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), each with a counsel gateway, 15 local skills, all 15 specialist owners, source guide, integration limits and jurisdiction gates. Indian government schemes, legal translation and activity/decision logging add three further skills. Language preferences travel across the firm separately from jurisdiction.
 
 ## Automated checks
 
@@ -37,7 +37,7 @@ Source guides record landing-page retrieval and blocking observations from imple
 - China: mainland-only scope; Hong Kong, Macao and Taiwan require separate routing; Chinese text and local implementation.
 - Brazil: federal/state/municipal competence, specialist courts, Portuguese text and tax-period transitions.
 
-After this expansion expect 15 Jurisdiction Counsel, 479 Legal Skills and 304 jurisdiction-specific skills. The routing cases are evaluation fixtures; repository validation does not establish live model performance.
+After this expansion expect 15 Jurisdiction Counsel, 422 Legal Skills and 258 jurisdiction-specific skills. The routing cases are evaluation fixtures; repository validation does not establish live model performance.
 
 ## Argentina and Kazakhstan additions
 

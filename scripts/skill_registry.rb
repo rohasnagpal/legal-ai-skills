@@ -14,9 +14,9 @@ module SkillRegistry
   OWNER_PRIORITY = %w[
     family-lawyer real-estate-lawyer criminal-defence-lawyer tax-lawyer
     insolvency-lawyer banking-finance-lawyer consumer-protection-lawyer
-    public-law-lawyer employment-lawyer ip-lawyer compliance-lawyer
+    public-law-lawyer employment-lawyer  compliance-lawyer
     investigations-lawyer dispute-resolution-lawyer litigation-lawyer
-    corporate-lawyer contracts-lawyer legal-research-lawyer police-law-enforcement-lawyer
+    corporate-lawyer  legal-research-lawyer police-law-enforcement-lawyer
     india-counsel us-counsel uk-counsel singapore-counsel australia-counsel canada-counsel uae-counsel new-zealand-counsel south-africa-counsel ireland-counsel russia-counsel china-counsel brazil-counsel argentina-counsel kazakhstan-counsel managing-partner
   ].freeze
 
@@ -25,10 +25,10 @@ module SkillRegistry
     'criminal-defence-lawyer' => 'criminal', 'tax-lawyer' => 'tax',
     'insolvency-lawyer' => 'insolvency', 'banking-finance-lawyer' => 'banking-finance',
     'consumer-protection-lawyer' => 'consumer', 'public-law-lawyer' => 'public-law',
-    'employment-lawyer' => 'employment', 'ip-lawyer' => 'ip',
+    'employment-lawyer' => 'employment',
     'compliance-lawyer' => 'compliance', 'investigations-lawyer' => 'investigations',
     'dispute-resolution-lawyer' => 'dispute-resolution', 'litigation-lawyer' => 'litigation',
-    'corporate-lawyer' => 'corporate', 'contracts-lawyer' => 'contracts',
+    'corporate-lawyer' => 'corporate',
     'police-law-enforcement-lawyer' => 'police-law-enforcement',
     'legal-research-lawyer' => 'research', 'india-counsel' => 'jurisdiction',
     'us-counsel' => 'jurisdiction', 'uk-counsel' => 'jurisdiction',

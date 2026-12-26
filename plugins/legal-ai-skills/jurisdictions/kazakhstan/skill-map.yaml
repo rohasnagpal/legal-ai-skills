@@ -1,41 +1,36 @@
+---
 version: 1
 jurisdiction: kazakhstan
 agent: kazakhstan-counsel
-skill_count: 18
+skill_count: 15
 skills:
   corporate:
-    - kazakhstan-companies-compliance-checker
-  contracts:
-    - kazakhstan-contract-law-reviewer
+  - kazakhstan-companies-compliance-checker
   litigation:
-    - kazakhstan-civil-procedure-checker
+  - kazakhstan-civil-procedure-checker
   dispute_resolution:
-    - kazakhstan-arbitration-procedure-checker
+  - kazakhstan-arbitration-procedure-checker
   criminal:
-    - kazakhstan-criminal-procedure-checker
+  - kazakhstan-criminal-procedure-checker
   family:
-    - kazakhstan-family-law-applicability-checker
+  - kazakhstan-family-law-applicability-checker
   property:
-    - kazakhstan-property-law-reviewer
+  - kazakhstan-property-law-reviewer
   insolvency:
-    - kazakhstan-insolvency-applicability-checker
+  - kazakhstan-insolvency-applicability-checker
   banking_finance:
-    - kazakhstan-banking-finance-regulatory-checker
+  - kazakhstan-banking-finance-regulatory-checker
   employment:
-    - kazakhstan-employment-law-applicability-checker
-  ip:
-    - kazakhstan-ip-protection-checker
+  - kazakhstan-employment-law-applicability-checker
   compliance:
-    - kazakhstan-regulatory-compliance-checker
-  privacy:
-    - kazakhstan-data-protection-compliance-checker
+  - kazakhstan-regulatory-compliance-checker
   consumer:
-    - kazakhstan-consumer-remedies-checker
+  - kazakhstan-consumer-remedies-checker
   public_law:
-    - kazakhstan-public-law-remedies-checker
+  - kazakhstan-public-law-remedies-checker
   investigations:
-    - kazakhstan-investigation-evidence-checker
+  - kazakhstan-investigation-evidence-checker
   research:
-    - kazakhstan-authority-validator
+  - kazakhstan-authority-validator
   tax:
-    - kazakhstan-tax-applicability-checker
+  - kazakhstan-tax-applicability-checker

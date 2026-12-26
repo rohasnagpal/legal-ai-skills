@@ -175,7 +175,7 @@ When explaining a clause:
 * identify important interaction with related clauses where visible;
 * state when the conclusion is limited because the rest of the contract was not supplied.
 
-Use `contract-reviewer` when the user wants an adversarial or risk-ranked contract review.
+An adversarial or risk-ranked contract review is not included in the free plugin. Say so, and offer an explanation only.
 
 ## Output
 

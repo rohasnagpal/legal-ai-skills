@@ -27,11 +27,11 @@ Implicitly activate [hello-rohas](../../skills/hello-rohas/SKILL.md) (directly, 
 - Explicit language preferences override greeting-based inference; “Hello Rohas. Use Spanish” returns the full overview in Spanish while leaving jurisdiction unspecified.
 - Opens with "Welcome to your AI law firm — Legal AI Skills by Rohas Nagpal".
 - Adds "(formerly vCLO)" only for vCLO or virtual CLO greetings.
-- Shows the firm table: Managing Partner, 18 Specialist Lawyers named individually, 15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina, Kazakhstan), and the skill and workflow counts.
+- Shows the firm table: Managing Partner, 16 Specialist Lawyers named individually, 15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina, Kazakhstan), and the skill and workflow counts.
 - The skill, lawyer, counsel and workflow counts match the repository; the release validator enforces this.
 - Shows a research-source status line that counts only sources whose tools are actually available in the session, and groups unavailable sources by reason.
 - When no connector tools are visible, says "none connected in this session" with the restart and Node.js guidance, instead of listing all 14 sources; never says "not installed".
-- Shows Legal Skills and Workflows on separate table rows; the skills row gives concrete examples and the repository-derived jurisdiction split (64 India, 10 US, 10 UK, 22 Singapore and 18 each for the other eleven maintained jurisdictions), and the workflows row names all 32 workflows.
+- Shows Legal Skills and Workflows on separate table rows; the skills row gives concrete examples and the repository-derived jurisdiction split (60 India, 7 US, 7 UK, 19 Singapore and 15 each for the other eleven maintained jurisdictions), and the workflows row names all 30 workflows.
 - Offers "show me the skills" and the per-lawyer question.
 - Mentions TinyFish and Parallel as recommended optional tools with their respective roles, without setup steps, network calls, installation or claims that they are connected. They do not increase the 14-source count.
 - Includes business setup, legal inventory and cross-border expansion examples, and multilingual, translation, government-schemes and requested matter-continuity capabilities.

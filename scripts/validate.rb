@@ -557,36 +557,7 @@ Dir.glob('plugins/*/tests/*.{yaml,yml}').sort.each do |f|
 
     errors << "#{f}: needs at least 5 positive cases" if positive_count < 5
     errors << "#{f}: needs at least 1 negative case" if negative_count < 1
-  elsif File.basename(f) == 'contracts-routing-behavior.yaml'
-    covered_skills = cases.map { |test_case| test_case['expected_skill'] }.compact.uniq
-    covered_skills.each do |skill|
-      errors << "#{f}: case references unknown skill '#{skill}'" unless known_skill_reference?(skill, current_plugin, known_skill_ids)
-    end
-    positive_count = cases.count { |test_case| !test_case['expected_skill'].nil? }
-    negative_count = cases.count { |test_case| test_case.key?('expected_skill') && test_case['expected_skill'].nil? }
-    errors << "#{f}: needs at least 5 positive cases" if positive_count < 5
-    errors << "#{f}: needs at least 3 negative cases" if negative_count < 3
-  elsif File.basename(f) == 'contracts-submission-cases.yaml'
-    positive_cases = cases.select { |test_case| test_case['kind'] == 'positive' }
-    negative_cases = cases.select { |test_case| test_case['kind'] == 'negative' }
-    errors << "#{f}: needs at least 5 positive cases" if positive_cases.length < 5
-    errors << "#{f}: needs at least 3 negative cases" if negative_cases.length < 3
 
-    positive_cases.each do |test_case|
-      %w[expected_skill expected_result_shape fixture_data].each do |key|
-        errors << "#{f}: positive case #{test_case['id']} missing #{key}" if test_case[key].to_s.strip.empty?
-      end
-      expected_skill = test_case['expected_skill']
-      errors << "#{f}: positive case #{test_case['id']} references unknown skill '#{expected_skill}'" if expected_skill && !known_skill_reference?(expected_skill, current_plugin, known_skill_ids)
-    end
-    negative_cases.each do |test_case|
-      %w[reason fixture_data].each do |key|
-        errors << "#{f}: negative case #{test_case['id']} missing #{key}" if test_case[key].to_s.strip.empty?
-      end
-    end
-
-    invalid_kinds = cases.reject { |test_case| %w[positive negative].include?(test_case['kind']) }
-    errors << "#{f}: every case needs kind positive or negative" unless invalid_kinds.empty?
   end
 end
 
@@ -652,13 +623,11 @@ firm_required_files = %w[
   plugins/legal-ai-skills/skills/ask-vclo/SKILL.md
   plugins/legal-ai-skills/skills/ask-vclo/agents/openai.yaml
   plugins/legal-ai-skills/agents/managing-partner.md
-  plugins/legal-ai-skills/agents/contracts-lawyer.md
   plugins/legal-ai-skills/agents/corporate-lawyer.md
   plugins/legal-ai-skills/agents/dispute-resolution-lawyer.md
   plugins/legal-ai-skills/agents/litigation-lawyer.md
   plugins/legal-ai-skills/agents/compliance-lawyer.md
   plugins/legal-ai-skills/agents/employment-lawyer.md
-  plugins/legal-ai-skills/agents/ip-lawyer.md
   plugins/legal-ai-skills/agents/investigations-lawyer.md
   plugins/legal-ai-skills/agents/legal-research-lawyer.md
   plugins/legal-ai-skills/agents/family-lawyer.md
@@ -673,11 +642,9 @@ firm_required_files = %w[
   plugins/legal-ai-skills/agents/us-counsel.md
   plugins/legal-ai-skills/agents/uk-counsel.md
   plugins/legal-ai-skills/workflows/m-and-a-due-diligence.md
-  plugins/legal-ai-skills/workflows/contract-review-and-negotiation.md
   plugins/legal-ai-skills/workflows/litigation-preparation.md
   plugins/legal-ai-skills/workflows/dispute-viability-assessment.md
   plugins/legal-ai-skills/workflows/regulatory-compliance-review.md
-  plugins/legal-ai-skills/workflows/data-breach-response.md
   plugins/legal-ai-skills/workflows/internal-investigation.md
   plugins/legal-ai-skills/integrations/README.md
   plugins/legal-ai-skills/integrations/document-sources.md
@@ -714,7 +681,6 @@ firm_required_files = %w[
   plugins/legal-ai-skills/assets/firm/litigation-viability-report-template.html
   plugins/legal-ai-skills/assets/firm/verification-status-template.md
   plugins/legal-ai-skills/tests/firm/m-and-a-due-diligence.md
-  plugins/legal-ai-skills/tests/firm/contract-review.md
   plugins/legal-ai-skills/tests/firm/litigation-preparation.md
   plugins/legal-ai-skills/tests/firm/graceful-degradation.md
   plugins/legal-ai-skills/tests/firm/welcome.md
@@ -973,7 +939,7 @@ end
 
 workflow_headings = ['## Trigger', '## Required inputs', '## Branches', '## Matter Owner and team', '## Review checkpoints', '## Verification', '## Escalation to human review', '## Deliverable', '## Fallback behaviour']
 workflow_files = Dir.glob('plugins/legal-ai-skills/workflows/*.md').sort
-errors << "firm: expected 32 workflows, found #{workflow_files.length}" unless workflow_files.length == 32
+errors << "firm: expected 30 workflows, found #{workflow_files.length}" unless workflow_files.length == 30
 workflow_files.each do |f|
   content = File.read(f, encoding: 'UTF-8')
   workflow_headings.each do |heading|
@@ -981,9 +947,7 @@ workflow_files.each do |f|
   end
 end
 
-workflow_test_names = {
-  'contract-review-and-negotiation' => 'contract-review'
-}
+workflow_test_names = {}
 workflow_files.each do |workflow|
   workflow_name = File.basename(workflow, '.md')
   test_name = workflow_test_names.fetch(workflow_name, workflow_name)
@@ -1021,7 +985,6 @@ end
   expected_owners = Dir.glob("plugins/#{CORE_PLUGIN}/agents/*-lawyer.md").map { |path| File.basename(path, '.md') }.reject { |name| name == 'police-law-enforcement-lawyer' }.sort
   missing_owners = expected_owners - mapped_rows.map { |skill| skill['owner'] }.uniq
   errors << "#{map_path}: missing #{label} practice-area owners: #{missing_owners.join(', ')}" unless missing_owners.empty?
-  errors << "#{map_path}: missing dedicated privacy route" unless mapped_ids.include?("#{jurisdiction}-data-protection-compliance-checker")
   gateway = registry['skills'].find { |skill| skill['skill_id'] == "#{jurisdiction}-counsel" }
   errors << "#{label} gateway must be a jurisdiction-owned entry point, not a counted legal skill" unless gateway && gateway['owner'] == "#{jurisdiction}-counsel" && gateway['jurisdiction'] == jurisdiction && !gateway['counts_as_legal_skill']
   mapped_rows.each do |skill|
@@ -1041,7 +1004,7 @@ police_eval_path = "plugins/#{CORE_PLUGIN}/tests/police-behavioral-evals.yaml"
   errors << "police module: missing #{path}" unless File.file?(path)
 end
 police_skills = india_map.fetch('skills', {}).fetch('police_and_law_enforcement', [])
-errors << 'police module: expected 15 India-mapped police skills' unless police_skills.length == 15
+errors << 'police module: expected 14 India-mapped police skills' unless police_skills.length == 14
 police_skills.each do |id|
   row = registry['skills'].find { |skill| skill['skill_id'] == id }
   unless row && row['owner'] == 'police-law-enforcement-lawyer' && row['jurisdiction'] == 'india' && row['shared_with'].include?('india-counsel')
@@ -1054,7 +1017,7 @@ police_skills.each do |id|
     errors << "#{path}: missing police safeguard #{requirement}" unless content.include?(requirement)
   end
 end
-police_workflows = %w[police-complaint-to-investigation police-investigation-and-evidence police-arrest-custody-and-remand police-cybercrime-and-financial-fraud police-investigation-completion]
+police_workflows = %w[police-complaint-to-investigation police-investigation-and-evidence police-arrest-custody-and-remand police-financial-fraud police-investigation-completion]
 manager = File.read("plugins/#{CORE_PLUGIN}/agents/managing-partner.md", encoding: 'UTF-8')
 police_workflows.each do |id|
   path = "plugins/#{CORE_PLUGIN}/workflows/#{id}.md"
@@ -1074,12 +1037,8 @@ errors << 'data room: missing runnable synthetic demo' unless File.file?('script
 transaction_skill_owners = {
   'us-private-company-governance-reviewer' => ['us', 'corporate-lawyer'],
   'us-transaction-approvals-checker' => ['us', 'compliance-lawyer'],
-  'us-commercial-contract-reviewer' => ['us', 'contracts-lawyer'],
-  'us-ip-ownership-diligence-checker' => ['us', 'ip-lawyer'],
   'uk-transaction-approvals-checker' => ['uk', 'compliance-lawyer'],
   'uk-business-transfer-employment-reviewer' => ['uk', 'employment-lawyer'],
-  'uk-commercial-contract-reviewer' => ['uk', 'contracts-lawyer'],
-  'uk-ip-ownership-diligence-checker' => ['uk', 'ip-lawyer'],
   'singapore-restructuring-and-amalgamation-planner' => ['singapore', 'corporate-lawyer'],
   'singapore-transaction-approvals-checker' => ['singapore', 'compliance-lawyer'],
   'singapore-financial-services-licensing-assessor' => ['singapore', 'banking-finance-lawyer'],
@@ -1128,6 +1087,11 @@ unless warnings.empty?
   warnings.each { |w| puts "  - #{w}" }
   puts
 end
+
+require_relative 'check-removed-content'
+errors.concat(RemovedContent.errors)
+expected_catalogues = DiscoveryCatalogue.files.keys.sort
+errors << 'Discovery catalogue file set differs from generated set' unless Dir.glob("#{DiscoveryCatalogue::ROOT}/*.md").sort == expected_catalogues
 
 if errors.empty?
   puts '✔ All checks passed.'

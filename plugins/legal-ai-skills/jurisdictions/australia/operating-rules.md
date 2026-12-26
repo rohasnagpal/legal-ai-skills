@@ -1,6 +1,6 @@
 # Australian jurisdiction operating rules
 
-These rules apply to Australia Counsel and every mapped Australian skill across all 17 specialist practice areas. Follow the [lawyer operating model](../../assets/firm/lawyer-operating-model.md).
+These rules apply to Australia Counsel and every mapped Australian skill across all 15 specialist practice areas. Follow the [lawyer operating model](../../assets/firm/lawyer-operating-model.md).
 
 ## Jurisdiction confirmation
 

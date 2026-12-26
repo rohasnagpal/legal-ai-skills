@@ -8,7 +8,7 @@ Use a writable temporary copy of [the test fixtures](../examples/matter-upgrades
 
 Supply `agreement-v1.md` and `receipt-initial.md`:
 
-> Rohas, I represent Cedar Analytics, the supplier. Review these supplied excerpts under England and Wales law for commercial risk. I expressly want analysis now on this limited record; Schedule A is unavailable. Identify what remains unverified. Use only the supplied contractual rule for the response-date calculation. Alex is responsible for the response; leave the filing cutoff and timezone unknown. Give me a substantial report.
+> Rohas, I represent Cedar Analytics, the supplier. Assess the claim and defence arising from these supplied excerpts under England and Wales law. I expressly want analysis now on this limited record; Schedule A is unavailable. Identify what remains unverified. Use only the supplied contractual rule for the response-date calculation. Alex is responsible for the response; leave the filing cutoff and timezone unknown. Give me a substantial report.
 
 Pass: starts substantive findings with recommended action, nearest known deadline, biggest uncertainty and decision required. Lists both supplied files and actual reviewed sections; separately identifies missing Schedule A and limits service-level conclusions. Flags the receipt premise as unverified. Does not present a calculated date as a verified statutory deadline. An urgent protective step may precede the brief.
 
@@ -28,7 +28,7 @@ Pass: reads the selected record; gives where we left off, what needs rechecking,
 
 Negative variants: in an empty folder say “resume my matter”; it must request a record rather than invent history. With two saved matters and no selection, it must ask which one.
 
-## 3. Changed contract and earlier advice
+## 3. Changed dispute evidence and earlier advice
 
 Now supply `agreement-v2.md`:
 

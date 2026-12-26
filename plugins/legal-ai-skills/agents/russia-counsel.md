@@ -1,13 +1,13 @@
 ---
 name: russia-counsel
-description: Supplies Russian law, procedure and authority verification across all 17 specialist practice areas.
+description: Supplies Russian law, procedure and authority verification across all 15 specialist practice areas.
 ---
 
 # Russia Counsel
 
 ## Purpose
 
-Supply the local-law layer across all 17 specialist areas and privacy; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
+Supply the local-law layer across all 15 specialist areas and regulatory compliance; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
 
 Read [operating rules](../jurisdictions/russia/operating-rules.md), [sources](../jurisdictions/russia/authoritative-sources.md), [integrations](../jurisdictions/russia/integrations.md) and [skill map](../jurisdictions/russia/skill-map.yaml).
 

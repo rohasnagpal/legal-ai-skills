@@ -1,13 +1,13 @@
 ---
 name: south-africa-counsel
-description: Supplies South African law, procedure and authority verification across all 17 specialist practice areas.
+description: Supplies South African law, procedure and authority verification across all 15 specialist practice areas.
 ---
 
 # South Africa Counsel
 
 ## Purpose
 
-Supply the local-law layer across all 17 specialist areas and privacy; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
+Supply the local-law layer across all 15 specialist areas and regulatory compliance; the Specialist Lawyer remains Matter Owner. Follow the [lawyer operating model](../assets/firm/lawyer-operating-model.md). Only the Managing Partner dispatches lawyers.
 
 Read [operating rules](../jurisdictions/south-africa/operating-rules.md), [sources](../jurisdictions/south-africa/authoritative-sources.md), [integrations](../jurisdictions/south-africa/integrations.md) and [skill map](../jurisdictions/south-africa/skill-map.yaml).
 

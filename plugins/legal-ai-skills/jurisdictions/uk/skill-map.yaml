@@ -1,21 +1,18 @@
+---
 version: 1
 jurisdiction: uk
 agent: uk-counsel
-skill_count: 10
+skill_count: 7
 skills:
   corporate:
-    - uk-companies-act-compliance-checker
+  - uk-companies-act-compliance-checker
   disputes:
-    - england-wales-pre-action-protocol-checker
-    - england-wales-civil-claim-drafter
+  - england-wales-pre-action-protocol-checker
+  - england-wales-civil-claim-drafter
   employment:
-    - uk-employment-law-applicability-checker
-  privacy:
-    - uk-data-protection-compliance-checker
+  - uk-employment-law-applicability-checker
   insolvency:
-    - uk-insolvency-applicability-checker
+  - uk-insolvency-applicability-checker
   transaction_support:
-    - uk-transaction-approvals-checker
-    - uk-business-transfer-employment-reviewer
-    - uk-commercial-contract-reviewer
-    - uk-ip-ownership-diligence-checker
+  - uk-transaction-approvals-checker
+  - uk-business-transfer-employment-reviewer

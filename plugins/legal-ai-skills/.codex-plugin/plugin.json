@@ -1,7 +1,7 @@
 {
   "name": "legal-ai-skills",
-  "version": "4.9.0",
-  "description": "Legal AI Skills by Rohas Nagpal is a free, open-source AI law firm: a Managing Partner, 18 Specialist Lawyers, 15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), 494 legal skills, 32 workflows, official legal-research connectors, company registries, deadline and interest calculators, sanctions-list screening, and local document production.",
+  "version": "5.0.0",
+  "description": "Legal AI Skills by Rohas Nagpal is a free, open-source AI law firm: a Managing Partner, 16 Specialist Lawyers, 15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), 422 legal skills, 30 workflows, official legal-research connectors, company registries, deadline and interest calculators, sanctions-list screening, and local document production.",
   "author": {
     "name": "Rohas Nagpal",
     "email": "rohasnagpal@gmail.com",
@@ -16,7 +16,6 @@
     "law-firm",
     "legal-ai",
     "managing-partner",
-    "contracts",
     "litigation",
     "arbitration",
     "corporate",
@@ -29,9 +28,7 @@
     "consumer",
     "public-law",
     "regulatory",
-    "privacy",
     "employment",
-    "ip",
     "investigations",
     "compliance",
     "research",
@@ -103,8 +100,6 @@
         "RECAP_PAID_FETCH_ENABLED",
         "PACER_USERNAME",
         "PACER_PASSWORD",
-        "USPTO_API_KEY",
-        "USPTO_TSDR_API_KEY",
         "FCA_HANDBOOK_CONTRACT_FILE",
         "FCA_HANDBOOK_API_KEY",
         "FCA_HANDBOOK_API_TOKEN",
@@ -184,7 +179,7 @@
   "interface": {
     "displayName": "Legal AI Skills by Rohas",
     "shortDescription": "Your AI law firm",
-    "longDescription": "Legal AI Skills sets up an AI law firm inside Codex or Claude. A Managing Partner receives each matter, consults one of 15 Jurisdiction Counsel, appoints one of 18 Specialist Lawyers as Matter Owner, coordinates other lawyers and reviews the final work. The firm covers corporate, contracts, litigation, dispute resolution, criminal defence, family, real estate, tax, insolvency, banking and finance, employment, IP, compliance, consumer protection, public law, investigations, police and law enforcement, and legal research, with 494 legal skills, 32 workflows, official legal-research connectors, company registries, sanctions-list screening, deadline and interest calculators and local document production. Say Hello Rohas to begin.",
+    "longDescription": "Legal AI Skills sets up an AI law firm inside Codex or Claude. A Managing Partner receives each matter, consults one of 15 Jurisdiction Counsel, appoints one of 16 Specialist Lawyers as Matter Owner, coordinates other lawyers and reviews the final work. The firm covers corporate, litigation, dispute resolution, criminal defence, family, real estate, tax, insolvency, banking and finance, employment, compliance, consumer protection, public law, investigations, police and law enforcement, and legal research, with 422 legal skills, 30 workflows, official legal-research connectors, company registries, sanctions-list screening, deadline and interest calculators and local document production. Say Hello Rohas to begin.",
     "developerName": "Rohas Nagpal",
     "category": "Productivity",
     "capabilities": [
@@ -199,7 +194,7 @@
     "defaultPrompt": [
       "Hello Rohas",
       "My builder is two years late with my flat in Pune. What can I do?",
-      "Review this MSA for the customer, propose redlines and prepare negotiation positions."
+      "Assess this commercial dispute, identify evidence gaps and prepare a claim or defence plan."
     ]
   }
 }

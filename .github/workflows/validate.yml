@@ -111,3 +111,11 @@ jobs:
         run: |
           test -z "$(find dist -maxdepth 1 -name '*.zip' -print -quit)"
           test "$(find dist/openai-submission -name '*.zip' | wc -l | tr -d ' ')" = "1"
+
+      - name: Verify site export and removal exclusions
+        run: |
+          ruby scripts/export-site-data.rb /tmp/legal-ai-site.json
+          ruby scripts/check-removed-content.rb /tmp/legal-ai-site.json
+
+      - name: Prove removal guards reject reintroduced content
+        run: python3 scripts/test-removal-guards.py

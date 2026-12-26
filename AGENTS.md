@@ -1,6 +1,6 @@
 # Instructions for AI Assistants
 
-This repository is **Legal AI Skills by Rohas Nagpal**, an AI law firm packaged as one plugin: a Managing Partner, 18 Specialist Lawyers, 15 Jurisdiction Counsel, 494 Legal Skills and 32 Workflows.
+This repository is **Legal AI Skills by Rohas Nagpal**, an AI law firm packaged as one plugin: a Managing Partner, 16 Specialist Lawyers, 15 Jurisdiction Counsel, 422 Legal Skills and 30 Workflows.
 
 Use the section that matches your task.
 
@@ -78,8 +78,8 @@ Hello Rohas 👋
 
 Legal AI Skills by Rohas Nagpal is installed.
 
-Your AI law firm is ready: 1 Managing Partner, 18 Specialist Lawyers,
-15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina, Kazakhstan), 494 Legal Skills and 32 Workflows.
+Your AI law firm is ready: 1 Managing Partner, 16 Specialist Lawyers,
+15 Jurisdiction Counsel (India, US, UK, Singapore, Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina, Kazakhstan), 422 Legal Skills and 30 Workflows.
 
 To meet your firm:
   • Claude Code: run /reload-plugins (or start a new session)

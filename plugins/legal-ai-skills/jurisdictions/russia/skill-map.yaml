@@ -1,41 +1,36 @@
+---
 version: 1
 jurisdiction: russia
 agent: russia-counsel
-skill_count: 18
+skill_count: 15
 skills:
   corporate:
-    - russia-companies-compliance-checker
-  contracts:
-    - russia-contract-law-reviewer
+  - russia-companies-compliance-checker
   litigation:
-    - russia-civil-procedure-checker
+  - russia-civil-procedure-checker
   dispute_resolution:
-    - russia-arbitration-procedure-checker
+  - russia-arbitration-procedure-checker
   criminal:
-    - russia-criminal-procedure-checker
+  - russia-criminal-procedure-checker
   family:
-    - russia-family-law-applicability-checker
+  - russia-family-law-applicability-checker
   property:
-    - russia-property-law-reviewer
+  - russia-property-law-reviewer
   insolvency:
-    - russia-insolvency-applicability-checker
+  - russia-insolvency-applicability-checker
   banking_finance:
-    - russia-banking-finance-regulatory-checker
+  - russia-banking-finance-regulatory-checker
   employment:
-    - russia-employment-law-applicability-checker
-  ip:
-    - russia-ip-protection-checker
+  - russia-employment-law-applicability-checker
   compliance:
-    - russia-regulatory-compliance-checker
-  privacy:
-    - russia-data-protection-compliance-checker
+  - russia-regulatory-compliance-checker
   consumer:
-    - russia-consumer-remedies-checker
+  - russia-consumer-remedies-checker
   public_law:
-    - russia-public-law-remedies-checker
+  - russia-public-law-remedies-checker
   investigations:
-    - russia-investigation-evidence-checker
+  - russia-investigation-evidence-checker
   research:
-    - russia-authority-validator
+  - russia-authority-validator
   tax:
-    - russia-tax-applicability-checker
+  - russia-tax-applicability-checker

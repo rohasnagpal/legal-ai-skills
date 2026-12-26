@@ -18,7 +18,7 @@ The Matter Owner records the branches. Statutory, contractual, consumer and non-
 
 ## Matter Owner and team
 
-The [Litigation Lawyer](../agents/litigation-lawyer.md) leads with applicable jurisdiction counsel. Only the Managing Partner starts supporting lawyers. Request Consumer Protection for product and consumer routes, Real Estate for land interests, Employment for employment-related issues, Contracts for retainers and disclaimers, Investigations for evidence integrity and Legal Research for authority checks as needed.
+The [Litigation Lawyer](../agents/litigation-lawyer.md) leads with applicable jurisdiction counsel. Only the Managing Partner starts supporting lawyers. Request Consumer Protection for product and consumer routes, Real Estate for land interests, Employment for employment-related issues, Investigations for evidence integrity and Legal Research for authority checks as needed.
 
 Start with [civil-liability-analyst](../skills/civil-liability-analyst/SKILL.md), then use [negligence-analyst](../skills/negligence-analyst/SKILL.md), [professional-negligence-analyst](../skills/professional-negligence-analyst/SKILL.md), [defamation-analyst](../skills/defamation-analyst/SKILL.md), [nuisance-trespass-analyst](../skills/nuisance-trespass-analyst/SKILL.md), [misrepresentation-deceit-analyst](../skills/misrepresentation-deceit-analyst/SKILL.md) and [vicarious-liability-analyst](../skills/vicarious-liability-analyst/SKILL.md) where relevant. Reuse [product-liability-analyst](../skills/product-liability-analyst/SKILL.md), [damages-quantifier](../skills/damages-quantifier/SKILL.md) and [limitation-checker](../skills/limitation-checker/SKILL.md).
 
@@ -58,3 +58,7 @@ Provide an action brief, jurisdiction and date scope, party/cause/element/eviden
 ## Fallback behaviour
 
 If facts are incomplete, provide targeted intake and conditional issues rather than a merits opinion. Without authoritative material, identify the unverified local tests and mark law-dependent conclusions **UNVERIFIED — LIVE LEGAL RESEARCH UNAVAILABLE** where applicable. Countries without maintained modules can use bounded official-source research with disclosed limitations. Without subagents, perform the same workstreams sequentially with separately identified contributions; never claim independent review occurred.
+
+## Scope limits
+
+Contracts, IP, Cyber and Privacy standalone services are not included. Identify excluded issues as flags only, without undertaking their review, drafting or compliance work. Contract claims and defences, ordinary evidence, confidentiality and lawful-access safeguards remain in scope.

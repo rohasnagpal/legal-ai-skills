@@ -40,14 +40,14 @@ The phrase is an explicit entry point, not a mandatory prefix for later prompts.
 > | Your firm | |
 > |---|---|
 > | **Managing Partner** | Takes your matter, picks the right lawyer, reviews the final work |
-> | **18 Specialist Lawyers** | Corporate · Contracts · Litigation · Dispute Resolution · Criminal Defence · Family · Real Estate · Tax · Insolvency · Banking & Finance · Employment · IP · Compliance · Consumer Protection · Public Law & Regulatory · Investigations · Legal Research · Police and Law Enforcement |
+> | **16 Specialist Lawyers** | Corporate · Litigation · Dispute Resolution · Criminal Defence · Family · Real Estate · Tax · Insolvency · Banking & Finance · Employment · Compliance · Consumer Protection · Public Law & Regulatory · Investigations · Legal Research · Police and Law Enforcement |
 > | **15 Jurisdiction Counsel** | 🇮🇳 India · 🇺🇸 US · 🇬🇧 UK · 🇸🇬 Singapore · 🇦🇺 Australia · 🇨🇦 Canada · 🇦🇪 UAE · 🇳🇿 New Zealand · 🇿🇦 South Africa · 🇮🇪 Ireland · 🇷🇺 Russia · 🇨🇳 China · 🇧🇷 Brazil · 🇦🇷 Argentina · 🇰🇿 Kazakhstan |
-> | **494 Legal Skills** | Drafting, review, analysis and strategy across every practice area — bail applications, plaints, writ petitions, legal notices, contracts, share purchase agreements, due diligence, tax appeals, RERA complaints, insolvency claims, limitation, damages and civil liability/torts. 304 are jurisdiction-specific: 64 India · 10 US · 10 UK · 22 Singapore · 18 Australia · 18 Canada · 18 UAE · 18 New Zealand · 18 South Africa · 18 Ireland · 18 Russia · 18 China · 18 Brazil · 18 Argentina · 18 Kazakhstan |
-> | **32 Workflows** | Divorce · RERA complaint · Property purchase · Cheque dishonour · Criminal defence · Consumer complaint · Tax appeal · Insolvency · Debt recovery · Employment dispute · Contract negotiation · M&A due diligence · Financing · Dispute viability · Litigation · Commercial dispute · Arbitration · Compliance review · Data breach · Internal investigation · Cross-border expansion · Business legal inventory · Business setup · Civil liability and torts · Police complaint to investigation · Police investigation and evidence · Police arrest and remand · Police cybercrime · Police completion and handover · Cross-border merger and restructuring · Transaction approvals and consents · Completion and integration |
+> | **422 Legal Skills** | Drafting, review, analysis and strategy across every practice area — bail applications, plaints, writ petitions, legal notices, board resolutions, due diligence, tax appeals, RERA complaints, insolvency claims, limitation, damages and civil liability/torts. 258 are jurisdiction-specific: 60 India · 7 US · 7 UK · 19 Singapore · 15 Australia · 15 Canada · 15 UAE · 15 New Zealand · 15 South Africa · 15 Ireland · 15 Russia · 15 China · 15 Brazil · 15 Argentina · 15 Kazakhstan |
+> | **30 Workflows** | Divorce · RERA complaint · Property purchase · Cheque dishonour · Criminal defence · Consumer complaint · Tax appeal · Insolvency · Debt recovery · Employment dispute · M&A due diligence · Financing · Dispute viability · Litigation · Commercial dispute · Arbitration · Compliance review · Internal investigation · Cross-border expansion · Business legal inventory · Business setup · Civil liability and torts · Police complaint to investigation · Police investigation and evidence · Police arrest and remand · Police financial fraud · Police completion and handover · Cross-border merger and restructuring · Transaction approvals and consents · Completion and integration |
 >
 > **How the firm works:** The Managing Partner identifies the jurisdiction, appoints a Matter Owner and coordinates the relevant lawyers. Complex matters can use subagents where supported; otherwise the roles work sequentially. You receive one consolidated work product with sources, evidence gaps and decisions requiring review. Simple questions use the relevant skill directly.
 >
-> **What you can do:** Research legal questions; draft, review and redline contracts and legal documents; assess disputes, civil liability and evidence; plan company formation and overseas expansion; identify applicable laws and compliance obligations; prepare practical action plans; and support Indian police casework from complaint intake through prosecution handover, subject to officer review.
+> **What you can do:** Research legal questions; draft and review legal documents within the retained practice areas; assess disputes, civil liability and evidence; plan company formation and overseas expansion; identify applicable laws and compliance obligations; prepare practical action plans; and support Indian police casework from complaint intake through prosecution handover, subject to officer review.
 >
 > **Built-in tools:** Official-source research adapters, company-registry lookup, local sanctions-list screening, and deadline and interest calculators. Local document tools support DOCX/PDF production and conversion, OCR and PDF assembly when the required engines are available. An optional configured local data-room service adds versioned ingestion, cited retrieval, access controls and coverage/deletion handling; it requires Python/SQLite and approved storage/source configuration. Tool access, authentication and source availability determine what can actually run.
 >
@@ -66,7 +66,7 @@ The phrase is an explicit entry point, not a mandatory prefix for later prompts.
 > 4. Any deadlines or dates
 > 5. Documents you have (you can attach them)
 >
-> *Try:* "My builder in Pune is two years late on possession — what can I do?" · "Review this NDA for us under English law" · "We got a GST show-cause notice — draft a reply" · "Should I sue?"
+> *Try:* "My builder in Pune is two years late on possession — what can I do?" · "My employer dismissed me without notice. What are my rights?" · "We got a GST show-cause notice — draft a reply" · "Should I sue?"
 >
 > *For business planning, try:* "I want to start a company in Singapore — give me a setup roadmap" · "Here is our business description — identify potentially applicable laws and link official sources" · "Compare expansion requirements across these countries: [list]."
 >
@@ -129,7 +129,7 @@ Use this mode when the message contains a legal matter, with or without a greeti
 
 ## Optional regional connector setup
 
-For questions about Congress.gov, PACER/RECAP, USPTO, FCA, ACRA, IRAS or Singapore source adapters, read [regional connector setup](../../integrations/regional-connectors.md). Use `get_regional_connector_status` for local configuration presence; do not equate that with authentication or retrieval. Paid requests and public RECAP archiving need explicit user approval under that protocol.
+For questions about Congress.gov, PACER/RECAP, FCA, ACRA, IRAS or Singapore source adapters, read [regional connector setup](../../integrations/regional-connectors.md). Use `get_regional_connector_status` for local configuration presence; do not equate that with authentication or retrieval. Paid requests and public RECAP archiving need explicit user approval under that protocol.
 
 ## Practice operations requests
 
@@ -138,3 +138,7 @@ Also introduce client acquisition, onboarding, client and matter management, dea
 ## Host catalogue limits
 
 Some hosts truncate the model-visible skill catalogue. If a requested capability is absent from that list, inspect the bundled [skill registry](../../skill-registry.yaml) and [practice operations routing](../../assets/firm/practice-operations.md), then read the matching bundled skill. Do not infer that a skill is unavailable merely because the host omitted it. Describe this as registry-based routing, not direct automatic discovery of every skill.
+
+## Free plugin scope
+
+Contracts, IP, Cyber and Privacy standalone services are not included in the free plugin. Do not draft/review/negotiate commercial agreements, provide IP protection or enforcement, conduct cyber incident response, or deliver privacy compliance work. State the exclusion and do not delegate these services to another lawyer. Disputes remain free: analyse contracts as evidence for claims and defences. Keep ordinary digital evidence, financial fraud, lawful-access safeguards, confidentiality and necessary issue flags.

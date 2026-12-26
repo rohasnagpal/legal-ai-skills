@@ -23,7 +23,7 @@ Entity, locations, sector, products, activities, customers, regulator notices, c
 1. Map Commonwealth and state or territory obligations to the actual entity, activity and sector.
 2. Verify legislation, instruments, licences, exemptions, commencement and regulator powers, distinguishing guidance from binding requirements.
 3. Translate each applicable duty into controls, owner, evidence, frequency, deadline and remediation.
-4. Coordinate privacy, consumer, finance, employment and other specialist questions through the Managing Partner, and assess actual coverage gaps.
+4. Coordinate privacy (flag only; standalone privacy compliance is excluded), consumer, finance, employment and other specialist questions through the Managing Partner, and assess actual coverage gaps.
 
 ## Sources and verification
 

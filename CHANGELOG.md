@@ -1,5 +1,26 @@
 # Changelog
 
+## 5.0.0 — 2026-12-26
+
+- Remove standalone Contracts, IP, Cyber and Privacy services and their dedicated lawyers, workflows, integrations and tools from the free plugin.
+- Retain free disputes, general digital evidence, financial fraud and narrowed lending security work.
+- Prepare Privacy 360 AI alongside the other planned separate Pro packs.
+- Add exclusion checks for source, discovery, archives and site exports.
+- Limit M&A agreement checks to consent, assignment and change of control. Property, employment and lending work no longer includes general agreement drafting or review.
+- Rename the police cybercrime and financial fraud workflow to Police Financial Fraud.
+
+### Upgrading
+
+- Updating to 5.0.0 removes the excluded services from an existing installation. Version 4.9.0 remains available on the releases page.
+
+### Catalogue
+
+- 16 Specialist Lawyers, 15 Jurisdiction Counsel, 422 Legal Skills and 30 Workflows.
+
+### Limits
+
+- Software checks passed. The behavioural evaluations were not run against live Claude Code or Codex sessions.
+
 ## 4.9.0 — 2026-12-25
 
 ### Added

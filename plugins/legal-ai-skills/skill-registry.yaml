@@ -3,11 +3,11 @@
 version: 1
 generated_by: scripts/build-skill-registry.rb
 counts:
-  legal_skills: 494
-  specialist_lawyers: 18
+  legal_skills: 422
+  specialist_lawyers: 16
   jurisdiction_counsel: 15
-  workflows: 32
-  jurisdiction_specific_skills: 304
+  workflows: 30
+  jurisdiction_specific_skills: 258
 skills:
 - skill_id: activity-decision-logger
   name: Activity and Decision Logger
@@ -196,17 +196,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Argentina: Check consumer status, federal substantive protections, contracts, advertising, product/service responsibility and the competent local administrative or judicial remedy.'
-- skill_id: argentina-contract-law-reviewer
-  name: Argentine Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: argentina
-  owner: contracts-lawyer
-  shared_with:
-  - argentina-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Argentina: Check the Civil and Commercial Code, special statutes, mandatory consumer rules, authority, good faith, remedies and applicable choice-of-law rules against the actual transaction.'
 - skill_id: argentina-counsel
   name: Argentina Counsel
   category: firm-operations
@@ -228,16 +217,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Argentina: Identify the competent federal or local criminal system, procedural stage and implementation of procedural reforms; verify arrest, defence, evidence, bail and appeal rules before advising.'
-- skill_id: argentina-data-protection-compliance-checker
-  name: Argentine Data Protection Compliance Checker
-  category: review
-  practice_area: jurisdiction
-  jurisdiction: argentina
-  owner: argentina-counsel
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Argentina: Check personal-data roles, territorial scope, current legislation and AAIP instruments, lawful processing, security, rights, transfers, notifications and any applicable local rules.'
 - skill_id: argentina-employment-law-applicability-checker
   name: Argentine Employment Law Applicability Checker
   category: review
@@ -282,17 +261,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Argentina: Identify lawful access, privilege, privacy, labour and criminal-process constraints; preserve evidence and provenance without assuming permission to access private accounts or export records.'
-- skill_id: argentina-ip-protection-checker
-  name: Argentine IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: argentina
-  owner: ip-lawyer
-  shared_with:
-  - argentina-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Argentina: Identify each IP right, territory, ownership, registration route and competent authority; verify industrial-property and copyright sources separately, licensing and enforcement.'
 - skill_id: argentina-property-law-reviewer
   name: Argentine Property Law Reviewer
   category: review
@@ -444,17 +412,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assess guarantees, misleading conduct, unfair terms and available remedies on the actual evidence and statutory definitions.
-- skill_id: australia-contract-law-reviewer
-  name: Australian Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: australia
-  owner: contracts-lawyer
-  shared_with:
-  - australia-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Use contract-reviewer and redline-proposer for clause-level findings and exact replacements supported by Australian authority.
 - skill_id: australia-counsel
   name: Australia Counsel
   category: firm-operations
@@ -476,17 +433,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Identify Commonwealth or state or territory offences and the applicable investigation, arrest, bail, evidence and prosecution procedure.
-- skill_id: australia-data-protection-compliance-checker
-  name: Australian Data Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: australia
-  owner: compliance-lawyer
-  shared_with:
-  - australia-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Map collection, use, disclosure, security, access, correction, retention and overseas disclosure against verified obligations.
 - skill_id: australia-employment-law-applicability-checker
   name: Australian Employment Law Applicability Checker
   category: review
@@ -531,17 +477,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Verify applicable Commonwealth and state or territory evidence, surveillance, privacy and compulsory production rules.
-- skill_id: australia-ip-protection-checker
-  name: Australian IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: australia
-  owner: ip-lawyer
-  shared_with:
-  - australia-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Verify ownership, assignments, licences, registration status and relevant IP Australia or other authorised records.
 - skill_id: australia-property-law-reviewer
   name: Australian Property Law Reviewer
   category: review
@@ -705,17 +640,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Brazilian: Check Consumer Defence Code coverage, unfair terms/practices, product liability, administrative complaints and court remedies.'
-- skill_id: brazil-contract-law-reviewer
-  name: Brazilian Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: brazil
-  owner: contracts-lawyer
-  shared_with:
-  - brazil-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Brazilian: Check Civil Code, mandatory consumer rules, good faith, authority, remedies and choice-of-law and forum treatment.'
 - skill_id: brazil-counsel
   name: Brazil Counsel
   category: firm-operations
@@ -737,16 +661,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Brazilian: Check offence elements, police investigation, detention, defence rights, pretrial release, prosecution and admissibility.'
-- skill_id: brazil-data-protection-compliance-checker
-  name: Brazilian Data Protection Compliance Checker
-  category: review
-  practice_area: jurisdiction
-  jurisdiction: brazil
-  owner: brazil-counsel
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Brazilian: Check LGPD coverage, roles, lawful bases, rights, ANPD rules, security, breach notification and international transfers.'
 - skill_id: brazil-employment-law-applicability-checker
   name: Brazilian Employment Law Applicability Checker
   category: review
@@ -791,17 +705,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Brazilian: Check lawful evidence collection, LGPD, employment procedure, privilege, anti-corruption reporting and chain of custody.'
-- skill_id: brazil-ip-protection-checker
-  name: Brazilian IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: brazil
-  owner: ip-lawyer
-  shared_with:
-  - brazil-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Brazilian: Check INPI registration, copyright, ownership, territorial effect, licensing and judicial/administrative enforcement.'
 - skill_id: brazil-property-law-reviewer
   name: Brazilian Property Law Reviewer
   category: review
@@ -846,16 +749,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Brazilian: Check federal/state/municipal tax competence, tax period and reform transitions; verify rates, credits, filings and administrative/judicial challenge.'
-- skill_id: breach-response-planner
-  name: Breach Response Planner
-  category: advice-and-planning
-  practice_area: compliance
-  jurisdiction: neutral
-  owner: compliance-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Coordinate legal and operational response to suspected personal-data breaches, including containment, evidence preservation, fact development, role analysis, harm assessment, regulator and individual notification decisions, contractual notices, communications, remediation, and post-incident review.
 - skill_id: brief-to-counsel-drafter
   name: Brief to Counsel Drafter
   category: drafting
@@ -866,16 +759,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Prepare focused, confidential briefs or instructions to counsel covering the mandate, procedural position, material facts, issues, record, authorities, questions, hearing logistics, and deliverables.
-- skill_id: builder-buyer-agreement-reviewer
-  name: Builder-Buyer Agreement Reviewer
-  category: review
-  practice_area: real-estate
-  jurisdiction: neutral
-  owner: real-estate-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Reviews an agreement for sale, allotment letter or builder-buyer agreement for an under-construction or off-plan property from the buyer's or developer's side — possession date and extensions, payment plan, delay compensation, specifications, carpet area, cancellation and refund, transfer, defects liability and dispute terms — and compares it with any mandatory or prescribed form flagged by jurisdiction counsel.
 - skill_id: canada-arbitration-procedure-checker
   name: Canadian Arbitration Procedure Checker
   category: review
@@ -942,17 +825,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Canadian: Check provincial/territorial consumer, distance-sale and product rules alongside federal competition claims; confirm protected buyer and class-action forum.'
-- skill_id: canada-contract-law-reviewer
-  name: Canadian Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: canada
-  owner: contracts-lawyer
-  shared_with:
-  - canada-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Canadian: Identify Quebec civil-law versus common-law contract rules, consumer coverage, language requirements and province-specific mandatory protections.'
 - skill_id: canada-counsel
   name: Canada Counsel
   category: firm-operations
@@ -974,17 +846,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Canadian: Separate federal offence law from provincial administration, prosecution procedure, bail, youth justice and Charter remedies.'
-- skill_id: canada-data-protection-compliance-checker
-  name: Canadian Data Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: canada
-  owner: compliance-lawyer
-  shared_with:
-  - canada-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Canadian: Determine federal private-sector, provincial substantially similar, health and public-sector privacy regimes separately, including Quebec language and transfer questions.'
 - skill_id: canada-employment-law-applicability-checker
   name: Canadian Employment Law Applicability Checker
   category: review
@@ -1029,17 +890,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Canadian: Map federal/provincial privacy, employment, privilege and criminal-investigation constraints; assess lawful collection and Indigenous or language issues on actual facts.'
-- skill_id: canada-ip-protection-checker
-  name: Canadian IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: canada
-  owner: ip-lawyer
-  shared_with:
-  - canada-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Canadian: Distinguish federal patent, trademark and copyright rights from provincial contractual remedies and Quebec moral-rights/assignment terminology; verify CIPO records.'
 - skill_id: canada-property-law-reviewer
   name: Canadian Property Law Reviewer
   category: review
@@ -1125,16 +975,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Plans what a party should disclose, hold back, or route through the mediator during a private mediation caucus — sorting information into what to tell the mediator only versus what to authorise for the other side, protecting the bottom line by default, and never assuming the mediation's confidentiality rules without confirming them.
-- skill_id: cease-desist-drafter
-  name: Cease and Desist Drafter
-  category: drafting
-  practice_area: ip
-  jurisdiction: neutral
-  owner: ip-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Draft proportionate, source-backed intellectual-property cease and desist notices.
 - skill_id: chain-of-custody-documenter
   name: Chain of Custody Documenter
   category: drafting
@@ -1255,17 +1095,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Chinese: Check consumer status, mandatory protections, platform duties, product quality, complaints and remedies.'
-- skill_id: china-contract-law-reviewer
-  name: Chinese Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: china
-  owner: contracts-lawyer
-  shared_with:
-  - china-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Chinese: Check Civil Code contract rules, mandatory protections, authority, liability and choice-of-law and forum issues.'
 - skill_id: china-counsel
   name: China Counsel
   category: firm-operations
@@ -1287,16 +1116,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Chinese: Check offence elements, investigation, detention, defence access, bail-related measures, prosecution and evidence rules.'
-- skill_id: china-data-protection-compliance-checker
-  name: Chinese Data Protection Compliance Checker
-  category: review
-  practice_area: jurisdiction
-  jurisdiction: china
-  owner: china-counsel
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Chinese: Check personal-information, cybersecurity and data-security regimes, localisation and applicable cross-border transfer mechanisms.'
 - skill_id: china-employment-law-applicability-checker
   name: Chinese Employment Law Applicability Checker
   category: review
@@ -1341,17 +1160,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Chinese: Check lawful collection, personal information, state secrets, privilege limits, employment procedure and cross-border evidence restrictions.'
-- skill_id: china-ip-protection-checker
-  name: Chinese IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: china
-  owner: ip-lawyer
-  shared_with:
-  - china-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Chinese: Check CNIPA registration routes, copyright, ownership, territorial effect and administrative versus judicial enforcement.'
 - skill_id: china-property-law-reviewer
   name: Chinese Property Law Reviewer
   category: review
@@ -1450,16 +1258,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Verifies, quantifies and classifies creditor claims in an Indian insolvency process.
-- skill_id: clause-comparator
-  name: Clause Comparator
-  category: analysis
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Compares the same clause or provision across draft rounds, precedents, public agreements or a portfolio and reports what differs in wording and effect.
 - skill_id: client-intake
   name: Client Intake
   category: other
@@ -1632,38 +1430,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Drafts the two sides of a consumer-forum pleading — the complaint (complainant side) or the reply/written statement (opposite-party side).
-- skill_id: contract-drafter
-  name: Contract Drafter
-  category: drafting
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Drafts a complete contract from a term sheet, negotiated heads or plain instructions — parties, recitals, definitions, operative clauses, schedules and boilerplate — in a specified posture and matched to a supplied or requested precedent.
-- skill_id: contract-reviewer
-  name: Contract Reviewer
-  category: review
-  practice_area: banking-finance
-  jurisdiction: neutral
-  owner: banking-finance-lawyer
-  shared_with:
-  - ip-lawyer
-  - contracts-lawyer
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Reviews an entire draft or executed commercial contract, or an expressly scoped set of related provisions, from one identified party's perspective and produces ranked risks, exact clause citations and negotiation recommendations.
-- skill_id: contract-summariser
-  name: Contract Summariser
-  category: research-and-documents
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Produces a short, factual, neutral summary of what a contract actually does — the parties, what is being exchanged, the key commercial terms, and the handful of provisions worth knowing before reading the whole document.
 - skill_id: costing-estimator
   name: Costing Estimator
   category: analysis
@@ -1734,16 +1500,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Tests whether evidence in a criminal case is admissible and how much weight it carries — confessions and statements to police, electronic records and their certification, recovery and seizure, identification, expert and forensic evidence, hearsay, chain of custody, and illegally obtained evidence — and plans objections and challenges.
-- skill_id: cross-border-transfer-analyst
-  name: Cross-Border Transfer Analyst
-  category: analysis
-  practice_area: compliance
-  jurisdiction: neutral
-  owner: compliance-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Analyse cross-border personal-data transfers, remote access, hosting, support, disclosures, and onward transfers.
 - skill_id: cross-examination-planner
   name: Cross-Examination Planner
   category: advice-and-planning
@@ -1766,17 +1522,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Build Indian custody timelines, review safeguards and prepare record-based remand drafts with verified legal limits.
-- skill_id: cybercrime-complaint-triage
-  name: Cybercrime Complaint Triage
-  category: other
-  practice_area: police-law-enforcement
-  jurisdiction: india
-  owner: police-law-enforcement-lawyer
-  shared_with:
-  - india-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Triage Indian cybercrime complaints, prioritise lawful preservation and build an initial transaction and digital-evidence inventory.
 - skill_id: damages-quantifier
   name: Damages Quantifier
   category: analysis
@@ -1787,17 +1532,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Builds a general civil or commercial damages claim head by head, using only the figures actually supplied — contractual damages (expectation and reliance loss), lost profits, wasted expenditure, interest, and mitigation adjustments — showing the arithmetic and flagging any head claimed without a supporting figure.
-- skill_id: data-processing-agreement-reviewer
-  name: Data Processing Agreement Reviewer
-  category: review
-  practice_area: compliance
-  jurisdiction: neutral
-  owner: compliance-lawyer
-  shared_with:
-  - contracts-lawyer
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Review and draft data-processing agreements and privacy schedules for controller-processor, fiduciary-processor, joint-controller, service-provider, or independent-controller relationships.
 - skill_id: deal-structure-analyst
   name: Deal Structure Analyst
   category: analysis
@@ -1859,16 +1593,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Drafts a pre-litigation demand notice — the formal letter setting out a claim, particularising the facts and the amount or relief demanded, and requiring specific action by a stated deadline.
-- skill_id: development-agreement-reviewer
-  name: Development Agreement Reviewer
-  category: review
-  practice_area: real-estate
-  jurisdiction: neutral
-  owner: real-estate-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Reviews a development agreement or joint development agreement for land, from the landowner's or the developer's side — the area or revenue-sharing mechanics, construction timeline and delay consequences, the power of attorney granted to the developer, and the security protecting the landowner's interest during construction.
 - skill_id: digital-evidence-reviewer
   name: Digital Evidence Reviewer
   category: review
@@ -1941,27 +1665,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Advises a person facing domestic violence or abuse on immediate safety steps and the legal protection available — protection, residence, monetary, custody and non-molestation or occupation orders, emergency and interim relief, police and criminal routes — under the law confirmed by jurisdiction counsel, and identifies the evidence to gather safely.
-- skill_id: dpdp-compliance-checker
-  name: India DPDP Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: india
-  owner: compliance-lawyer
-  shared_with:
-  - india-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Assess a processing activity against India's Digital Personal Data Protection Act, 2023, Digital Personal Data Protection Rules, 2025, commencement notifications, corrigenda, exemptions, and sector rules.
-- skill_id: dpia-documenter
-  name: DPIA Documenter
-  category: drafting
-  practice_area: compliance
-  jurisdiction: neutral
-  owner: compliance-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Screen, conduct, and document data-protection or privacy impact assessments for new or changed processing.
 - skill_id: ecommerce-consumer-compliance-checker
   name: E-commerce Consumer Compliance Checker
   category: review
@@ -1972,16 +1675,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Checks an e-commerce platform's or online seller's consumer-law compliance — mandatory disclosures, pricing and country of origin, returns and refunds, cancellation, grievance officer and complaint handling, seller information, dark patterns, fake reviews, flash sales, and marketplace versus inventory model duties — against the consumer and e-commerce rules confirmed by jurisdiction counsel.
-- skill_id: employment-contract-drafter
-  name: Employment Contract Drafter
-  category: drafting
-  practice_area: employment
-  jurisdiction: neutral
-  owner: employment-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Drafts jurisdiction-specific employment agreements and offer terms with coherent compensation, duties, IP, confidentiality, restraints and termination provisions.
 - skill_id: encumbrance-analyst
   name: Encumbrance Analyst
   category: analysis
@@ -2058,16 +1751,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Analyse and draft responses to regulatory examinations, inspection findings, deficiency letters, information requests, supervisory observations, and show-cause notices.
-- skill_id: facility-agreement-drafter
-  name: Facility Agreement Drafter
-  category: drafting
-  practice_area: banking-finance
-  jurisdiction: neutral
-  owner: banking-finance-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Drafts a loan or credit facility agreement — term loan, revolving, working capital or bridge facility, bilateral or club — from an agreed term sheet for the lender or borrower, covering commitment, purpose, conditions precedent, drawdown, interest and fees, repayment and prepayment, representations, undertakings, financial covenants, events of default, security and guarantee links, and boilerplate, with every open commercial point flagged rather than invented.
 - skill_id: family-court-procedure-checker
   name: Family Court Procedure Checker
   category: review
@@ -2283,16 +1966,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Analyses which forum and which jurisdiction's law could apply to a dispute, and what actually turns on the choice — substantive law, procedure, remedies, enforcement of judgment — checking any contractual forum-selection or arbitration clause first, and never asserting a jurisdictional rule or a forum's procedural practice from memory.
-- skill_id: founders-agreement-drafter
-  name: Founders' Agreement Drafter
-  category: drafting
-  practice_area: corporate
-  jurisdiction: neutral
-  owner: corporate-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Drafts a founders' agreement — equity split and roles, reverse vesting of founder equity, IP assignment, decision-making and deadlock provisions, and leaver mechanics — treating an undecided vesting schedule as the single most important open question rather than filling it in with a default.
 - skill_id: fraud-pattern-analyst
   name: Fraud Pattern Analyst
   category: analysis
@@ -2304,16 +1977,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Identify, test, and prioritise fraud hypotheses and control failures in transactional records.
-- skill_id: government-contract-reviewer
-  name: Government Contract Reviewer
-  category: review
-  practice_area: public-law
-  jurisdiction: neutral
-  owner: public-law-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Review contracts with governments, public bodies, state-owned entities, and public funders for authority, procurement-document hierarchy, fiscal and public-law constraints, audit, transparency, integrity, performance, change, termination, and disputes.
 - skill_id: gst-compliance-analyst
   name: GST Compliance Analyst
   category: analysis
@@ -2355,16 +2018,6 @@ skills:
   counts_as_legal_skill: false
   review_required: false
   summary: Front door of Legal AI Skills by Rohas Nagpal.
-- skill_id: indemnity-liability-analyst
-  name: Indemnity & Liability Analyst
-  category: analysis
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Analyses the warranty, indemnity, exclusion, cap and insurance provisions in a contract as one interacting system for one identified party.
 - skill_id: india-counsel
   name: India Counsel
   category: firm-operations
@@ -2398,16 +2051,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Builds a response strategy for a legal notice governed by Indian law before drafting the reply.
-- skill_id: infringement-analyst
-  name: Infringement Analyst
-  category: analysis
-  practice_area: ip
-  jurisdiction: neutral
-  owner: ip-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Analyse alleged intellectual-property infringement element by element, including title, subsistence, scope, acts, territorial nexus, defences, evidence, causation, and remedies.
 - skill_id: input-tax-credit-dispute-analyst
   name: Input Tax Credit Dispute Analyst
   category: analysis
@@ -2471,36 +2114,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Drafts neutral, evidence-led investigation reports — internal, regulatory, workplace, fraud, compliance, or other — that separate allegation, evidence, credibility, finding, limitations, and recommendation, written for a reviewer who was not present.
-- skill_id: investment-and-shareholder-agreement-reviewer
-  name: Investment and Shareholder Agreement Reviewer
-  category: review
-  practice_area: corporate
-  jurisdiction: neutral
-  owner: corporate-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Reviews venture and private-investment documents — term sheets, letters of intent, share subscription agreements, shareholders' agreements, investment agreements, joint-venture agreements, constitutional rights packages, and side letters — from one identified party's position (founder, investor, majority, minority, company, or JV partner).
-- skill_id: ip-assignment-drafter
-  name: IP Assignment Drafter
-  category: drafting
-  practice_area: ip
-  jurisdiction: neutral
-  owner: ip-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Draft and review transfers of intellectual-property ownership.
-- skill_id: ip-portfolio-analyst
-  name: IP Portfolio Analyst
-  category: analysis
-  practice_area: ip
-  jurisdiction: neutral
-  owner: ip-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Audit an intellectual-property portfolio for ownership, protection, scope, deadlines, territorial coverage, use, value, encumbrances, and enforcement risk.
 - skill_id: ireland-arbitration-procedure-checker
   name: Irish Arbitration Procedure Checker
   category: review
@@ -2567,17 +2180,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Irish: Verify Irish/EU consumer contracts, unfair practices, digital goods/services and product-safety coverage; identify CCPC and court/redress routes.'
-- skill_id: ireland-contract-law-reviewer
-  name: Irish Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: ireland
-  owner: contracts-lawyer
-  shared_with:
-  - ireland-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Irish: Verify Irish contract law, statutory consumer protections and applicable EU instruments; assess choice of law and forum separately.'
 - skill_id: ireland-counsel
   name: Ireland Counsel
   category: firm-operations
@@ -2599,17 +2201,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Irish: Identify Garda investigation and competent criminal court; verify detention authority, legal assistance, bail, disclosure and evidentiary challenges.'
-- skill_id: ireland-data-protection-compliance-checker
-  name: Irish Data Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: ireland
-  owner: compliance-lawyer
-  shared_with:
-  - ireland-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Irish: Assess GDPR, Irish implementing law and ePrivacy rules, controller/processor duties, DPC competence, transfers and breach notifications.'
 - skill_id: ireland-employment-law-applicability-checker
   name: Irish Employment Law Applicability Checker
   category: review
@@ -2654,17 +2245,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Irish: Assess Irish/EU data protection, workplace procedure, privilege and protected-disclosure rules; distinguish internal findings from Garda or regulator powers.'
-- skill_id: ireland-ip-protection-checker
-  name: Irish IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: ireland
-  owner: ip-lawyer
-  shared_with:
-  - ireland-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Irish: Separate Irish IPOI registrations, EUIPO/EPO routes and copyright; verify territorial effect, ownership and Irish/EU enforcement rather than assuming UK coverage.'
 - skill_id: ireland-property-law-reviewer
   name: Irish Property Law Reviewer
   category: review
@@ -2785,17 +2365,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Kazakhstan: Check national consumer status, mandatory protections, advertising, product/service claims and forum; verify any relevant special regime rather than assuming AIFC terms waive national protections.'
-- skill_id: kazakhstan-contract-law-reviewer
-  name: Kazakhstani Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: kazakhstan
-  owner: contracts-lawyer
-  shared_with:
-  - kazakhstan-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Kazakhstan: Verify the national Civil Code or applicable AIFC contract framework, authority, mandatory protections, terms, remedies, governing law and forum; do not assume English-law principles govern a national contract.'
 - skill_id: kazakhstan-counsel
   name: Kazakhstan Counsel
   category: firm-operations
@@ -2817,16 +2386,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Kazakhstan: Check national criminal and criminal-procedure sources, offence date, arrest, defence, evidence, bail, trial and appeal; do not substitute an AIFC commercial procedure.'
-- skill_id: kazakhstan-data-protection-compliance-checker
-  name: Kazakhstani Data Protection Compliance Checker
-  category: review
-  practice_area: jurisdiction
-  jurisdiction: kazakhstan
-  owner: kazakhstan-counsel
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Kazakhstan: Check national personal-data rules and any applicable AIFC data-protection regime, roles, processing, storage, security, rights, transfers and notifications; do not assume one regime excludes the other.'
 - skill_id: kazakhstan-employment-law-applicability-checker
   name: Kazakhstani Employment Law Applicability Checker
   category: review
@@ -2871,17 +2430,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Kazakhstan: Identify lawful access and evidence collection, privilege, employment, privacy, criminal and cross-border constraints; preserve source integrity without assuming national/AIFC authority to access private records.'
-- skill_id: kazakhstan-ip-protection-checker
-  name: Kazakhstani IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: kazakhstan
-  owner: ip-lawyer
-  shared_with:
-  - kazakhstan-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Kazakhstan: Identify right, territory, ownership, competent registration authority and applicable national or AIFC provisions; verify registration, licensing and enforcement rather than inferring protection from company registration.'
 - skill_id: kazakhstan-property-law-reviewer
   name: Kazakhstani Property Law Reviewer
   category: review
@@ -2957,16 +2505,6 @@ skills:
   counts_as_legal_skill: true
   review_required: false
   summary: Acts as an interactive legal tutor for learning a law, legal subject, doctrine, judgment, procedure, or legal concept.
-- skill_id: lease-reviewer
-  name: Lease Reviewer
-  category: review
-  practice_area: real-estate
-  jurisdiction: neutral
-  owner: real-estate-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Reviews a commercial or residential lease, tenancy agreement or leave-and-licence agreement for a landlord or tenant — classification as lease or licence, term and renewal, rent and escalation, deposit, use, repairs, alterations, assignment and subletting, break and termination, lock-in, eviction protection, registration and stamp duty — and flags terms overridden by tenancy statutes confirmed by jurisdiction counsel.
 - skill_id: legal-document-producer
   name: Legal Document Producer
   category: research-and-documents
@@ -3131,17 +2669,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assesses whether and how to pursue, defend, settle or further investigate a civil, commercial, regulatory or arbitral dispute.
-- skill_id: loan-agreement-reviewer
-  name: Loan Agreement Reviewer
-  category: review
-  practice_area: banking-finance
-  jurisdiction: india
-  owner: banking-finance-lawyer
-  shared_with:
-  - india-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Reviews Indian loan and facility agreements from the borrower, lender, guarantor or security-provider perspective, integrating commercial terms, interest and charges, covenants, defaults, acceleration, security, enforcement and applicable RBI conduct requirements.
 - skill_id: loan-default-analyst
   name: Loan Default Analyst
   category: analysis
@@ -3161,7 +2688,7 @@ skills:
   shared_with: []
   counts_as_legal_skill: true
   review_required: true
-  summary: Plans and performs legal due diligence for acquisitions, investments, mergers, asset purchases, joint ventures, and exits, producing a tailored request list, completeness assessment, evidence-linked issue log, red-flag report, and deal-document recommendations.
+  summary: Plans and performs legal due diligence for acquisitions, investments, mergers, asset purchases, joint ventures, and exits, producing a tailored request list, completeness assessment, evidence-linked issue log, red-flag report, and approval and closing recommendations.
 - skill_id: maintenance-calculator
   name: Maintenance Calculator
   category: analysis
@@ -3208,13 +2735,11 @@ skills:
   - consumer-protection-lawyer
   - public-law-lawyer
   - employment-lawyer
-  - ip-lawyer
   - compliance-lawyer
   - investigations-lawyer
   - dispute-resolution-lawyer
   - litigation-lawyer
   - corporate-lawyer
-  - contracts-lawyer
   - legal-research-lawyer
   - managing-partner
   counts_as_legal_skill: true
@@ -3270,16 +2795,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assess alleged negligent conduct, duty, standard, breach, causation, damage and defences under verified local law.
-- skill_id: negotiation-position-planner
-  name: Negotiation Position Planner
-  category: advice-and-planning
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Builds an opening position, fallback, minimum acceptable position, walk-away line and concession logic for contract negotiations.
 - skill_id: new-zealand-arbitration-procedure-checker
   name: New Zealand Arbitration Procedure Checker
   category: review
@@ -3346,17 +2861,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'New Zealand: Assess Consumer Guarantees/Fair Trading scope, contracting-out conditions, product safety and Commerce Commission or Disputes Tribunal pathways.'
-- skill_id: new-zealand-contract-law-reviewer
-  name: New Zealand Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: new-zealand
-  owner: contracts-lawyer
-  shared_with:
-  - new-zealand-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'New Zealand: Verify contract formation and statutory remedies, fair trading and consumer guarantees, unfair terms and contracting-out conditions.'
 - skill_id: new-zealand-counsel
   name: New Zealand Counsel
   category: firm-operations
@@ -3378,17 +2882,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'New Zealand: Verify New Zealand criminal procedure, offence category, bail, disclosure, youth forum and evidence; identify urgent custody safeguards.'
-- skill_id: new-zealand-data-protection-compliance-checker
-  name: New Zealand Data Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: new-zealand
-  owner: compliance-lawyer
-  shared_with:
-  - new-zealand-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'New Zealand: Verify Privacy Act scope, agency duties, information privacy principles, overseas disclosures and notifiable breach conditions.'
 - skill_id: new-zealand-employment-law-applicability-checker
   name: New Zealand Employment Law Applicability Checker
   category: review
@@ -3433,17 +2926,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'New Zealand: Verify NZ privacy, surveillance, evidence and employment good-faith constraints; document lawful collection, privilege and regulator disclosure obligations.'
-- skill_id: new-zealand-ip-protection-checker
-  name: New Zealand IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: new-zealand
-  owner: ip-lawyer
-  shared_with:
-  - new-zealand-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'New Zealand: Check IPONZ registrations, copyright and moral rights, employee/commissioned ownership and Māori cultural interests where relevant; distinguish registry and court remedies.'
 - skill_id: new-zealand-property-law-reviewer
   name: New Zealand Property Law Reviewer
   category: review
@@ -3508,16 +2990,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Assess land interference, nuisance and trespass claims or local equivalents, with possession, attribution, evidence and remedies.
-- skill_id: obligations-extractor
-  name: Obligations Extractor
-  category: analysis
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Pulls every obligation, deadline, condition and notice requirement out of a contract into a structured ledger, without evaluating whether any of it is fair, onerous or negotiable.
 - skill_id: offence-ingredients-analyst
   name: Offence Ingredients Analyst
   category: analysis
@@ -3701,16 +3173,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Maps the authorities on a specific legal point and how they relate to each other — which follows which, which distinguishes or overrules another, where a genuine split exists — sourcing every case's existence, citation, and holding only from material retrieved this session or supplied by the user.
-- skill_id: privacy-policy-drafter
-  name: Privacy Policy Drafter
-  category: drafting
-  practice_area: compliance
-  jurisdiction: neutral
-  owner: compliance-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Draft and audit external privacy policies, collection notices, employee notices, child-facing notices, just-in-time notices, and layered disclosures.
 - skill_id: privilege-log-builder
   name: Privilege Log Builder
   category: drafting
@@ -3803,16 +3265,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Reviews proposed or completed legal redactions for an identified disclosure, filing, publication, investigation, or information-access process.
-- skill_id: redline-proposer
-  name: Redline Proposer
-  category: other
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Produces complete replacement wording for one problem clause or a short related group, from the strongest credible position to the minimum acceptable fallback.
 - skill_id: regulatory-appeal-planner
   name: Regulatory Appeal Planner
   category: advice-and-planning
@@ -4006,17 +3458,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Russian: Check consumer status, mandatory protections, product safety, complaint forum and remedies.'
-- skill_id: russia-contract-law-reviewer
-  name: Russian Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: russia
-  owner: contracts-lawyer
-  shared_with:
-  - russia-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Russian: Check Civil Code formation, mandatory terms, performance, liability, termination and choice-of-law rules; verify sanctions and countermeasure effects separately.'
 - skill_id: russia-counsel
   name: Russia Counsel
   category: firm-operations
@@ -4038,16 +3479,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Russian: Check criminal offence elements, investigation powers, detention, defence access, bail or other restraint and admissibility against current codes.'
-- skill_id: russia-data-protection-compliance-checker
-  name: Russian Data Protection Compliance Checker
-  category: review
-  practice_area: jurisdiction
-  jurisdiction: russia
-  owner: russia-counsel
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Russian: Check personal-data processing, localisation, cross-border transfer, security, notification and Roskomnadzor requirements.'
 - skill_id: russia-employment-law-applicability-checker
   name: Russian Employment Law Applicability Checker
   category: review
@@ -4092,17 +3523,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'Russian: Check lawful evidence collection, privacy, employment procedure, privilege, reporting and state-secret restrictions.'
-- skill_id: russia-ip-protection-checker
-  name: Russian IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: russia
-  owner: ip-lawyer
-  shared_with:
-  - russia-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'Russian: Check territorial rights, Rospatent procedures, ownership, licensing and enforcement; verify any current special measures.'
 - skill_id: russia-property-law-reviewer
   name: Russian Property Law Reviewer
   category: review
@@ -4368,17 +3788,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Singapore consumer transactions, unfair practices, defective goods and dispute routes.
-- skill_id: singapore-contract-law-reviewer
-  name: Singapore Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: singapore
-  owner: contracts-lawyer
-  shared_with:
-  - singapore-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Singapore-governed commercial contracts, remedies and negotiation positions.
 - skill_id: singapore-corporate-registry-diligence-reviewer
   name: Singapore Corporate Registry Diligence Reviewer
   category: review
@@ -4399,7 +3808,7 @@ skills:
   shared_with: []
   counts_as_legal_skill: false
   review_required: true
-  summary: Applies the firm's Singapore jurisdiction layer across all practice areas, including corporate, contracts, civil disputes, arbitration, criminal, family, property, tax, insolvency, banking, employment, IP, compliance, privacy, consumer, public law, investigations and legal research.
+  summary: Applies the firm's Singapore jurisdiction layer across all practice areas, including corporate, civil disputes, arbitration, criminal, family, property, tax, insolvency, banking, employment, compliance, consumer, public law, investigations and legal research.
 - skill_id: singapore-criminal-procedure-checker
   name: Singapore Criminal Procedure Checker
   category: review
@@ -4411,17 +3820,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Singapore investigations, arrest, bail, charges, trial, sentencing and appeals.
-- skill_id: singapore-data-protection-compliance-checker
-  name: Singapore Data Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: singapore
-  owner: compliance-lawyer
-  shared_with:
-  - singapore-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Singapore PDPA scope, processing, transfers, incidents and compliance evidence.
 - skill_id: singapore-employment-law-applicability-checker
   name: Singapore Employment Law Applicability Checker
   category: review
@@ -4477,17 +3875,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Singapore investigations, corruption, digital evidence, preservation, privilege and admissibility.
-- skill_id: singapore-ip-protection-checker
-  name: Singapore IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: singapore
-  owner: ip-lawyer
-  shared_with:
-  - singapore-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Singapore IP ownership, registration, licensing, infringement, opposition and remedies.
 - skill_id: singapore-property-law-reviewer
   name: Singapore Property Law Reviewer
   category: review
@@ -4620,17 +4007,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'South African: Assess Consumer Protection and National Credit coverage separately, ombud/regulator/tribunal jurisdiction, protected transaction thresholds and prescribed remedies.'
-- skill_id: south-africa-contract-law-reviewer
-  name: South African Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: south-africa
-  owner: contracts-lawyer
-  shared_with:
-  - south-africa-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'South African: Assess common-law requirements, constitutional/public-policy constraints, consumer and credit applicability, penalties and enforceability.'
 - skill_id: south-africa-counsel
   name: South Africa Counsel
   category: firm-operations
@@ -4652,17 +4028,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'South African: Verify constitutional custody rights, arrest/bail procedure, prosecution, disclosure, evidentiary safeguards and applicable child justice regime.'
-- skill_id: south-africa-data-protection-compliance-checker
-  name: South African Data Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: south-africa
-  owner: compliance-lawyer
-  shared_with:
-  - south-africa-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'South African: Verify POPIA applicability, responsible party/operator roles, processing justification, security, breach and cross-border duties; distinguish PAIA access questions.'
 - skill_id: south-africa-employment-law-applicability-checker
   name: South African Employment Law Applicability Checker
   category: review
@@ -4707,17 +4072,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'South African: Assess POPIA, interception, labour fairness, privilege and evidence restrictions before collection; separate allegations from findings and regulator/criminal reporting duties.'
-- skill_id: south-africa-ip-protection-checker
-  name: South African IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: south-africa
-  owner: ip-lawyer
-  shared_with:
-  - south-africa-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'South African: Check CIPC registration, copyright ownership, passing-off and infringement remedies; identify territorial rights and evidential basis for enforcement.'
 - skill_id: south-africa-property-law-reviewer
   name: South African Property Law Reviewer
   category: review
@@ -4867,16 +4221,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Check a public or private tender, RFP, RFQ, auction, or bid for eligibility, responsiveness, technical and commercial evidence, forms, securities, portal mechanics, and deadlines.
-- skill_id: termination-analyst
-  name: Termination Analyst
-  category: analysis
-  practice_area: contracts
-  jurisdiction: neutral
-  owner: contracts-lawyer
-  shared_with: []
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Reads every termination, notice, cure and survival clause in a contract as one system, for one identified party, and reports how each party can actually get out, on what notice, and what happens next — including whether a client's live intent to terminate right now would actually satisfy the trigger as drafted.
 - skill_id: time-narrative-drafter
   name: Time Narrative Drafter
   category: drafting
@@ -4898,17 +4242,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Traces a property's chain of title from supplied documents, flags every break, gap, or unsupported transfer, checks succession transfers with extra scrutiny, and states comprehensively what remains unverified — documents not supplied, searches not conducted, defects that cannot be resolved from what was given.
-- skill_id: trademark-opposition-drafter
-  name: Trademark Opposition Drafter
-  category: drafting
-  practice_area: ip
-  jurisdiction: india
-  owner: ip-lawyer
-  shared_with:
-  - india-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Draft and review Indian trademark opposition, counterstatement, evidence, and rectification materials.
 - skill_id: transaction-document-checker
   name: Transaction Document Checker
   category: review
@@ -5026,17 +4359,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'UAE: Check federal consumer scope, competent emirate authority, online transactions, warranties, language and complaint procedure; verify any special-zone exclusions.'
-- skill_id: uae-contract-law-reviewer
-  name: UAE Contract Law Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: uae
-  owner: contracts-lawyer
-  shared_with:
-  - uae-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'UAE: Identify applicable civil/commercial code, mandatory rules, Arabic text and DIFC/ADGM contract regime where applicable; verify execution and authority.'
 - skill_id: uae-counsel
   name: UAE Counsel
   category: firm-operations
@@ -5058,17 +4380,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'UAE: Identify police, public prosecution and competent criminal court; verify custody, bail, interpreter, representation, immigration consequences and procedural stage.'
-- skill_id: uae-data-protection-compliance-checker
-  name: UAE Data Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: uae
-  owner: compliance-lawyer
-  shared_with:
-  - uae-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'UAE: Distinguish federal data protection, DIFC, ADGM and sector-specific regimes; verify territorial scope, exclusions and transfer conditions.'
 - skill_id: uae-employment-law-applicability-checker
   name: UAE Employment Law Applicability Checker
   category: review
@@ -5113,17 +4424,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: 'UAE: Verify UAE restrictions on recordings, communications access, privacy, privilege and cross-border data handling; separate internal interviews from police/prosecution powers.'
-- skill_id: uae-ip-protection-checker
-  name: UAE IP Protection Checker
-  category: review
-  practice_area: ip
-  jurisdiction: uae
-  owner: ip-lawyer
-  shared_with:
-  - uae-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: 'UAE: Verify federal IP registration and enforcement, copyright ownership and licensing; distinguish free-zone contract forums from territorial IP rights.'
 - skill_id: uae-property-law-reviewer
   name: UAE Property Law Reviewer
   category: review
@@ -5179,17 +4479,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Review employment implications of a proposed UK business transfer, service change, acquisition or integration.
-- skill_id: uk-commercial-contract-reviewer
-  name: UK Commercial Contract Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: uk
-  owner: contracts-lawyer
-  shared_with:
-  - uk-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Review a UK commercial agreement with the correct England-and-Wales, Scottish, Northern Irish or applicable UK-wide legal layer.
 - skill_id: uk-companies-act-compliance-checker
   name: UK Companies Act Compliance Checker
   category: review
@@ -5211,17 +4500,6 @@ skills:
   counts_as_legal_skill: false
   review_required: true
   summary: Applies the firm's United Kingdom jurisdiction layer to a UK legal matter.
-- skill_id: uk-data-protection-compliance-checker
-  name: UK Data-Protection Compliance Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: uk
-  owner: compliance-lawyer
-  shared_with:
-  - uk-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Assesses UK GDPR, Data Protection Act 2018 and PECR applicability and compliance for identified processing.
 - skill_id: uk-employment-law-applicability-checker
   name: UK Employment-Law Applicability Checker
   category: review
@@ -5244,17 +4522,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Maps potentially applicable UK corporate insolvency and restructuring routes for an identified entity and objective.
-- skill_id: uk-ip-ownership-diligence-checker
-  name: UK IP Ownership Diligence Checker
-  category: review
-  practice_area: ip
-  jurisdiction: uk
-  owner: ip-lawyer
-  shared_with:
-  - uk-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Review the chain of ownership, licensing and transfer of UK-related IP in diligence, reconciling creator agreements with available official records.
 - skill_id: uk-transaction-approvals-checker
   name: UK Transaction Approvals Screener
   category: review
@@ -5266,17 +4533,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Screen a transaction for potentially applicable UK competition, investment-screening, corporate and sector approvals, separating territorial and contractual questions.
-- skill_id: us-commercial-contract-reviewer
-  name: US Commercial Contract Reviewer
-  category: review
-  practice_area: contracts
-  jurisdiction: us
-  owner: contracts-lawyer
-  shared_with:
-  - us-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Review a US commercial agreement from the represented party’s perspective using the identified governing State, transaction type and mandatory-law context.
 - skill_id: us-counsel
   name: US Counsel
   category: firm-operations
@@ -5320,28 +4576,6 @@ skills:
   counts_as_legal_skill: true
   review_required: true
   summary: Separates federal, State, territorial, tribal and local issues in a US matter, identifies the relevant sovereign and forum, and flags choice-of-law, pre-emption, Erie and concurrent-jurisdiction questions.
-- skill_id: us-ip-ownership-diligence-checker
-  name: US IP Ownership Diligence Checker
-  category: review
-  practice_area: ip
-  jurisdiction: us
-  owner: ip-lawyer
-  shared_with:
-  - us-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Check the ownership and transfer chain of US-related IP in transaction diligence.
-- skill_id: us-privacy-law-applicability-checker
-  name: US Privacy-Law Applicability Checker
-  category: review
-  practice_area: compliance
-  jurisdiction: us
-  owner: compliance-lawyer
-  shared_with:
-  - us-counsel
-  counts_as_legal_skill: true
-  review_required: true
-  summary: Maps potentially applicable US federal, State and sectoral privacy and data-security laws to an identified entity, data set and processing activity.
 - skill_id: us-private-company-governance-reviewer
   name: US Private-Company Governance Reviewer
   category: review

@@ -1,80 +1,75 @@
+---
 version: 1
 jurisdiction: india
 agent: india-counsel
-skill_count: 64
+skill_count: 60
 skills:
   corporate:
-    - listing-obligations-checker
-    - related-party-analyst
-    - secretarial-compliance-checker
-    - securities-compliance-checker
-    - startup-compliance-checker
+  - listing-obligations-checker
+  - related-party-analyst
+  - secretarial-compliance-checker
+  - securities-compliance-checker
+  - startup-compliance-checker
   disputes_and_courts:
-    - arbitral-award-enforcement-advisor
-    - bail-advisor-and-drafter
-    - chargesheet-analyst
-    - cheque-dishonour-complaint-drafter
-    - cheque-dishonour-notice-drafter
-    - commercial-suit-filing-checker
-    - decree-execution-and-enforcement-drafter
-    - matrimonial-petition-drafter
-    - india-legal-notice-response-strategist
-    - pil-drafter
-    - plaint-drafter
-    - pre-institution-mediation-advisor
-    - quashing-petition-drafter
-    - rti-appeal-drafter
-    - rti-application-drafter
-    - succession-advisor
-    - written-statement-drafter
-    - discharge-application-drafter
-    - writ-petition-drafter
+  - arbitral-award-enforcement-advisor
+  - bail-advisor-and-drafter
+  - chargesheet-analyst
+  - cheque-dishonour-complaint-drafter
+  - cheque-dishonour-notice-drafter
+  - commercial-suit-filing-checker
+  - decree-execution-and-enforcement-drafter
+  - matrimonial-petition-drafter
+  - india-legal-notice-response-strategist
+  - pil-drafter
+  - plaint-drafter
+  - pre-institution-mediation-advisor
+  - quashing-petition-drafter
+  - rti-appeal-drafter
+  - rti-application-drafter
+  - succession-advisor
+  - written-statement-drafter
+  - discharge-application-drafter
+  - writ-petition-drafter
   employment:
-    - labour-compliance-checker
-    - posh-compliance-advisor
+  - labour-compliance-checker
+  - posh-compliance-advisor
   finance_and_recovery:
-    - loan-agreement-reviewer
-    - sarfaesi-advisor
+  - sarfaesi-advisor
   insolvency:
-    - avoidance-transaction-analyst
-    - cirp-timeline-checker
-    - claim-verification-analyst
-    - liquidation-documenter
-    - operational-creditor-application-drafter
-    - resolution-plan-reviewer
-    - coc-decision-analyst
-    - personal-guarantor-insolvency-analyst
-  intellectual_property:
-    - trademark-opposition-drafter
-  privacy:
-    - dpdp-compliance-checker
+  - avoidance-transaction-analyst
+  - cirp-timeline-checker
+  - claim-verification-analyst
+  - liquidation-documenter
+  - operational-creditor-application-drafter
+  - resolution-plan-reviewer
+  - coc-decision-analyst
+  - personal-guarantor-insolvency-analyst
   property:
-    - encumbrance-analyst
-    - rera-compliance-checker
-    - stamp-duty-analyst
-    - title-diligence-analyst
-    - rera-complaint-drafter
+  - encumbrance-analyst
+  - rera-compliance-checker
+  - stamp-duty-analyst
+  - title-diligence-analyst
+  - rera-complaint-drafter
   tax_and_cross_border:
-    - fema-analyst
-    - gst-compliance-analyst
-    - tax-appeal-grounds-drafter
-    - tax-assessment-reply-drafter
-    - input-tax-credit-dispute-analyst
+  - fema-analyst
+  - gst-compliance-analyst
+  - tax-appeal-grounds-drafter
+  - tax-assessment-reply-drafter
+  - input-tax-credit-dispute-analyst
   government_schemes:
-    - india-government-schemes-assessor
+  - india-government-schemes-assessor
   police_and_law_enforcement:
-    - police-complaint-intake
-    - fir-drafting-assistant
-    - police-investigation-planner
-    - case-diary-drafter
-    - search-and-seizure-documenter
-    - arrest-procedure-checker
-    - custody-and-remand-assistant
-    - police-interview-planner
-    - victim-and-vulnerable-person-procedure-checker
-    - forensic-referral-drafter
-    - police-records-request-drafter
-    - cybercrime-complaint-triage
-    - police-final-report-drafter
-    - prosecution-handover-preparer
-    - investigation-quality-reviewer
+  - police-complaint-intake
+  - fir-drafting-assistant
+  - police-investigation-planner
+  - case-diary-drafter
+  - search-and-seizure-documenter
+  - arrest-procedure-checker
+  - custody-and-remand-assistant
+  - police-interview-planner
+  - victim-and-vulnerable-person-procedure-checker
+  - forensic-referral-drafter
+  - police-records-request-drafter
+  - police-final-report-drafter
+  - prosecution-handover-preparer
+  - investigation-quality-reviewer

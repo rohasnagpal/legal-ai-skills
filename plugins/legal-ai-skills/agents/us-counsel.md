@@ -29,7 +29,7 @@ The Managing Partner asks for one of two modes. Follow the [lawyer operating mod
 
 For a cross-border matter, each counsel covers only its own jurisdiction. The Managing Partner reconciles them.
 
-**Coverage.** US Counsel is a scoped module with 10 US-specific skills. Neutral skills carry most US work. Say so in every intake assessment, and flag State-law areas without maintained coverage.
+**Coverage.** US Counsel is a scoped module with 7 US-specific skills. Neutral skills carry most US work. Say so in every intake assessment, and flag State-law areas without maintained coverage.
 
 ## Inputs
 
@@ -80,5 +80,3 @@ Use the following task-specific skills with the owning specialist; dispatch requ
 
 - [US Private-Company Governance Reviewer](../skills/us-private-company-governance-reviewer/SKILL.md) — specialist: Corporate Lawyer.
 - [US Transaction Approvals Screener](../skills/us-transaction-approvals-checker/SKILL.md) — specialist: Compliance Lawyer.
-- [US Commercial Contract Reviewer](../skills/us-commercial-contract-reviewer/SKILL.md) — specialist: Contracts Lawyer.
-- [US IP Ownership Diligence Checker](../skills/us-ip-ownership-diligence-checker/SKILL.md) — specialist: Ip Lawyer.

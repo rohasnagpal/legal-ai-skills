@@ -19,7 +19,7 @@ The Matter Owner chooses the branch and records it in the matter record.
 
 ## Matter Owner and team
 
-The [Dispute Resolution Lawyer](../agents/dispute-resolution-lawyer.md) leads with the [Contracts Lawyer](../agents/contracts-lawyer.md), [Litigation Lawyer](../agents/litigation-lawyer.md), [Investigations Lawyer](../agents/investigations-lawyer.md) and [Legal Research Lawyer](../agents/legal-research-lawyer.md), plus the applicable jurisdiction counsel.
+The [Dispute Resolution Lawyer](../agents/dispute-resolution-lawyer.md) leads with the [Litigation Lawyer](../agents/litigation-lawyer.md), [Investigations Lawyer](../agents/investigations-lawyer.md) and [Legal Research Lawyer](../agents/legal-research-lawyer.md), plus the applicable jurisdiction counsel.
 
 Core skills include [arbitration-clause-reviewer](../skills/arbitration-clause-reviewer/SKILL.md), [arbitration-notice-drafter](../skills/arbitration-notice-drafter/SKILL.md), [arbitrator-appointment-advisor](../skills/arbitrator-appointment-advisor/SKILL.md), [arbitration-interim-relief-drafter](../skills/arbitration-interim-relief-drafter/SKILL.md), [arbitration-pleading-drafter](../skills/arbitration-pleading-drafter/SKILL.md), [procedural-order-drafter](../skills/procedural-order-drafter/SKILL.md), [evidence-organizer](../skills/evidence-organizer/SKILL.md), [cross-examination-planner](../skills/cross-examination-planner/SKILL.md), [arbitral-award-analyst](../skills/arbitral-award-analyst/SKILL.md), [award-challenge-analyst](../skills/award-challenge-analyst/SKILL.md) and [recovery-strategy-planner](../skills/recovery-strategy-planner/SKILL.md).
 

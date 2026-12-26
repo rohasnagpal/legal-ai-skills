@@ -18,9 +18,9 @@ The Matter Owner chooses the branch and records it in the matter record.
 
 ## Matter Owner and team
 
-The [Banking & Finance Lawyer](../agents/banking-finance-lawyer.md) leads as Matter Owner. The [Contracts Lawyer](../agents/contracts-lawyer.md) supports on general commercial terms, the [Corporate Lawyer](../agents/corporate-lawyer.md) covers authority and structure, the [Compliance Lawyer](../agents/compliance-lawyer.md) covers regulatory issues, and the [Legal Research Lawyer](../agents/legal-research-lawyer.md) verifies local law, with applicable jurisdiction counsel.
+The [Banking & Finance Lawyer](../agents/banking-finance-lawyer.md) leads as Matter Owner. The [Corporate Lawyer](../agents/corporate-lawyer.md) covers authority and structure, the [Compliance Lawyer](../agents/compliance-lawyer.md) covers regulatory issues, and the [Legal Research Lawyer](../agents/legal-research-lawyer.md) verifies local law, with applicable jurisdiction counsel.
 
-Core skills include [deal-structure-analyst](../skills/deal-structure-analyst/SKILL.md), [facility-agreement-drafter](../skills/facility-agreement-drafter/SKILL.md), [closing-checklist-builder](../skills/closing-checklist-builder/SKILL.md), [secured-creditor-priority-analyst](../skills/secured-creditor-priority-analyst/SKILL.md), [contract-reviewer](../skills/contract-reviewer/SKILL.md), [clause-comparator](../skills/clause-comparator/SKILL.md), [indemnity-liability-analyst](../skills/indemnity-liability-analyst/SKILL.md), [guarantee-analyst](../skills/guarantee-analyst/SKILL.md), [security-documenter](../skills/security-documenter/SKILL.md), [board-resolution-drafter](../skills/board-resolution-drafter/SKILL.md), [transaction-document-checker](../skills/transaction-document-checker/SKILL.md), [obligations-extractor](../skills/obligations-extractor/SKILL.md) and [negotiation-position-planner](../skills/negotiation-position-planner/SKILL.md). Use a mapped local loan or perfection skill where available.
+Core skills include [deal-structure-analyst](../skills/deal-structure-analyst/SKILL.md), [closing-checklist-builder](../skills/closing-checklist-builder/SKILL.md), [secured-creditor-priority-analyst](../skills/secured-creditor-priority-analyst/SKILL.md), [guarantee-analyst](../skills/guarantee-analyst/SKILL.md), [security-documenter](../skills/security-documenter/SKILL.md), [board-resolution-drafter](../skills/board-resolution-drafter/SKILL.md), [transaction-document-checker](../skills/transaction-document-checker/SKILL.md). Use a mapped local loan or perfection skill where available.
 
 ## Helpful capability categories
 
@@ -30,16 +30,16 @@ Use [document sources](../integrations/document-sources.md), [company registries
 
 1. Confirm side represented, structure, economics, entities, governing laws, currencies, purpose and timetable.
 2. Reconcile the term sheet, approvals and draft documents; identify open commercial decisions rather than inventing them.
-3. Review pricing, drawdown, repayment, representations, undertakings, information covenants, events of default, acceleration, indemnities, tax, transfer and agency provisions as one system.
+3. Identify regulatory, authority and closing requirements from the supplied agreed terms. Commercial agreement drafting, review and negotiation are excluded.
 4. Analyse guarantees and security for capacity, corporate benefit, coverage, priority, perfection, registration and enforcement.
 5. Build a conditions-precedent and closing checklist with document owner, form, status, dependency and waiver authority.
-6. Prepare complete drafting and negotiation positions, including consequential changes across finance documents.
+6. Prepare security creation, perfection, registration and release actions, with evidence and responsible persons.
 7. Verify authority, signatures, filings, registrations, fees, taxes and post-closing actions in each relevant jurisdiction.
 8. Produce a final documents-versus-terms reconciliation and unresolved-risk register before closing.
 
 ## Review checkpoints
 
-1. Term sheet and structure confirmed before drafting or review.
+1. Term sheet and structure confirmed before regulatory and closing checks.
 2. Security and guarantee analysis reviewed before the closing checklist.
 3. Documents-versus-terms reconciliation before signing.
 
@@ -53,7 +53,7 @@ Escalate to the client or a qualified lawyer: Commercial terms not settled in th
 
 ## Deliverable
 
-Provide an executive deal summary, structure and document map, priority issues, proposed drafting, negotiation plan, conditions-precedent checklist, authority and perfection matrix, closing actions, information gaps and verification status.
+Provide an executive deal summary, structure and document map, priority issues, conditions-precedent checklist, authority and perfection matrix, closing actions, information gaps and verification status.
 
 ## Fallback behaviour
 

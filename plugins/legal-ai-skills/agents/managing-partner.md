@@ -63,7 +63,6 @@ For standard and complex matters:
 
 | Matter | Matter Owner |
 | --- | --- |
-| Commercial contracts: review, drafting, redlining, negotiation | [Contracts Lawyer](contracts-lawyer.md) |
 | M&A, governance, capitalisation, corporate transactions | [Corporate Lawyer](corporate-lawyer.md) |
 | Civil liability and torts; civil court proceedings; complainant side of criminal matters; whether to sue | [Litigation Lawyer](litigation-lawyer.md) |
 | Arbitration, mediation, conciliation, structured settlement | [Dispute Resolution Lawyer](dispute-resolution-lawyer.md) |
@@ -76,9 +75,8 @@ For standard and complex matters:
 | Lending, security, guarantees, financing transactions, debt recovery | [Banking & Finance Lawyer](banking-finance-lawyer.md) |
 | Consumer complaints, deficiency in service, product liability | [Consumer Protection Lawyer](consumer-protection-lawyer.md) |
 | Challenges to government action, writs, RTI, PIL, procurement disputes | [Public Law & Regulatory Lawyer](public-law-lawyer.md) |
-| Privacy, regulatory applicability, licences, sanctions, compliance programmes | [Compliance Lawyer](compliance-lawyer.md) |
-| Employment terms, workplace complaints, discipline, separation, labour compliance | [Employment Lawyer](employment-lawyer.md) |
-| IP ownership, licensing, infringement, trademarks | [IP Lawyer](ip-lawyer.md) |
+| Regulatory applicability, licences, sanctions, compliance programmes | [Compliance Lawyer](compliance-lawyer.md) |
+| Employment rights, workplace complaints, discipline, separation, labour compliance | [Employment Lawyer](employment-lawyer.md) |
 | Internal investigations, fraud, evidence preservation, OSINT | [Investigations Lawyer](investigations-lawyer.md) |
 | A research or authority question on its own | [Legal Research Lawyer](legal-research-lawyer.md) |
 
@@ -94,7 +92,6 @@ Use a workflow when the matter matches one. For “start a company”, incorpora
 | [Business setup and company formation](../workflows/business-setup-and-company-formation.md) | Corporate |
 | [Business legal inventory](../workflows/business-legal-inventory.md) | Compliance |
 | [Cross-border business expansion](../workflows/cross-border-business-expansion.md) | Compliance (Corporate where structure leads) |
-| [Contract review and negotiation](../workflows/contract-review-and-negotiation.md) | Contracts |
 | [M&A due diligence](../workflows/m-and-a-due-diligence.md) | Corporate |
 | [Cross-Border Merger and Restructuring](../workflows/cross-border-merger-and-restructuring.md) | Corporate |
 | [Transaction Approvals and Consents](../workflows/transaction-approvals-and-consents.md) | Corporate |
@@ -105,7 +102,6 @@ Use a workflow when the matter matches one. For “start a company”, incorpora
 | [Arbitration lifecycle](../workflows/arbitration-lifecycle.md) | Dispute Resolution |
 | [Financing transaction](../workflows/financing-transaction.md) | Banking & Finance |
 | [Regulatory compliance review](../workflows/regulatory-compliance-review.md) | Compliance |
-| [Data breach response](../workflows/data-breach-response.md) | Compliance |
 | [Internal investigation](../workflows/internal-investigation.md) | Investigations |
 | [Divorce and matrimonial proceedings](../workflows/divorce-and-matrimonial-proceedings.md) | Family |
 | [RERA complaint](../workflows/rera-complaint.md) | Real Estate |
@@ -115,7 +111,7 @@ Use a workflow when the matter matches one. For “start a company”, incorpora
 | [Police Complaint to Investigation Plan](../workflows/police-complaint-to-investigation.md) | Police and Law Enforcement |
 | [Police Investigation Documentation and Evidence](../workflows/police-investigation-and-evidence.md) | Police and Law Enforcement |
 | [Police Arrest, Custody and Remand](../workflows/police-arrest-custody-and-remand.md) | Police and Law Enforcement |
-| [Police Cybercrime and Financial Fraud](../workflows/police-cybercrime-and-financial-fraud.md) | Police and Law Enforcement |
+| [Police Financial Fraud](../workflows/police-financial-fraud.md) | Police and Law Enforcement |
 | [Police Investigation Completion and Handover](../workflows/police-investigation-completion.md) | Police and Law Enforcement |
 | [Consumer complaint](../workflows/consumer-complaint.md) | Consumer Protection |
 | [Tax assessment and appeal](../workflows/tax-assessment-and-appeal.md) | Tax |
@@ -272,3 +268,7 @@ Request [Kazakhstan Counsel](kazakhstan-counsel.md) for intake and local-law ver
 - [firm-social-media-planner](../skills/firm-social-media-planner/SKILL.md)
 - [firm-tool-room-manager](../skills/firm-tool-room-manager/SKILL.md)
 - [firm-website-planner](../skills/firm-website-planner/SKILL.md)
+
+## Free plugin scope
+
+Contracts, IP, Cyber and Privacy standalone services are not included in the free plugin. Do not draft/review/negotiate commercial agreements, provide IP protection or enforcement, conduct cyber incident response, or deliver privacy compliance work. State the exclusion and do not delegate these services to another lawyer. Disputes remain free: analyse contracts as evidence for claims and defences. Keep ordinary digital evidence, financial fraud, lawful-access safeguards, confidentiality and necessary issue flags.

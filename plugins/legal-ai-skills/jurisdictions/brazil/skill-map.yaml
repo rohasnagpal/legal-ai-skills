@@ -1,41 +1,36 @@
+---
 version: 1
 jurisdiction: brazil
 agent: brazil-counsel
-skill_count: 18
+skill_count: 15
 skills:
   corporate:
-    - brazil-companies-compliance-checker
-  contracts:
-    - brazil-contract-law-reviewer
+  - brazil-companies-compliance-checker
   litigation:
-    - brazil-civil-procedure-checker
+  - brazil-civil-procedure-checker
   dispute_resolution:
-    - brazil-arbitration-procedure-checker
+  - brazil-arbitration-procedure-checker
   criminal:
-    - brazil-criminal-procedure-checker
+  - brazil-criminal-procedure-checker
   family:
-    - brazil-family-law-applicability-checker
+  - brazil-family-law-applicability-checker
   property:
-    - brazil-property-law-reviewer
+  - brazil-property-law-reviewer
   insolvency:
-    - brazil-insolvency-applicability-checker
+  - brazil-insolvency-applicability-checker
   banking_finance:
-    - brazil-banking-finance-regulatory-checker
+  - brazil-banking-finance-regulatory-checker
   employment:
-    - brazil-employment-law-applicability-checker
-  ip:
-    - brazil-ip-protection-checker
+  - brazil-employment-law-applicability-checker
   compliance:
-    - brazil-regulatory-compliance-checker
-  privacy:
-    - brazil-data-protection-compliance-checker
+  - brazil-regulatory-compliance-checker
   consumer:
-    - brazil-consumer-remedies-checker
+  - brazil-consumer-remedies-checker
   public_law:
-    - brazil-public-law-remedies-checker
+  - brazil-public-law-remedies-checker
   investigations:
-    - brazil-investigation-evidence-checker
+  - brazil-investigation-evidence-checker
   research:
-    - brazil-authority-validator
+  - brazil-authority-validator
   tax:
-    - brazil-tax-applicability-checker
+  - brazil-tax-applicability-checker

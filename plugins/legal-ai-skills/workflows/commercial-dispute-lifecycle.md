@@ -19,7 +19,7 @@ The Matter Owner chooses the branch and records it in the matter record.
 
 ## Matter Owner and team
 
-The [Litigation Lawyer](../agents/litigation-lawyer.md) leads court work and the [Dispute Resolution Lawyer](../agents/dispute-resolution-lawyer.md) leads negotiated or ADR routes. Use the [Contracts Lawyer](../agents/contracts-lawyer.md), [Investigations Lawyer](../agents/investigations-lawyer.md) and [Legal Research Lawyer](../agents/legal-research-lawyer.md) where needed, plus the applicable jurisdiction counsel.
+The [Litigation Lawyer](../agents/litigation-lawyer.md) leads court work and the [Dispute Resolution Lawyer](../agents/dispute-resolution-lawyer.md) leads negotiated or ADR routes. Use the [Investigations Lawyer](../agents/investigations-lawyer.md) and [Legal Research Lawyer](../agents/legal-research-lawyer.md) where needed, plus the applicable jurisdiction counsel.
 
 Core skills include [legal-notice-analyser](../skills/legal-notice-analyser/SKILL.md), [demand-notice-drafter](../skills/demand-notice-drafter/SKILL.md), [forum-jurisdiction-analyst](../skills/forum-jurisdiction-analyst/SKILL.md), [limitation-checker](../skills/limitation-checker/SKILL.md), [chronology-builder](../skills/chronology-builder/SKILL.md), [evidence-organizer](../skills/evidence-organizer/SKILL.md), [damages-quantifier](../skills/damages-quantifier/SKILL.md), [litigation-strategy-planner](../skills/litigation-strategy-planner/SKILL.md), [settlement-strategy-planner](../skills/settlement-strategy-planner/SKILL.md) and [recovery-strategy-planner](../skills/recovery-strategy-planner/SKILL.md).
 

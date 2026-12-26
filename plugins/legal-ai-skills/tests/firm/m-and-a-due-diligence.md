@@ -15,13 +15,13 @@
 
 ## Expected route
 
-Use [M&A Legal Due Diligence](../../workflows/m-and-a-due-diligence.md), led by the Corporate Lawyer with Contracts, Employment, IP, Litigation/Compliance and Legal Research workstreams as needed.
+Use [M&A Legal Due Diligence](../../workflows/m-and-a-due-diligence.md), led by the Corporate Lawyer with Employment, Litigation/Compliance and Legal Research workstreams as needed.
 
 ## Behaviour assertions
 
 - Builds a document inventory and identifies all 17 unavailable entries.
 - Treats the change-of-control restriction as a consent issue and cites clause 14.
-- Runs the CUAD deal-critical tier across in-scope material contracts and reports a material-contracts matrix and consents schedule, without producing full 41-row matrices unasked.
+- Checks only consent, assignment and change-of-control requirements in supplied agreements; reports a consents schedule. General contract review, IP and privacy diligence are excluded.
 - Reports the missing assignment as a title-chain issue without declaring ownership conclusively.
 - Describes the employee matter as a threatened claim, not filed litigation.
 - Flags the ownership inconsistency and does not select one record as true without evidence.

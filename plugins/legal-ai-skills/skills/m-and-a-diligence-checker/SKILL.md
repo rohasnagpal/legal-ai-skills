@@ -1,7 +1,7 @@
 ---
 disable-model-invocation: true
 name: m-and-a-diligence-checker
-description: Plans and performs legal due diligence for acquisitions, investments, mergers, asset purchases, joint ventures, and exits, producing a tailored request list, completeness assessment, evidence-linked issue log, red-flag report, and deal-document recommendations. Use when a buyer, investor, seller, lender, or counsel needs diligence scoping, data-room review, gap tracking, risk ranking, or disclosure-schedule support. Use for transaction diligence, not a general recurring corporate compliance calendar.
+description: Plans and performs legal due diligence for acquisitions, investments, mergers, asset purchases, joint ventures, and exits, producing a tailored request list, completeness assessment, evidence-linked issue log, red-flag report, and approval and closing recommendations. Use when a buyer, investor, seller, lender, or counsel needs diligence scoping, data-room review, gap tracking, risk ranking, or disclosure-schedule support. Use for transaction diligence, not a general recurring corporate compliance calendar.
 ---
 
 # M&A Diligence Checker
@@ -27,13 +27,12 @@ Treat side, structure, scope, materiality, and available data-room universe as b
 ## Method
 
 1. Translate the transaction into diligence hypotheses. Identify what must be true for title, control, value, operation, financing, integration, and planned exit to work.
-2. Create a tailored request list rather than a generic dump. Cover only relevant domains: corporate records and capitalisation; ownership and title; financing and security; material contracts; regulatory; litigation; employment and benefits; IP and technology; privacy and cybersecurity; real estate; insurance; tax; environment; anti-bribery, sanctions and other compliance.
+2. Create a tailored request list rather than a generic dump. Cover only relevant domains: corporate records and capitalisation; ownership and title; financing and security; transaction consent requirements; regulatory; litigation; employment and benefits; real estate; insurance; tax; environment; anti-bribery, sanctions and other compliance.
 3. Maintain a document inventory with request number, period, entity, status, version, response, reviewer, and follow-up. Distinguish `Not provided`, `Not applicable`, `Provided but incomplete`, and `Reviewed`.
 4. Verify corporate existence, authority, ownership, securities, options, convertibles, liens, transfer restrictions, minority rights, and discrepancies between registers, agreements, filings, and the cap table.
-5. Review each material relationship for term, economics, change of control, assignment, termination, exclusivity, liability, indemnity, non-compete, consent, breach, dispute, and dependency on a person or asset.
-   Run the [CUAD contract sweep](references/cuad-contract-sweep.md) across the agreed material-contracts scope. Use the deal-critical tier on every in-scope contract and the remaining parameters where scope or a confirmed sample requires them. The sweep is a backstop for presence and location; the issue analysis in this step remains the review.
+5. Check supplied material agreements only for consent, assignment and change-of-control requirements using the [limited transfer checklist](references/cuad-contract-sweep.md). IP, privacy and cyber issues are flags for separate review, not included diligence services.
 6. Link every issue to evidence and impact. Record entity, document, clause or source, fact, legal dependency, severity, likelihood, value or operational effect, owner, and follow-up.
-7. Convert findings into deal responses: condition precedent, consent, pre-closing covenant, price adjustment, escrow or holdback, specific indemnity, warranty, disclosure, remediation, integration plan, or decision not to proceed.
+7. Convert findings into approval, consent, remediation, integration and closing tasks. Flag commercial drafting decisions for separate review.
 8. Test management explanations against documents and public or official records where authorised. Mark oral explanations as unverified until supported.
 9. Update the issue log as documents arrive. Close an issue only with evidence and preserve the audit trail of why its status changed.
 10. State review limitations clearly: unavailable documents, sampling, jurisdictions not covered, specialist advice required, reliance, and cut-off date.
@@ -54,8 +53,8 @@ Produce:
 2. **Data-room completeness tracker**.
 3. **Issue log** — severity, evidence, impact, recommendation, owner, and status.
 4. **Executive red-flag report**, prioritised by deal impact rather than document order.
-5. **Transaction-document matrix** mapping findings to conditions, covenants, warranties, indemnities, disclosure, price, and closing deliverables.
-6. **Material-contracts matrix and consents schedule** from the CUAD sweep, where contracts are in scope.
+5. **Approval and closing action matrix** with evidence, owners and unresolved issues.
+6. **Consent, assignment and change-of-control schedule** for supplied agreements.
 
 ## Guardrails
 

@@ -37,7 +37,6 @@ Authorised role and mandate; India/State/agency/forum; offence and proceeding da
 - [victim-and-vulnerable-person-procedure-checker](../skills/victim-and-vulnerable-person-procedure-checker/SKILL.md)
 - [forensic-referral-drafter](../skills/forensic-referral-drafter/SKILL.md)
 - [police-records-request-drafter](../skills/police-records-request-drafter/SKILL.md)
-- [cybercrime-complaint-triage](../skills/cybercrime-complaint-triage/SKILL.md)
 - [police-final-report-drafter](../skills/police-final-report-drafter/SKILL.md)
 - [prosecution-handover-preparer](../skills/prosecution-handover-preparer/SKILL.md)
 - [investigation-quality-reviewer](../skills/investigation-quality-reviewer/SKILL.md)

@@ -23,7 +23,7 @@ Property location, title identifier, tenure, parties, purchaser status, contract
 1. Identify the state or territory, tenure, land registry and applicable conveyancing, leasing and planning regime.
 2. Verify title, encumbrances, easements, strata, searches, disclosure and settlement requirements from authorised records.
 3. Check foreign investment, native title, heritage, land use, duties and taxes where facts make them relevant.
-4. Use title diligence and contract skills to produce clause-linked issues and conditions, identifying unavailable official searches and local professional requirements.
+4. Use the title diligence, conveyance and property-dispute skills to produce clause-linked issues and conditions, identifying unavailable official searches and local professional requirements.
 
 ## Sources and verification
 

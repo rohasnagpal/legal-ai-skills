@@ -54,12 +54,6 @@ test('RECAP retrieval and polling do not enqueue a paid fetch',async()=>{
  await research('get_us_recap_record',{resource:'recap-documents',identifier:123});await research('get_us_recap_fetch_status',{request_id:1});assert.equal(calls.length,2);assert(calls.every(c=>c.options.method==='GET'));
  });
 });
-test('USPTO search is bounded and TSDR status uses a different key and endpoint',async()=>{
- await fixture({USPTO_API_KEY:'odp-secret',USPTO_TSDR_API_KEY:'tsdr-secret'},(u,o)=>{
- if(u.hostname==='api.uspto.gov'){assert.equal(JSON.parse(o.body).pagination.limit,5);assert.equal(o.headers['X-API-KEY'],'odp-secret');return {patentFileWrapperDataBag:[{applicationNumberText:'12345678'}]};}
- assert.equal(o.headers['USPTO-API-KEY'],'tsdr-secret');return new Response('<?xml version="1.0"?><case-file><status-code>700</status-code></case-file>');
- },async()=>{const out=await research('search_us_patent_applications',{query:'example',limit:5});assert(out.record.patentFileWrapperDataBag);const tm=await research('get_us_trademark_status',{serial_number:'12345678'});assert.match(tm.text_extract,/700/);await assert.rejects(research('get_us_patent_application',{application_number:'../../x'}),/invalid/);});
-});
 test('Singapore time window uses Singapore time with exact boundaries',()=>{
  assert.equal(singaporeExtractionAllowed(new Date('2026-01-01T18:59:59Z')),false);assert.equal(singaporeExtractionAllowed(new Date('2026-01-01T19:00:00Z')),true);assert.equal(singaporeExtractionAllowed(new Date('2026-01-01T22:59:59Z')),true);assert.equal(singaporeExtractionAllowed(new Date('2026-01-01T23:00:00Z')),false);
 });
@@ -98,4 +92,8 @@ test('connector status never probes accounts or reveals credential values',async
 
 test('Singapore GD viewer nested judgment container excludes surrounding navigation',()=>{
  const body='<nav>outside</nav><div id="divJudgement"><div>Heading</div><div><p>'+('Judgment paragraph. '.repeat(15))+'</p></div></div><div>unrelated footer</div>';const result=extractHtml(body);assert.match(result.text_extract,/Heading Judgment/);assert(!result.text_extract.includes('outside'));assert(!result.text_extract.includes('unrelated footer'));
+});
+
+test('regional research tools match the free inventory exactly', () => {
+ assert.deepEqual(RESEARCH_TOOLS.map(t => t.name).sort(), ['get_regional_connector_status','list_us_congress_bills','get_us_congress_bill','search_us_pacer_cases','get_us_recap_record','request_us_recap_pdf','get_us_recap_fetch_status','get_uk_fca_handbook','get_sg_legislation','get_sg_public_judgment'].sort());
 });

@@ -1,41 +1,36 @@
+---
 version: 1
 jurisdiction: australia
 agent: australia-counsel
-skill_count: 18
+skill_count: 15
 skills:
   corporate:
-    - australia-companies-compliance-checker
-  contracts:
-    - australia-contract-law-reviewer
+  - australia-companies-compliance-checker
   litigation:
-    - australia-civil-procedure-checker
+  - australia-civil-procedure-checker
   dispute_resolution:
-    - australia-arbitration-procedure-checker
+  - australia-arbitration-procedure-checker
   criminal:
-    - australia-criminal-procedure-checker
+  - australia-criminal-procedure-checker
   family:
-    - australia-family-law-applicability-checker
+  - australia-family-law-applicability-checker
   property:
-    - australia-property-law-reviewer
+  - australia-property-law-reviewer
   tax:
-    - australia-tax-applicability-checker
+  - australia-tax-applicability-checker
   insolvency:
-    - australia-insolvency-applicability-checker
+  - australia-insolvency-applicability-checker
   banking_finance:
-    - australia-banking-finance-regulatory-checker
+  - australia-banking-finance-regulatory-checker
   employment:
-    - australia-employment-law-applicability-checker
-  ip:
-    - australia-ip-protection-checker
+  - australia-employment-law-applicability-checker
   compliance:
-    - australia-regulatory-compliance-checker
-  privacy:
-    - australia-data-protection-compliance-checker
+  - australia-regulatory-compliance-checker
   consumer:
-    - australia-consumer-remedies-checker
+  - australia-consumer-remedies-checker
   public_law:
-    - australia-public-law-remedies-checker
+  - australia-public-law-remedies-checker
   investigations:
-    - australia-investigation-evidence-checker
+  - australia-investigation-evidence-checker
   research:
-    - australia-authority-validator
+  - australia-authority-validator

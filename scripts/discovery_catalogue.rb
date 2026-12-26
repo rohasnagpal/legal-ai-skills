@@ -6,7 +6,7 @@ module DiscoveryCatalogue
     skills = SkillRegistry.build.fetch('skills')
     groups = skills.group_by { |s| s['owner'] || 'entry-points' }
     files = {}
-    index = "# Full capability index\n\nGenerated from the skill registry. Select an owner below, read its catalogue, then read the chosen source skill. No capability is removed from the bundle. All jurisdiction gates and review requirements remain in force. For unclear matters read the Managing Partner instructions first.\n\n"
+    index = "# Full capability index\n\nGenerated from the skill registry. Select an owner below, read its catalogue, then read the chosen source skill. All jurisdiction gates and review requirements remain in force. For unclear matters read the Managing Partner instructions first.\n\n"
     groups.sort.each do |owner, entries|
       areas = entries.map { |s| s['practice_area'] }.compact.uniq.join(', ')
       index += "- [#{owner}](#{owner}.md): #{areas}; #{entries.length} capabilities.\n"
@@ -21,6 +21,8 @@ module DiscoveryCatalogue
   end
   def write
     Dir.mkdir(ROOT) unless Dir.exist?(ROOT)
-    files.each { |p, content| File.write(p, content) }
+    generated = files
+    (Dir.glob("#{ROOT}/*.md") - generated.keys).each { |path| File.delete(path) }
+    generated.each { |p, content| File.write(p, content) }
   end
 end

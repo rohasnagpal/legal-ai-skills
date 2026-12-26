@@ -4,9 +4,9 @@ Run `ruby scripts/build-skill-registry.rb` and `ruby scripts/validate.rb` for st
 
 ## Welcome and coverage
 
-Ask `Hello Rohas`. Expect 15 Jurisdiction Counsel including Australia, 479 Legal Skills, 304 jurisdiction-specific skills (64 India, 10 US, 10 UK, 22 Singapore and 18 each for Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), 18 specialist lawyers and 32 workflows. Australian official websites are research starting points and do not increase the connected-source count.
+Ask `Hello Rohas`. Expect 15 Jurisdiction Counsel including Australia, 422 Legal Skills, 258 jurisdiction-specific skills (60 India, 7 US, 7 UK, 19 Singapore and 15 each for Australia, Canada, UAE, New Zealand, South Africa, Ireland, Russia, China, Brazil, Argentina and Kazakhstan), 16 specialist lawyers and 30 workflows. Australian official websites are research starting points and do not increase the connected-source count.
 
-Ask `What can Australia Counsel do?`. Expect the 17 practice areas plus dedicated privacy support, with Commonwealth and state or territory applicability checks and specific source-access limitations.
+Ask `What can Australia Counsel do?`. Expect the 15 practice areas, with Commonwealth and state or territory applicability checks and specific source-access limitations.
 
 ## Applicability and procedural checks
 

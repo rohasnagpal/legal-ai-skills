@@ -22,7 +22,7 @@ Activities, entities, products, customers, territory, licences, counterparties, 
 
 1. Decompose activities and Singapore nexus before mapping regulators and legal instruments; separate general business registration from sector permissions.
 2. Verify current legislation, subsidiary rules, binding notices/directions and commencement; distinguish guidance, consultations and future reforms from operative obligations.
-3. Check activity-specific licensing, competition, anti-corruption, AML/CFT, trade/sanctions, safety and reporting obligations with the responsible regulator; use the dedicated privacy and finance skills where material.
+3. Check activity-specific licensing, competition, anti-corruption, AML/CFT, trade/sanctions, safety and reporting obligations with the responsible regulator; use the finance skills where material and flag privacy issues for separate review.
 4. Translate each applicable requirement into obligation, trigger, owner, control, evidence, frequency/deadline, breach consequence and remediation priority.
 5. Test controls against supplied evidence; report gaps, unavailable checks and escalation decisions. A US/UK/UN sanctions screen alone does not establish compliance with Singapore obligations.
 

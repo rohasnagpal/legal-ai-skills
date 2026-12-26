@@ -22,7 +22,7 @@ The Matter Owner chooses the branch and records it in the matter record.
 
 The [Real Estate Lawyer](../agents/real-estate-lawyer.md) is Matter Owner. [India Counsel](../agents/india-counsel.md) confirms the State rules, forum and rates. Request the [Insolvency Lawyer](../agents/insolvency-lawyer.md) if the developer is in insolvency, the [Consumer Protection Lawyer](../agents/consumer-protection-lawyer.md) if a consumer forum is a better route, and the [Litigation Lawyer](../agents/litigation-lawyer.md) for execution of orders.
 
-Core skills: `legal-ai-skills:rera-compliance-checker`, `legal-ai-skills:rera-complaint-drafter`, [builder-buyer-agreement-reviewer](../skills/builder-buyer-agreement-reviewer/SKILL.md), [evidence-organizer](../skills/evidence-organizer/SKILL.md) and [chronology-builder](../skills/chronology-builder/SKILL.md).
+Core skills: `legal-ai-skills:rera-compliance-checker`, `legal-ai-skills:rera-complaint-drafter`, [evidence-organizer](../skills/evidence-organizer/SKILL.md) and [chronology-builder](../skills/chronology-builder/SKILL.md).
 
 ## Helpful capability categories
 
@@ -31,7 +31,7 @@ Use [document sources](../integrations/document-sources.md) for the property fil
 ## Execution sequence
 
 1. **Project review** (Real Estate Lawyer, rera-compliance-checker): registration, promised dates, extensions and certificates. Output: project status note.
-2. **Agreement review** (builder-buyer-agreement-reviewer): possession, delay and cancellation terms. Output: breach findings.
+2. **Agreement review** (rera-compliance-checker): possession, delay and cancellation terms. Output: breach findings.
 3. **Insolvency check**: confirm whether the promoter is in insolvency. If so, switch to the insolvency branch.
 4. **Relief decision** with the client: refund, delay interest, compensation or defects. Output: branch chosen.
 5. **Evidence and chronology** (evidence-organizer, chronology-builder). Output: evidence index and timeline.
