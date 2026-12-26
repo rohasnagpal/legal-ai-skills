@@ -33,6 +33,10 @@ Treat circulars, FAQs, press releases and guidance according to their actual leg
 
 - **[Indian Kanoon](https://indiankanoon.org/)** — useful for full-text searching, related authorities and locating judgments. It is a discovery source, not a substitute for the official statutory text or an official judgment where one is reasonably available.
 
+## Optional API and MCP source
+
+- **[Vaquill AI](https://www.vaquill.ai/in)**: Central, State and regulator legislation from India Code and the regulators' own sites, Supreme Court and High Court judgments, and regulatory publications, through a REST API and hosted MCP servers (`https://in-mcp.vaquill.ai/mcp` for legislation and judgments, `https://reg-mcp.vaquill.ai/mcp` for regulatory publications). Each section carries a link to the publisher's own document. It is a commercial service that is free for non-commercial use and needs a Vaquill AI account or API key. Treat it as a discovery and retrieval source and confirm load-bearing text against the official publication it links to.
+
 ## India-specific checks
 
 - Verify commencement and the version in force on the legally relevant date through the Act, amending instrument and Gazette material.
@@ -44,4 +48,4 @@ Treat circulars, FAQs, press releases and guidance according to their actual leg
 
 ## Preferred sequence
 
-`India Code / eGazette / official court or tribunal / official regulator → Indian Kanoon for discovery and cross-searching → secondary commentary`
+`India Code / eGazette / official court or tribunal / official regulator → Indian Kanoon or Vaquill AI for discovery and cross-searching → secondary commentary`

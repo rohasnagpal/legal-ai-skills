@@ -17,6 +17,10 @@ Use only integrations actually available and authorised in the host.
 
 Use GovInfo or the Federal Register for the published legal text and effective-date record. Regulations.gov supplies rulemaking dockets, proposals, supporting documents and public comments; those materials are not themselves controlling law merely because they appear in a docket.
 
+## Optional connector
+
+- **Vaquill AI MCP**: State statutes for all 50 States, DC and the territories, alongside federal statutes, regulations, constitutions, court rules and federal and State case law, at `https://mcp.vaquill.ai/mcp`. It is useful for State law, which the federal connectors above do not cover. It is a commercial service that is free for non-commercial use; the connection needs a Vaquill AI account (OAuth sign-in in Claude) or a `vq_key_` bearer token. Each statute section links to its official source; confirm load-bearing text there.
+
 ## Additional official sources
 
 - **Relevant Secretary of State or other official State business registry** — formation, status, filings and registered-agent information vary by State. No single free official API covers every US entity.
